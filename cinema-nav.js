@@ -24,3 +24,22 @@
   new MutationObserver(links).observe(document.documentElement, {attributes:true,attributeFilter:['lang']});
   matchMedia('(max-width: 840px)').addEventListener('change', () => show(false));
 })();
+
+(() => {
+  const menu=document.getElementById('cinema-menu');
+  if(!menu) return;
+  function insert(node,cls) {
+    let a=node.querySelector('.contact-link');
+    if(!a){a=document.createElement('a');a.className=cls+' contact-link';node.append(a);}
+    return a;
+  }
+  let footer=document.querySelector('footer');
+  if(!footer){footer=document.createElement('footer');footer.className='quiet-footer';document.body.append(footer);}
+  const links=[insert(menu,'nav-pill'),insert(footer,'')];
+  function localize(){
+    const en=document.documentElement.lang==='en';
+    for(const a of links){a.href=en?'contact-en.html':'contact.html';a.textContent=en?'Contact':'お問い合わせ';}
+  }
+  localize();
+  new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+})();

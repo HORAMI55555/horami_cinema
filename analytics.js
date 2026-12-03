@@ -44,7 +44,7 @@
     if (!link) return;
     const key = link.dataset.track || (link.hostname === 'www.instagram.com' ? 'instagram' : '');
     if (key) window.track(key);
-    if (link.hostname === 'www.instagram.com') {
+    if (link.hostname === 'www.instagram.com' && !/^(sister_click|contact_click)\//.test(key)) {
       const where = link.closest('.modal') ? 'modal' : detail ? 'page' : 'navigation';
       window.track('instagram_outbound/' + where);
     }
