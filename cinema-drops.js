@@ -25,12 +25,12 @@
     {id:'rated',section:'HIDDEN GEMS',ja:'編集部セレクト · おすすめ度4.5以上',en:'Editor’s shelf · rated 4.5 or higher',match:m=>m.rating>=4.5,query:'rating=4.5'},
     {...theme(seasonal[0],'SEASONAL EDIT',seasonal[1],seasonal[2]),id:'seasonal'},
     theme('romance','MOOD EDIT','恋愛映画に浸る夜','A night for romance'),
-    {id:'coming',section:'COMING SOON',ja:'新作映画をチェック',en:'On the release calendar',page:'coming-soon.html',image:'assets/news-crystal-world.png'},
+    {id:'coming',section:'COMING SOON',ja:'新作映画をチェック',en:'On the release calendar',page:'coming-soon.html'},
     {id:'latest',section:'LATEST DROPS',ja:'新着レビューを読む',en:'Fresh from the journal',match:m=>Boolean(m.postedAt),query:'sort=date'},
     theme('possession','THE HORROR EDIT','悪魔と悪魔祓い','Demons and exorcisms'),
     theme('mystery','MIND GAMES','謎が深まるミステリー','Mysteries to unravel'),
     theme('survival','SURVIVAL EDIT','極限状態を生き抜く','Against the odds'),
-    {id:'weekly',section:'LATEST DROPS',ja:'今週の映画特集',en:'This week’s feature',page:'features.html',image:'assets/haunted-home-weekly.webp'},
+    {id:'weekly',section:'LATEST DROPS',ja:'今週の映画特集',en:'This week’s feature',page:'features.html'},
     {id:'gentle',section:'THE HORROR EDIT',ja:'ホラー初心者の最初の一本',en:'A gentler first scare',match:m=>m.scare!=null && m.scare<=2,query:'scare=low'}
   ];
   // Rotate across visits. Keep the order fixed across re-renders and history traversal.
@@ -56,10 +56,7 @@
     grid.classList.remove('cascade');
     if (!browse || !visible.length) return;
     const cards=[...grid.children];
-    const available=order.flatMap(item=>{
-      const match=item.match && movies.find(item.match);
-      return item.image || match ? [{...item,image:item.image||safeUrl(match.posterUrl)}] : [];
-    });
+    const available = order.filter(item => item.page || movies.some(item.match));
     available.forEach((item,i)=>{
       const anchor=cards[i*8+1];
       if(!anchor)return;
@@ -68,7 +65,7 @@
       link.dataset.feature=item.id;
       link.dataset.track='drop_click/'+item.id+'/'+lang;
       link.href=item.page ? item.page+'?lang='+lang : 'index.html?lang='+lang+'&'+item.query+'#collection';
-      link.innerHTML='<img loading="lazy" alt="" src="'+esc(item.image)+'"><span class="drop-copy"><small>'+esc(item.section)+'</small><strong>'+esc(t(item.ja,item.en))+'</strong><i aria-hidden="true">↗︎</i></span>';
+      link.innerHTML='<span class="drop-copy"><small>'+esc(item.section)+'</small><strong>'+esc(t(item.ja,item.en))+'</strong><i aria-hidden="true">↗︎</i></span>';
       anchor.before(link);
       if(impressions) impressions.observe(link);
     });

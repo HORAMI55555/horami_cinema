@@ -10,7 +10,7 @@
       window.track?.('contact_copy/email/'+lang);
     }catch{
       const range=document.createRange();
-      range.selectNodeContents(document.querySelector('.method p'));
+      range.selectNodeContents(document.querySelector('.method .address'));
       const selection=getSelection();selection.removeAllRanges();selection.addRange(range);
       status.textContent=lang==='ja'?'選択したアドレスをコピーしてください。':'Copy the selected address.';
     }
