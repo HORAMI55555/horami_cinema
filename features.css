@@ -17,3 +17,8 @@
 .features .feature-story h2{color:inherit;margin:.2em 0;font-size:clamp(24px,4vw,43px)}
 #weekly-picks{scroll-margin-top:15px}#weekly-picks[hidden]{display:none}
 .weekly-film{display:flex;align-items:center;gap:14px;padding:8px;border-bottom:1px solid #a1cbcc70}.weekly-film img{width:48px;height:48px;object-fit:cover;border-radius:9px}
+
+.drop-directory {margin:22px 0;border-block:1px solid #87adaa;padding:12px 3px}
+.drop-directory summary {cursor:pointer;font:500 1.1rem/1.7 var(--journal-serif)}
+.drop-directory nav {position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:4px 15px;margin-top:10px}
+.drop-directory a {padding:6px 0;color:#244e52;font:14px/1.6 system-ui;text-decoration-thickness:1px;text-underline-offset:4px}

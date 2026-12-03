@@ -1,4 +1,17 @@
 let lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'ja';
+let catalogThemes = [];
+function updateDirectory() {
+  const directory = document.querySelector('.drop-directory');
+  const links = catalogThemes.map(theme => {
+    const a = document.createElement('a');
+    a.href = DropCatalog.url(theme,lang);
+    a.textContent = lang === 'en' ? theme.titleEn : theme.titleJa;
+    return a;
+  });
+  directory.querySelector('nav').replaceChildren(...links);
+  directory.hidden = !links.length;
+}
+DropCatalog.ready.then(config => {catalogThemes = config?.themes || []; updateDirectory();});
 function translate() {
   document.documentElement.lang=lang;
   document.querySelectorAll('[data-ja]').forEach(el=>el.textContent=el.dataset[lang]);
@@ -6,6 +19,7 @@ function translate() {
   document.title=(en?'Features & rankings':'特集・ランキング')+' | HORAMI CINEMA';
   document.querySelector('#language').textContent=en?'JP':'EN';
   for(const a of document.querySelectorAll('[data-edition]'))a.href=a.dataset.edition+(en?'-en':'')+'.html';
+  updateDirectory();
   showEdition();
   document.querySelectorAll('[data-review]').forEach(a=>a.href='reviews/'+a.dataset.review+(en?'-en':'')+'.html');
   for (const selector of ['.brand','.gacha-link','.news-link']) {

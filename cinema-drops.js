@@ -4,35 +4,12 @@
   const impressions = 'IntersectionObserver' in window && new IntersectionObserver(entries => {
     for (const {target,isIntersecting,intersectionRatio} of entries) {
       if (!isIntersecting || intersectionRatio < .35) continue;
-      const key = target.dataset.feature;
-      if (!seen.has(key)) window.track?.('drop_impression/'+key+'/'+lang);
+      const key = target.dataset.feature + "/" + lang;
+      if (!seen.has(key)) window.track?.('drop_impression/'+key);
       seen.add(key);
       impressions.unobserve(target);
     }
   }, {threshold:.35});
-  const tag = key => movie => discovery[movie.id]?.tags?.includes(key);
-  const theme = (id,section,ja,en) => ({id,section,ja,en,match:tag(id),query:'theme='+id});
-  const month = new Date().getMonth()+1;
-  const winter = month===12 || month<=2;
-  const seasonal = month===10 ? ['supernatural','ハロウィンの怪談','Ghosts for Halloween'] :
-    winter ? ['heartwarming','冬の夜に、心温まる一本','Warm stories for winter nights'] :
-    month>=6 && month<=8 ? ['survival','夏の夜のサバイバル','Summer survival nights'] :
-    ['drama','季節の変わり目に観るドラマ','Drama for a changing season'];
-  const choices = [
-    {id:'intense',section:'THE HORROR EDIT',ja:'本気で怖い映画',en:'For a serious scare',match:m=>m.scare>=4,query:'scare=high'},
-    theme('psychological','MIND GAMES','心がざわつく心理スリラー','Inside the psychological thriller'),
-    theme('trapped','SURVIVAL EDIT','逃げ場のない映画','When there is no way out'),
-    {id:'rated',section:'HIDDEN GEMS',ja:'編集部セレクト · おすすめ度4.5以上',en:'Editor’s shelf · rated 4.5 or higher',match:m=>m.rating>=4.5,query:'rating=4.5'},
-    {...theme(seasonal[0],'SEASONAL EDIT',seasonal[1],seasonal[2]),id:'seasonal'},
-    theme('romance','MOOD EDIT','恋愛映画に浸る夜','A night for romance'),
-    {id:'coming',section:'COMING SOON',ja:'新作映画をチェック',en:'On the release calendar',page:'coming-soon.html'},
-    {id:'latest',section:'LATEST DROPS',ja:'新着レビューを読む',en:'Fresh from the journal',match:m=>Boolean(m.postedAt),query:'sort=date'},
-    theme('possession','THE HORROR EDIT','悪魔と悪魔祓い','Demons and exorcisms'),
-    theme('mystery','MIND GAMES','謎が深まるミステリー','Mysteries to unravel'),
-    theme('survival','SURVIVAL EDIT','極限状態を生き抜く','Against the odds'),
-    {id:'weekly',section:'LATEST DROPS',ja:'今週の映画特集',en:'This week’s feature',page:'features.html'},
-    {id:'gentle',section:'THE HORROR EDIT',ja:'ホラー初心者の最初の一本',en:'A gentler first scare',match:m=>m.scare!=null && m.scare<=2,query:'scare=low'}
-  ];
   // Rotate across visits. Keep the order fixed across re-renders and history traversal.
   let start = history.state?.cinemaStart;
   if (!Number.isInteger(start)) {
@@ -40,7 +17,7 @@
     try { start=Number(sessionStorage.getItem('horami.dropRotation')??start)+1;sessionStorage.setItem('horami.dropRotation',start); } catch {}
     history.replaceState({...history.state,cinemaStart:start},'');
   }
-  const order = choices.map((_,i)=>choices[(i+start)%choices.length]);
+  let order;
   let active = false;
   function measure() {
     if (!active) return;
@@ -70,17 +47,17 @@
   grid.addEventListener('load',scheduleMeasure,true);
   function insertDrops(){
     const cards=[...grid.children];
-    const available = order.filter(item => item.page || movies.some(item.match));
+    if(!catalogConfig) return;
+    const available = order ||= DropCatalog.order(catalogThemes,start,catalogConfig);
     available.forEach((item,i)=>{
       const anchor=cards[i*8+1];
       if(!anchor)return;
       const link=document.createElement('a');
       link.className='cinema-drop';
       link.dataset.feature=item.id;
-      link.dataset.section=item.section;
       link.dataset.track='drop_click/'+item.id+'/'+lang;
-      link.href=item.page ? item.page+'?lang='+lang : 'index.html?lang='+lang+'&'+item.query+'#collection';
-      link.innerHTML='<span class="drop-art" aria-hidden="true"></span><span class="drop-copy"><small>'+esc(item.section)+'</small><strong>'+esc(t(item.ja,item.en))+'</strong><i aria-hidden="true">↗︎</i></span>';
+      link.href=DropCatalog.url(item,lang);
+      link.innerHTML='<img loading="'+(i ? 'lazy' : 'eager')+'" src="'+esc(item.image)+'" width="'+item.imageWidth+'" height="'+item.imageHeight+'" alt=""><span class="drop-copy"><small>'+esc(item.label)+'</small><strong>'+esc(t(item.titleJa,item.titleEn))+'</strong><span class="drop-arrow" aria-hidden="true">→</span></span>';
       anchor.before(link);
       if(impressions) impressions.observe(link);
     });
