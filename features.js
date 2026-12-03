@@ -4,7 +4,7 @@ function translate() {
   document.querySelectorAll('[data-ja]').forEach(el=>el.textContent=el.dataset[lang]);
   const en = lang==='en';
   document.title=(en?'Features & rankings':'特集・ランキング')+' | HORAMI CINEMA';
-  document.querySelector('#language').textContent=en?'日本語 ↗':'EN ↗';
+  document.querySelector('#language').textContent=en?'JP':'EN';
   for(const a of document.querySelectorAll('[data-edition]'))a.href=a.dataset.edition+(en?'-en':'')+'.html';
   showEdition();
   document.querySelectorAll('[data-review]').forEach(a=>a.href='reviews/'+a.dataset.review+(en?'-en':'')+'.html');

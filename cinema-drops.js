@@ -46,15 +46,29 @@
     if (!active) return;
     const nodes = [...grid.children];
     const sizes = nodes.map(node=>Math.ceil((node.getBoundingClientRect().height+12)/4));
-    nodes.forEach((node,i)=>node.style.gridRowEnd='span '+sizes[i]);
+    const columns = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+    const heights = Array(columns).fill(1);
+    nodes.forEach((node,i)=>{
+      const row = Math.min(...heights);
+      const column = heights.indexOf(row);
+      const position = row+' / '+(column+1)+' / span '+sizes[i]+' / span 1';
+      if(node.style.gridArea!==position) node.style.gridArea=position;
+      heights[column]+=sizes[i];
+    });
   }
-  const resize = 'ResizeObserver' in window && new ResizeObserver(measure);
-  window.decorateCinema = (visible,browse) => {
-    active=false;
-    resize?.disconnect();
-    if(impressions) impressions.disconnect();
-    grid.classList.remove('cascade');
-    if (!browse || !visible.length) return;
+  let frame = 0;
+  function scheduleMeasure() {
+    if (frame) return;
+    frame = requestAnimationFrame(() => {
+      frame = 0;
+      measure();
+    });
+  }
+  const resize = 'ResizeObserver' in window ? new ResizeObserver(scheduleMeasure) : null;
+  window.addEventListener('resize',scheduleMeasure);
+  document.fonts?.addEventListener('loadingdone',scheduleMeasure);
+  grid.addEventListener('load',scheduleMeasure,true);
+  function insertDrops(){
     const cards=[...grid.children];
     const available = order.filter(item => item.page || movies.some(item.match));
     available.forEach((item,i)=>{
@@ -63,12 +77,18 @@
       const link=document.createElement('a');
       link.className='cinema-drop';
       link.dataset.feature=item.id;
+      link.dataset.section=item.section;
       link.dataset.track='drop_click/'+item.id+'/'+lang;
       link.href=item.page ? item.page+'?lang='+lang : 'index.html?lang='+lang+'&'+item.query+'#collection';
-      link.innerHTML='<span class="drop-copy"><small>'+esc(item.section)+'</small><strong>'+esc(t(item.ja,item.en))+'</strong><i aria-hidden="true">↗︎</i></span>';
+      link.innerHTML='<span class="drop-art" aria-hidden="true"></span><span class="drop-copy"><small>'+esc(item.section)+'</small><strong>'+esc(t(item.ja,item.en))+'</strong><i aria-hidden="true">↗︎</i></span>';
       anchor.before(link);
       if(impressions) impressions.observe(link);
     });
+  }
+  window.decorateCinema = (visible,browse) => {
+    resize?.disconnect();
+    if(impressions) impressions.disconnect();
+    if(browse && visible.length) insertDrops();
     if(resize) {
       active=true;grid.classList.add('cascade');measure();
       for(const node of grid.children) resize.observe(node);

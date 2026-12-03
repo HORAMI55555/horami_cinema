@@ -30,19 +30,16 @@ html body{isolation:isolate;background-image:none!important;background-color:tra
 .page-scenery{position:fixed;inset:0;height:100vh;height:100lvh;z-index:-1;pointer-events:none;background:#d9f5f4 url('assets/crystal-ribbons.png') center top/cover no-repeat}
 .news-page>.page-scenery{background-image:url('assets/news-crystal-world.png')}
 .gacha-page>.page-scenery{background-image:linear-gradient(#e8ffff24,#e8ffff24),url('assets/gacha-page-background-v18.jpeg')}
-@media (max-width: 600px) {
-  .home-journal > .page-scenery {
-    background-image: linear-gradient(#ddf7f6, #d9f5f4);
-  }
-  /* Fit the entire ribbon artwork across the phone. Its upper curls frame the wordmark. */
-  .home-journal > .page-scenery::before {
-    content: "";
-    position: absolute;
-    inset-inline: 0;
-    top: calc(env(safe-area-inset-top, 0px) - clamp(38px, 11vw, 62px) - 18px);
-    aspect-ratio: 2 / 3;
-    background: url('assets/crystal-ribbons.png') center top / 100% auto no-repeat;
-    -webkit-mask-image: linear-gradient(transparent, black 5%, black 86%, transparent);
-    mask-image: linear-gradient(transparent, black 5%, black 86%, transparent);
+
+@media (max-width:840px) {
+  html {background:#d9f5f4 url('assets/crystal-ribbons.png') center / cover fixed no-repeat}
+  .page-scenery {
+    --above:max(20px,env(safe-area-inset-top));
+    --below:max(32px,env(safe-area-inset-bottom));
+    inset:calc(0px - var(--above)) 0 auto;
+    height:calc(100vh + var(--above) + var(--below));
+    height:calc(100lvh + var(--above) + var(--below));
+    background-position:center;
+    transform:translateZ(0);
   }
 }

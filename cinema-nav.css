@@ -1,4 +1,4 @@
-.site-header.cinema-nav{display:flex!important;align-items:center!important;flex-direction:row!important;position:relative;z-index:20;overflow:visible}
+.site-header.cinema-nav{display:flex!important;align-items:center!important;flex-direction:row!important;position:sticky;top:env(safe-area-inset-top,0px);backdrop-filter:blur(12px);z-index:20;overflow:visible}
 .site-header.cinema-nav .header-nav{display:flex!important;margin-left:auto;width:auto;flex-wrap:nowrap}
 .cinema-nav #menu-trigger,.cinema-nav #cinema-menu .menu-quiz{display:none}
 #collection .section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}
@@ -35,3 +35,6 @@ html[lang=en] #collection #categories{display:grid;grid-template-columns:repeat(
 @media(max-width:600px){body.home-journal{background-position:center -58px}}
 
 body:not(.home-journal) .cinema-nav #language{display:none!important}
+
+html:has(.cinema-nav) {scroll-padding-top:calc(82px + env(safe-area-inset-top,0px))}
+.cinema-nav #cinema-menu.is-open {max-height:calc(100dvh - 80px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));overflow-y:auto}
