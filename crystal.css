@@ -119,3 +119,10 @@ article:hover .film-name {text-decoration:underline;text-underline-offset:.16em}
  #collection #categories button {flex:none;white-space:nowrap;border-bottom-width:1px}
  #collection .browse-row #total {text-align:right;margin:2px 0 7px}
 }
+
+/* Keep the complete landscape artwork visible above its pearl-glass caption. */
+.cinema-drop.gacha-discovery {background:#e8f7f6}
+.gacha-discovery .drop-copy {position:relative;inset:auto;padding:10px 12px 12px;background:linear-gradient(115deg,#effbfa,#dbeeed 72%,#e9e9f6)}
+.gacha-discovery .drop-copy small {color:#3d6669}
+.gacha-discovery .drop-copy strong {color:#254e54}
+.gacha-discovery .drop-arrow {border-color:#fff;background:#ffffffaa}

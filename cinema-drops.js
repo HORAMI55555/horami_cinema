@@ -4,8 +4,9 @@
   const impressions = 'IntersectionObserver' in window && new IntersectionObserver(entries => {
     for (const {target,isIntersecting,intersectionRatio} of entries) {
       if (!isIntersecting || intersectionRatio < .35) continue;
-      const key = target.dataset.feature + "/" + lang;
-      if (!seen.has(key)) window.track?.('drop_impression/'+key);
+      if (!target.isConnected) continue;
+      const key = target.dataset.impression;
+      if (!seen.has(key)) window.track?.(key);
       seen.add(key);
       impressions.unobserve(target);
     }
@@ -45,8 +46,23 @@
   window.addEventListener('resize',scheduleMeasure);
   document.fonts?.addEventListener('loadingdone',scheduleMeasure);
   grid.addEventListener('load',scheduleMeasure,true);
+  function insertGachaCard(anchor) {
+    if (!anchor) return;
+    const link = document.createElement('a');
+    link.className = 'cinema-drop gacha-discovery';
+    link.href = 'gacha.html?lang=' + lang;
+    link.dataset.track = 'gacha_card_click/' + lang;
+    link.dataset.impression = 'gacha_card_impression/' + lang;
+    link.innerHTML = '<img src="assets/cinema-gacha-card.webp" width="768" height="512" loading="lazy" alt="">' +
+      '<span class="drop-copy"><small>CINEMA GACHA</small><strong>' +
+      t('今夜の一本は、運命まかせ。','Let fate pick your next film.') +
+      '</strong><span class="drop-arrow" aria-hidden="true">→</span></span>';
+    anchor.after(link);
+    if (impressions) impressions.observe(link);
+  }
   function insertDrops(){
     const cards=[...grid.children];
+    insertGachaCard(cards[4]);
     if(!catalogConfig) return;
     const available = order ||= DropCatalog.order(catalogThemes,start,catalogConfig);
     available.forEach((item,i)=>{
@@ -55,6 +71,7 @@
       const link=document.createElement('a');
       link.className='cinema-drop';
       link.dataset.feature=item.id;
+      link.dataset.impression='drop_impression/'+item.id+'/'+lang;
       link.dataset.track='drop_click/'+item.id+'/'+lang;
       link.href=DropCatalog.url(item,lang);
       link.innerHTML='<img loading="'+(i ? 'lazy' : 'eager')+'" src="'+esc(item.image)+'" width="'+item.imageWidth+'" height="'+item.imageHeight+'" alt=""><span class="drop-copy"><small>'+esc(item.label)+'</small><strong>'+esc(t(item.titleJa,item.titleEn))+'</strong><span class="drop-arrow" aria-hidden="true">→</span></span>';
