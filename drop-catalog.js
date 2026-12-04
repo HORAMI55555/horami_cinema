@@ -46,12 +46,16 @@ const DropCatalog = (() => {
     return [...items.slice(pivot), ...items.slice(0, pivot)];
   }
 
-  function order(themes, seed, config, now = new Date()) {
-    const eligible = themes.filter(theme => theme.ids.size >= config.matching.minimumDistinctWorks);
+  function seasonPriority(config, now = new Date()) {
     const parts = new Intl.DateTimeFormat('en', {year:'numeric', month:'2-digit', day:'2-digit',
       timeZone:config.seasonalPolicy.timezone}).formatToParts(now);
     const date = Object.fromEntries(parts.map(part => [part.type, part.value]));
-    const rank = theme => seasonalRank(theme, date.month + '-' + date.day, Number(date.year));
+    return theme => seasonalRank(theme, date.month + '-' + date.day, Number(date.year));
+  }
+
+  function order(themes, seed, config, now = new Date()) {
+    const eligible = themes.filter(theme => theme.ids.size >= config.matching.minimumDistinctWorks);
+    const rank = seasonPriority(config, now);
     const seasonal = rotate(eligible.filter(theme => theme.seasonalPriority), seed).sort((a,b) => rank(b)-rank(a));
     const regular = eligible.filter(theme => !theme.seasonalPriority);
     // Alternate contrasting portions of the editorial sequence across visits.
@@ -70,5 +74,5 @@ const DropCatalog = (() => {
     return response.json();
   }
   const ready = json('cinema-drops-config').catch(() => null);
-  return {classify, order, url, ready, json};
+  return {classify, order, seasonPriority, url, ready, json};
 })();

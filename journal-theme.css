@@ -47,5 +47,5 @@ html body{isolation:isolate;background-image:none!important;background-color:tra
 @media (max-width:600px) {
   /* Frame the wordmark with the original full-width ribbon artwork while
      the continuous scenery beneath it covers the rest of the viewport. */
-  .home-journal > .page-scenery::before {content:"";position:absolute;inset-inline:0;top:calc(var(--above) - clamp(40px,12vw,65px));aspect-ratio:2/3;background:url('assets/crystal-ribbons.png') center top / 100% auto no-repeat;mask-image:linear-gradient(black 72%,transparent);-webkit-mask-image:linear-gradient(black 72%,transparent)}
+  :is(.home-journal,.features-page) > .page-scenery::before {content:"";position:absolute;inset-inline:0;top:calc(var(--above) - clamp(40px,12vw,65px));aspect-ratio:2/3;background:url('assets/crystal-ribbons.png') center top / 100% auto no-repeat;mask-image:linear-gradient(black 72%,transparent);-webkit-mask-image:linear-gradient(black 72%,transparent)}
 }

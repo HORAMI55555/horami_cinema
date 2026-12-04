@@ -1,24 +1,40 @@
-.features{max-width:1000px;width:92%;margin:32px auto 70px;color:#164349;font-family:Georgia,'Noto Serif JP',serif}
-.features h1{font-size:clamp(26px,4vw,44px);letter-spacing:.04em;font-weight:500}
-.features a{color:inherit;text-decoration:none}.features a:hover{text-decoration:underline}
-.features .feature-story,.rankings section{background:#f4ffffe0;border:1px solid white;border-radius:18px;box-shadow:0 6px 20px #34686e19}
-.feature-story{display:grid;grid-template-columns:1fr minmax(100px,29%);align-items:center;overflow:hidden}
-.feature-story div{padding:clamp(15px,3vw,32px)}.feature-story img{width:100%;aspect-ratio:1.5;object-fit:cover}
-.features h2{font-size:clamp(18px,2.5vw,28px);font-weight:500}.features p{font-size:13px}
-.rankings{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:15px}
-.rankings section{padding:16px}.rank{display:grid;grid-template-columns:42px 1.5em 1fr auto;align-items:center;gap:8px;padding:8px 0;border-top:1px solid #bdd8d7}
-.rank img{width:42px;height:42px;object-fit:cover;border-radius:6px}
-.features,.features h1,.features h2{color:#215965}
-.rankings section{background:linear-gradient(115deg,#f3fffc95,#d8f1ef97,#e7e2f498);backdrop-filter:blur(7px);box-shadow:inset 0 1px 3px white,0 5px 20px #50919429}
-.features .feature-story{display:flex;position:relative;isolation:isolate;align-items:end;min-height:clamp(230px,28vw,345px);background:#174c56;border-color:#efffff;box-shadow:0 8px 28px #18495135}
-.feature-story img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 56%;z-index:-2}
-.feature-story::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#092e39f5,#1033458c 58%,transparent),linear-gradient(110deg,#264b5e56,transparent)}
-.features .feature-story div{color:#f0fffc;text-shadow:0 1px 4px #0a2934;padding:clamp(18px,4vw,35px);line-height:1.6}
-.features .feature-story h2{color:inherit;margin:.2em 0;font-size:clamp(24px,4vw,43px)}
-#weekly-picks{scroll-margin-top:15px}#weekly-picks[hidden]{display:none}
-.weekly-film{display:flex;align-items:center;gap:14px;padding:8px;border-bottom:1px solid #a1cbcc70}.weekly-film img{width:48px;height:48px;object-fit:cover;border-radius:9px}
+.features {width:min(100%,1000px);margin:clamp(22px,4vw,44px) auto 65px;color:var(--journal-text);font-family:var(--journal-serif)}
+.features h1 {margin:0 0 .65em;font-size:clamp(25px,3vw,39px);font-weight:500;line-height:1.25;letter-spacing:.015em}
+.features h2 {margin:0 0 .6em;font-size:clamp(18px,2vw,26px);font-weight:500}
+.features a {color:inherit;text-decoration:none}
+.features a:focus-visible,.directory-heading button:focus-visible {outline:2px solid #286a70;outline-offset:2px}
+.features p {font:13px/1.7 system-ui,sans-serif}
+.features .feature-story {display:flex;align-items:center;gap:clamp(12px,3vw,36px);padding:clamp(8px,1.3vw,16px);border:1px solid #ffffffb3;border-radius:14px;background:linear-gradient(116deg,#f5fffcdf,#e5f4f3cc);color:var(--journal-title)}
+.feature-story img {order:-1;display:block;width:auto;height:auto;max-height:225px;max-width:47%;border-radius:8px}
+.feature-story div {flex:1;min-width:0;padding:4px clamp(3px,1.5vw,18px) 4px 0}
+.feature-story div > span:first-child,.directory-heading button {font:500 12px/1.5 system-ui,sans-serif}
+.feature-story div > span:last-of-type {font:14px/1.65 system-ui,sans-serif;color:var(--journal-text)}
+.features .feature-story h2 {margin:.28em 0;font-size:clamp(20px,2.65vw,34px);line-height:1.3;text-wrap:balance}
+#feature-action {display:block;margin-top:.7em;font:500 12px/1.5 system-ui,sans-serif}
+.feature-story:hover #feature-action,.rank:hover span,.weekly-film:hover span {text-decoration:underline;text-underline-offset:3px}
 
-.drop-directory {margin:22px 0;border-block:1px solid #87adaa;padding:12px 3px}
-.drop-directory summary {cursor:pointer;font:500 1.1rem/1.7 var(--journal-serif)}
-.drop-directory nav {position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:4px 15px;margin-top:10px}
-.drop-directory a {padding:6px 0;color:#244e52;font:14px/1.6 system-ui;text-decoration-thickness:1px;text-underline-offset:4px}
+.drop-directory {margin:clamp(19px,3vw,32px) 0}
+.directory-heading {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.directory-heading h2 {margin:0}
+.directory-heading button {padding:8px 2px;min-height:40px;border:0;border-radius:0;box-shadow:none;background:transparent;color:#31585e;cursor:pointer}
+#directory-links {position:static;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.features .directory-card {display:grid;grid-template-columns:minmax(0,40%) 1fr;align-items:center;gap:clamp(7px,1vw,14px);padding-right:8px;border-radius:9px;overflow:hidden;border:1px solid #ffffffba;background:#f3fcf7cd;color:var(--journal-title);font:500 clamp(14px,1.3vw,19px)/1.45 var(--journal-serif);text-wrap:balance}
+.directory-card img {width:100%;height:auto;display:block}
+.directory-card:hover span {text-decoration:underline;text-underline-offset:3px}
+.rankings {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px}
+.features .rankings section {padding:clamp(12px,2vw,20px);border:1px solid #ffffffa6;border-radius:12px;box-shadow:none;background:#f0faf7c9;backdrop-filter:none}
+.rank {display:grid;grid-template-columns:42px 1.4em minmax(0,1fr) auto;align-items:center;gap:9px;padding:8px 0;border-top:1px solid #accbc780}
+.rank img,.weekly-film img {width:42px;height:42px;object-fit:cover;border-radius:5px}
+.rank strong,.rank small {font:500 13px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.rank small {display:flex;align-items:center;gap:4px}
+.rating-list .rank small::before {content:"★";color:#387b77}
+.scare-list .rank small::before {content:"";width:1em;height:1em;background:url('assets/ghost.svg') center/contain no-repeat}
+#weekly-picks[hidden] {display:none}
+.weekly-film {display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #a1cbcc70}
+.features > section:last-child {margin-top:24px}
+@media(max-width:720px) {
+  #directory-links {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .features {padding-inline:4px}
+  .feature-story img {max-width:38%}
+  .feature-story div > span:last-of-type {font-size:12px}
+}

@@ -126,7 +126,7 @@ body:not(.editor-page){padding-top:8px}.site-header{min-height:52px!important;pa
 }
 /* V11: mobile signature, matched capsule machines and explicit mode switch. */
 @media(max-width:600px){
- .journal-intro .glass-wordmark{width:min(348px,92.4%)!important;margin:16px auto 0!important;}
+ .journal-intro .glass-wordmark{width:min(348px,92.4%)!important;margin:16px auto 0!important;translate:0 clamp(15px,4.8vw,22px);}
 }
 .gacha-mode-toolbar{display:flex;justify-content:flex-end;margin:0 0 8px;}
 #gacha-mode{font:600 12px/1.5 'DM Sans','Noto Sans JP',sans-serif;color:#564568;border:1px solid #c7b9df;background:linear-gradient(120deg,#fff9,#e4d9f9dd);padding:9px 16px;border-radius:24px;cursor:pointer;box-shadow:0 3px 15px #82729b18;}

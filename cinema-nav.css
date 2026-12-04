@@ -43,3 +43,8 @@ html:has(body > .cinema-nav) {padding-top:0;padding-inline:0}
 body:not(.editor-page):has(> .cinema-nav) {--nav-gutter:clamp(8px,3vw,42px);padding:0 var(--nav-gutter)}
 @media(max-width:840px){body:not(.editor-page):has(> .cinema-nav){--nav-gutter:8px}}
 body > .site-header.cinema-nav {box-sizing:border-box;top:0;width:auto;max-width:none;margin:0 calc(-1 * var(--nav-gutter));border:0;border-bottom:1px solid #ffffffcf;border-radius:0;box-shadow:0 1px 6px #24555c12;background:linear-gradient(105deg,#e6fbf9db,#edf8f7bf);padding:calc(7px + env(safe-area-inset-top,0px)) max(12px,env(safe-area-inset-right),calc((100% - 1280px)/2)) 7px max(12px,env(safe-area-inset-left),calc((100% - 1280px)/2))!important}
+
+@media(min-width:841px){
+  html:has(.cinema-nav){--desktop-nav-height:clamp(67px,5.6vw,78px);scroll-padding-top:calc(var(--desktop-nav-height) + 12px + env(safe-area-inset-top,0px))}
+  body > .site-header.cinema-nav{min-height:calc(var(--desktop-nav-height) + env(safe-area-inset-top,0px))!important}
+}

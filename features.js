@@ -1,17 +1,39 @@
 let lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'ja';
 let catalogThemes = [];
+const directoryToggle = document.querySelector('#directory-toggle');
+const narrowDirectory = matchMedia('(max-width: 600px)');
 function updateDirectory() {
   const directory = document.querySelector('.drop-directory');
-  const links = catalogThemes.map(theme => {
+  const expanded = directoryToggle.getAttribute('aria-expanded') === 'true';
+  const count = narrowDirectory.matches ? 2 : 4;
+  const themes = expanded ? catalogThemes : catalogThemes.slice(0,count);
+  const links = themes.map(theme => {
     const a = document.createElement('a');
+    a.className = 'directory-card';
     a.href = DropCatalog.url(theme,lang);
-    a.textContent = lang === 'en' ? theme.titleEn : theme.titleJa;
+    const img = document.createElement('img');
+    Object.assign(img,{src:theme.image, width:theme.imageWidth, height:theme.imageHeight, alt:'', loading:'lazy'});
+    const caption = document.createElement('span');
+    caption.textContent = lang === 'en' ? theme.titleEn : theme.titleJa;
+    a.append(img,caption);
     return a;
   });
   directory.querySelector('nav').replaceChildren(...links);
+  directoryToggle.textContent = expanded ? (lang==='en'?'Show fewer':'閉じる') :
+    (lang==='en'?'View all edits':'すべての特集を見る')+' ('+catalogThemes.length+')';
   directory.hidden = !links.length;
 }
-DropCatalog.ready.then(config => {catalogThemes = config?.themes || []; updateDirectory();});
+directoryToggle.onclick = () => {
+  directoryToggle.setAttribute('aria-expanded',String(directoryToggle.getAttribute('aria-expanded') !== 'true'));
+  updateDirectory();
+};
+narrowDirectory.addEventListener('change',updateDirectory);
+DropCatalog.ready.then(config => {
+  if (!config) return;
+  const rank = DropCatalog.seasonPriority(config);
+  catalogThemes = [...config.themes].sort((a,b)=>rank(b)-rank(a));
+  updateDirectory();
+});
 function translate() {
   document.documentElement.lang=lang;
   document.querySelectorAll('[data-ja]').forEach(el=>el.textContent=el.dataset[lang]);
