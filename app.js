@@ -1,5 +1,6 @@
 'use strict';
-let movies=[],lang=((new URLSearchParams(location.search).get('lang') || document.documentElement.lang)==='en'?'en':'ja'),category='all',limit=24,selected=null,discovery={},lastFocus=null;
+const pageSize = 24;
+let movies=[],lang=((new URLSearchParams(location.search).get('lang') || document.documentElement.lang)==='en'?'en':'ja'),category='all',limit=pageSize,selected=null,discovery={},lastFocus=null;
 const $=s=>document.querySelector(s),t=(ja,en)=>lang==='ja'?ja:en;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const watchKey = 'horami_cinema.watchlist.v1';
@@ -17,6 +18,8 @@ let catalogConfig, catalogThemes = [], activeDrop, previousHeading;
 let discoveryOrder = [];
 const restoredHome = performance.getEntriesByType('navigation')[0]?.type === 'back_forward'
   ? history.state?.randomDiscoveryHome : null;
+
+const isHorror = movie => movie.scare !== null;
 
 function initializeDiscovery(reviews) {
   const remaining = new Map();
@@ -37,7 +40,14 @@ function initializeDiscovery(reviews) {
     const j = Math.floor(Math.random() * (i + 1));
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
   }
-  discoveryOrder = restored.concat(shuffled);
+  if (restored.length) {
+    discoveryOrder = restored.concat(shuffled);
+    return;
+  }
+
+  const horror = shuffled.filter(isHorror).slice(0, pageSize);
+  const priorityIds = new Set(horror.map(movie => movie.id));
+  discoveryOrder = horror.concat(shuffled.filter(movie => !priorityIds.has(movie.id)));
 }
 
 function isDiscoveryBrowse() {
@@ -97,7 +107,7 @@ $('#filters-toggle').onclick=()=>{
 };
 $('#reset-filters').onclick=()=>{
   for(const [id,initial] of Object.entries(detailFilters)) $('#'+id).value=initial;
-  limit=24;renderCards();$('#filters-toggle').focus();
+  limit=pageSize;renderCards();$('#filters-toggle').focus();
 };
 function paintWatchFilter() {
   const button = $('#watch-filter');
@@ -119,7 +129,7 @@ function toggleSaved(id,place,notice) {
 }
 $('#watch-filter').onclick = () => {
   watchOnly = !watchOnly;
-  limit = 24;
+  limit = pageSize;
   renderCards();
 };
 
@@ -168,7 +178,7 @@ function renderCards(){
    if(address.href!==location.href)history.replaceState(history.state,'',address);
  }
  syncFilterPanel();paintWatchFilter();$('#error').textContent='';document.querySelectorAll('[data-mood]').forEach(b=>{b.classList.toggle('chosen',b.dataset.mood===$('#mood-filter').value);b.setAttribute('aria-pressed',String(b.dataset.mood===$('#mood-filter').value))});const sort=$('#sort').value,q=norm($('#search').value);const browse = isDiscoveryBrowse();
-let list = browse ? discoveryOrder : movies.filter(m=>(!activeDrop || activeDrop.ids.has(m.id))&&(!watchOnly||watchlist.has(m.id))&&matchExtra(m)&&(!q||norm(m.jp+' '+m.en+' '+(m.cast||'')+' '+(m.castEn||'')).includes(q))&&(category==='all'||(category==='horror'&&m.scare!==null)||(category==='films'&&m.scare===null)||(category==='series'&&m.format==='series'))&&(!sort.startsWith('scare-')||m.scare!==null));if (!browse) list.sort((a,b)=>sort==='rating'?(b.rating??-1)-(a.rating??-1):sort==='year'?(b.year??0)-(a.year??0)||a.en.localeCompare(b.en):sort==='scare-high'?b.scare-a.scare:sort==='scare-low'?a.scare-b.scare:(b.postedAt??0)-(a.postedAt??0));$('#empty-results p').textContent = watchOnly && !watchlist.size
+let list = browse ? discoveryOrder : movies.filter(m=>(!activeDrop || activeDrop.ids.has(m.id))&&(!watchOnly||watchlist.has(m.id))&&matchExtra(m)&&(!q||norm(m.jp+' '+m.en+' '+(m.cast||'')+' '+(m.castEn||'')).includes(q))&&(category==='all'||(category==='horror'&&isHorror(m))||(category==='films'&&!isHorror(m))||(category==='series'&&m.format==='series'))&&(!sort.startsWith('scare-')||m.scare!==null));if (!browse) list.sort((a,b)=>sort==='rating'?(b.rating??-1)-(a.rating??-1):sort==='year'?(b.year??0)-(a.year??0)||a.en.localeCompare(b.en):sort==='scare-high'?b.scare-a.scare:sort==='scare-low'?a.scare-b.scare:(b.postedAt??0)-(a.postedAt??0));$('#empty-results p').textContent = watchOnly && !watchlist.size
   ? t('作品を開いて「観たいリストに追加」を押すと、ここに並びます。','Open a title and add it to your watchlist to see it here.')
   : t('条件に合う作品が見つかりませんでした。','No titles match your search and filters.');
 $('#empty-results').hidden = !movies.length || list.length > 0;$('#total').textContent=list.length===movies.length ? movies.length+t('件のレビュー',' reviews') : list.length+t('作品 ／ ',' of ')+movies.length+t('件',' titles');
@@ -187,11 +197,11 @@ $('#language').onclick=()=>{lang=lang==='ja'?'en':'ja';render()};$('#clear-searc
   $('#mood-filter').value = '';
   $('#sort').value = 'browse';
   category = 'all';
-  limit = 24;
+  limit = pageSize;
   render();
   $('#search').focus();
 };
-$('#search').oninput=()=>{limit=24;renderCards()};$('#sort').onchange=()=>{limit=24;renderCards();window.track?.('sort/'+$('#sort').value)};$('#more').onclick=()=>{limit+=24;renderCards()};$('#categories').onclick=e=>{if(e.target.dataset.category){if(category===e.target.dataset.category)return;category=e.target.dataset.category;window.track?.('category/'+category);limit=24;render()}};$('#cards').onclick=e=>{const save=e.target.closest('[data-save-card]');
+$('#search').oninput=()=>{limit=pageSize;renderCards()};$('#sort').onchange=()=>{limit=pageSize;renderCards();window.track?.('sort/'+$('#sort').value)};$('#more').onclick=()=>{limit+=pageSize;renderCards()};$('#categories').onclick=e=>{if(e.target.dataset.category){if(category===e.target.dataset.category)return;category=e.target.dataset.category;window.track?.('category/'+category);limit=pageSize;render()}};$('#cards').onclick=e=>{const save=e.target.closest('[data-save-card]');
  if(save){const id=save.dataset.saveCard;toggleSaved(id,'card',$('#card-notice'));renderCards();(document.querySelector('[data-save-card="'+CSS.escape(id)+'"]')||$('#watch-filter')).focus({preventScroll:true});return}
  const b=e.target.closest('[data-id]');if(b){if(activeDrop)window.track?.('drop_movie_click/'+activeDrop.id+'/'+b.dataset.id);window.track?.('movie_card/'+b.dataset.id+'/'+lang);open(movies.find(x=>x.id===b.dataset.id))}};$('#dialog').onclick=e=>{
   if (selected && e.target.closest('#watch-save')) {
@@ -219,4 +229,4 @@ if (restoreBrowse) requestAnimationFrame(() => window.scrollTo({top: restoredHom
 const requested=new URLSearchParams(location.search).get('review');if(requested){const found=movies.find(m=>m.id===requested);if(found)open(found)}}).catch(()=>$('#error').textContent=t('レビューを読み込めませんでした。再読み込みしてください。','Could not load reviews. Please reload.'));render();
 
 
-for(const id of ['scare-filter','rating-filter','mood-filter'])$('#'+id).onchange=()=>{limit=24;renderCards();window.track?.('filter/'+id+'/'+encodeURIComponent($('#'+id).value||'all'))};
+for(const id of ['scare-filter','rating-filter','mood-filter'])$('#'+id).onchange=()=>{limit=pageSize;renderCards();window.track?.('filter/'+id+'/'+encodeURIComponent($('#'+id).value||'all'))};
