@@ -1,5 +1,5 @@
 'use strict';
-let movies=[],lang=(new URLSearchParams(location.search).get('lang')==='en'?'en':'ja'),category='all',limit=24,selected=null,discovery={},lastFocus=null;
+let movies=[],lang=((new URLSearchParams(location.search).get('lang') || document.documentElement.lang)==='en'?'en':'ja'),category='all',limit=24,selected=null,discovery={},lastFocus=null;
 const $=s=>document.querySelector(s),t=(ja,en)=>lang==='ja'?ja:en;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const watchKey = 'horami_cinema.watchlist.v1';
@@ -137,7 +137,19 @@ function norm(text) {
 }
 const safeUrl=u=>/^(https:\/\/|\.?\/?posters\/)/.test(u||'')?u:'';
 const stars=n=>n===null||n===undefined?'—':`<span class="rating-stars"><span class="star-track" aria-hidden="true">☆☆☆☆☆<span style="width:${n/5*100}%">★★★★★</span></span><small>${n}/5</small></span>`;
+function syncHomeMetadata(language) {
+ const alternate = document.querySelector('link[hreflang="' + language + '"][data-title]');
+ if (!alternate) return;
+ document.title = alternate.dataset.title;
+ for (const node of document.querySelectorAll('meta[property="og:title"], meta[name="twitter:title"]')) node.content = alternate.dataset.title;
+ for (const node of document.querySelectorAll('meta[name="description"], meta[property="og:description"], meta[name="twitter:description"]')) node.content = alternate.dataset.description;
+ document.querySelector('link[rel="canonical"]').href = alternate.href;
+ document.querySelector('meta[property="og:url"]').content = alternate.href;
+ document.querySelector('meta[property="og:locale"]').content = language === 'en' ? 'en_US' : 'ja_JP';
+ document.querySelector('meta[property="og:locale:alternate"]').content = language === 'en' ? 'ja_JP' : 'en_US';
+}
 function render(){
+ syncHomeMetadata(lang);
  const address=new URL(location.href); address.searchParams.set('lang',lang); history.replaceState(history.state,'',address);
  for(const a of document.querySelectorAll('[data-world-ja]')) a.href=a.dataset[lang==='ja'?'worldJa':'worldEn'];
  $('.home-pick').href='gacha.html?lang='+lang;
