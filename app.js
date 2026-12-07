@@ -16,16 +16,22 @@ let watchlist = readWatchlist();
 let watchOnly = false;
 let catalogConfig, catalogThemes = [], activeDrop, previousHeading;
 let discoveryOrder = [];
+let discoveryFirstCount = 0;
 const restoredHome = performance.getEntriesByType('navigation')[0]?.type === 'back_forward'
   ? history.state?.randomDiscoveryHome : null;
 
 const isHorror = movie => movie.scare !== null;
 
-function initializeDiscovery(reviews) {
+function initializeDiscovery(reviews, posterQuality) {
   const remaining = new Map();
   for (const movie of reviews) {
     if (!remaining.has(movie.id)) remaining.set(movie.id, movie);
   }
+
+  // If the quality file is unavailable, leave the starter batch empty.
+  const eligible = movie => posterQuality !== null && !Object.hasOwn(posterQuality, movie.id);
+  const clean = [...remaining.values()].filter(eligible);
+  discoveryFirstCount = Math.min(pageSize, clean.length);
 
   const restored = [];
   for (const id of restoredHome?.ids ?? []) {
@@ -40,14 +46,23 @@ function initializeDiscovery(reviews) {
     const j = Math.floor(Math.random() * (i + 1));
     [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
   }
-  if (restored.length) {
-    discoveryOrder = restored.concat(shuffled);
+
+  const order = restored.concat(shuffled);
+  const starter = order.slice(0, discoveryFirstCount);
+  const horrorCount = Math.min(discoveryFirstCount, clean.filter(isHorror).length);
+  if (restored.length >= discoveryFirstCount && starter.every(eligible) &&
+      starter.filter(isHorror).length === horrorCount) {
+    discoveryOrder = order;
     return;
   }
 
-  const horror = shuffled.filter(isHorror).slice(0, pageSize);
-  const priorityIds = new Set(horror.map(movie => movie.id));
-  discoveryOrder = horror.concat(shuffled.filter(movie => !priorityIds.has(movie.id)));
+  const priority = order.filter(movie => eligible(movie) && isHorror(movie)).slice(0, pageSize);
+  if (priority.length < discoveryFirstCount) {
+    priority.push(...order.filter(movie => eligible(movie) && !isHorror(movie))
+      .slice(0, discoveryFirstCount - priority.length));
+  }
+  const priorityIds = new Set(priority.map(movie => movie.id));
+  discoveryOrder = priority.concat(order.filter(movie => !priorityIds.has(movie.id)));
 }
 
 function isDiscoveryBrowse() {
@@ -182,11 +197,12 @@ let list = browse ? discoveryOrder : movies.filter(m=>(!activeDrop || activeDrop
   ? t('作品を開いて「観たいリストに追加」を押すと、ここに並びます。','Open a title and add it to your watchlist to see it here.')
   : t('条件に合う作品が見つかりませんでした。','No titles match your search and filters.');
 $('#empty-results').hidden = !movies.length || list.length > 0;$('#total').textContent=list.length===movies.length ? movies.length+t('件のレビュー',' reviews') : list.length+t('作品 ／ ',' of ')+movies.length+t('件',' titles');
-$('#count').textContent=list.length+t('作品',' titles');$('#cards').innerHTML=list.slice(0,limit).map(m=>`<article><button type="button" class="bookmark" data-save-card="${esc(m.id)}" aria-pressed="${watchlist.has(m.id)}" aria-label="${esc(t(m.jp,m.en)+t('の観たいリスト登録を切り替える',': toggle watchlist'))}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="cover ${esc(m.style)}" data-id="${esc(m.id)}" aria-label="${esc(t(m.jp,m.en))}">${safeUrl(m.posterUrl)?`<img class="poster-image" src="${esc(safeUrl(m.posterUrl))}" width="${(window.posterDimensions?.(m.id)||[1,1])[0]}" height="${(window.posterDimensions?.(m.id)||[1,1])[1]}" loading="lazy" alt="${esc(t(m.jp,m.en))}" referrerpolicy="no-referrer">`:`<strong>${esc(t(m.jp,m.en))}</strong>`}</button><div class="film-caption">
+const visibleLimit = browse ? discoveryFirstCount + (limit - pageSize) : limit;
+$('#count').textContent=list.length+t('作品',' titles');$('#cards').innerHTML=list.slice(0,visibleLimit).map(m=>`<article><button type="button" class="bookmark" data-save-card="${esc(m.id)}" aria-pressed="${watchlist.has(m.id)}" aria-label="${esc(t(m.jp,m.en)+t('の観たいリスト登録を切り替える',': toggle watchlist'))}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="cover ${esc(m.style)}" data-id="${esc(m.id)}" aria-label="${esc(t(m.jp,m.en))}">${safeUrl(m.posterUrl)?`<img class="poster-image" src="${esc(safeUrl(m.posterUrl))}" width="${(window.posterDimensions?.(m.id)||[1,1])[0]}" height="${(window.posterDimensions?.(m.id)||[1,1])[1]}" loading="lazy" alt="${esc(t(m.jp,m.en))}" referrerpolicy="no-referrer">`:`<strong>${esc(t(m.jp,m.en))}</strong>`}</button><div class="film-caption">
 <button class="film-name" data-id="${esc(m.id)}">${esc(t(m.jp,m.en))}</button>
 <div class="film-meta">${m.year||t('公開年未確認','Year unconfirmed')} · ${m.format==='series'?t('シリーズ','Series'):m.scare!==null?t('ホラー・スリラー','Horror & thriller'):t('映画','Film')}</div>
 <div class="film-scores"><span><span class="sr-only">${t('おすすめ度','Recommended')}</span><b aria-hidden="true">★</b> ${m.rating==null?'—':m.rating.toFixed(1)}</span>
-${m.scare==null?'':`<span><span class="sr-only">${t('ホラー度','Scare')}</span><img src="assets/ghost.svg" alt=""> ${m.scare.toFixed(1)}</span>`}</div></div></article>`).join('');window.decorateCinema?.(list.slice(0,limit), browse);$('#more').hidden=list.length<=limit;$('#more').textContent=t('もっと見る','Show more');}
+${m.scare==null?'':`<span><span class="sr-only">${t('ホラー度','Scare')}</span><img src="assets/ghost.svg" alt=""> ${m.scare.toFixed(1)}</span>`}</div></div></article>`).join('');window.decorateCinema?.(list.slice(0,visibleLimit), browse);$('#more').hidden=list.length<=visibleLimit;$('#more').textContent=t('もっと見る','Show more');}
 function open(m){const changed=selected?.id!==m.id;if(!selected)lastFocus=document.activeElement;selected=m;const part=(j,e,ja,en)=>{const v=t(ja,en);return v?`<h3>${t(j,e)}</h3><p class="review-text">${esc(v)}</p>`:''};if(changed){window.track?.('review/'+m.id+'/'+lang+'/'+category);window.track?.('review_view/modal/'+m.id+'/'+lang);}$('#dialog').innerHTML=`<div class="overlay"><section class="modal" role="dialog" aria-modal="true" aria-label="${esc(t(m.jp,m.en))}"><button class="close" aria-label="${t('閉じる','Close')}">×</button><div class="modal-banner jewel-display"><span class="jewel-caption" aria-hidden="true">THE HORAMI COLLECTION</span><div class="jewel-poster-frame"><img src="${esc(safeUrl(m.posterUrl))}" alt="${esc(t(m.jp,m.en))}"></div><span class="jewel-base" aria-hidden="true"></span><span class="jewel-glint glint-left" aria-hidden="true">✧</span><span class="jewel-glint glint-right" aria-hidden="true">✦</span></div><span class="eyebrow">${m.format==='series'?'SERIES':'FILM'} ${m.year||''}</span><h2><a href="reviews/${encodeURIComponent(m.id)}${t('','-en')}.html" data-track="review-page/${esc(m.id)}">${esc(t(m.jp,m.en))} <small aria-hidden="true">↗</small></a></h2><div class="modal-ratings"><span><b>${t('おすすめ度','Recommended')}</b>${stars(m.rating)}</span>${m.scare!==null?`<span><b>${t('ホラー度','Scare')}</b>${ghosts(m.scare)}</span>`:''}</div><button type="button" class="secondary" id="watch-save"></button><span role="status" id="watch-notice"></span><p class="modal-hook">${esc(t(m.hook,m.hookEn))}</p>${part('あらすじ','Synopsis',m.synopsis,m.synopsisEn)}${part('ホラみちゃんの本音','My thoughts',m.review,m.reviewEn||'English translation has not been added to this archived review yet.')}${window.relatedEdition?.(m.id)||''}${vod(m)}${part('主な出演者','Cast',m.cast,m.castEn)}${part('知るともっと面白い、豆知識。','A little movie trivia.',m.trivia,m.triviaEn)}${/^https:\/\//.test(m.sourceUrl||'')?`<p><a href="${esc(m.sourceUrl)}" target="_blank" rel="noreferrer">${t('出典','Source')} ↗</a></p>`:''}${/^https:\/\/www\.instagram\.com\/p\//.test(m.instagramUrl||'')?`<a class="primary" href="${esc(m.instagramUrl)}" target="_blank" rel="noreferrer">${t('Instagramで投稿を見る','Open Instagram post')} ↗</a>`:''}<p class="fine">${t('この映画、どう感じた？ 没入型ホラーリールと新着レビューは','What stayed with you? Find immersive horror reels and fresh reviews on')} <a href="https://www.instagram.com/dontlookback25/" target="_blank" rel="noopener">Instagram ↗</a></p></section></div>`;paintWatchButton();document.body.classList.add('dialog-open');$('#dialog .close').focus();}
 function close(){if(!selected)return;const id=selected.id;selected=null;$('#dialog').innerHTML='';document.body.classList.remove('dialog-open');(lastFocus?.isConnected ? lastFocus : (id && document.querySelector('[data-id="'+CSS.escape(id)+'"]')) || $('#watch-filter')).focus()}
 $('#language').onclick=()=>{lang=lang==='ja'?'en':'ja';render()};$('#clear-search').onclick = () => {
@@ -210,10 +226,15 @@ $('#search').oninput=()=>{limit=pageSize;renderCards()};$('#sort').onchange=()=>
     renderCards();
     return;
   }
-if(e.target.classList.contains('overlay')||e.target.closest('.close'))close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if(e.key==='Tab'&&selected){const nodes=[...$('#dialog').querySelectorAll('button,a[href]')],first=nodes[0],last=nodes.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});Promise.all([fetch('data/discovery.json').then(r=>r.json()).catch(()=>({})),fetch('data/reviews.json').then(r=>{if(!r.ok)throw Error();return r.json()})]).then(async ([meta,d])=>{
+if(e.target.classList.contains('overlay')||e.target.closest('.close'))close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if(e.key==='Tab'&&selected){const nodes=[...$('#dialog').querySelectorAll('button,a[href]')],first=nodes[0],last=nodes.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});Promise.all([fetch('data/discovery.json').then(r=>r.json()).catch(()=>({})),fetch('data/reviews.json').then(r=>{if(!r.ok)throw Error();return r.json()}),
+fetch('data/poster-quality.json', {cache: 'no-cache'}).then(r => {
+  if (!r.ok) throw Error();
+  return r.json();
+}).then(data => data && typeof data === 'object' && !Array.isArray(data) ? data : null).catch(() => null)
+]).then(async ([meta,d,posterQuality])=>{
  const [config,editorial] = await Promise.all([DropCatalog.ready, DropCatalog.json('cinema-drop-tags').catch(()=>({}))]);
  discovery=meta;movies=d;catalogConfig=config;
- initializeDiscovery(movies);
+ initializeDiscovery(movies, posterQuality);
  if(config){catalogThemes=DropCatalog.classify(config.themes,d,meta,editorial);
  activeDrop=catalogThemes.find(theme=>theme.id===new URLSearchParams(location.search).get('drop'));}
 const filters=new URLSearchParams(location.search);
