@@ -26,9 +26,10 @@
 .rank {display:grid;grid-template-columns:42px 1.4em minmax(0,1fr) auto;align-items:center;gap:9px;padding:8px 0;border-top:1px solid #accbc780}
 .rank img,.weekly-film img {width:42px;height:42px;object-fit:cover;border-radius:5px}
 .rank strong,.rank small {font:500 13px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
-.rank small {display:flex;align-items:center;gap:4px}
-.rating-list .rank small::before {content:"★";color:#387b77}
-.scare-list .rank small::before {content:"";width:1em;height:1em;background:url('assets/ghost.svg') center/contain no-repeat}
+.rank small {display:flex;flex-direction:column;align-items:flex-start;gap:0}
+.rank small span {display:flex;gap:4px;align-items:center}
+.rank .rank-rating::before {content:"★";color:#387b77}
+.rank .rank-scare::before {content:"";width:1em;height:1em;background:url('assets/ghost.svg') center/contain no-repeat}
 #weekly-picks[hidden] {display:none}
 .weekly-film {display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid #a1cbcc70}
 .features > section:last-child {margin-top:24px}

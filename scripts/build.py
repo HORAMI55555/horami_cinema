@@ -29,7 +29,11 @@ for m in rows:
   stars=''
   if rating is not None:stars=f'<span class="rating-row"><b>{'Recommended' if en else 'おすすめ度'}</b><span class="rating-stars"><span class="star-track">☆☆☆☆☆<span style="width:{rating/5*100}%">★★★★★</span></span><small>{rating}/5</small></span></span>'
   ghosts=''
-  if scare is not None:
+  if m['rating_category']=='non_horror':
+   story=m['story']
+   label='Story' if en else 'ストーリー度'
+   ghosts=f'<span class="rating-row"><b>{label}</b><span class="rating-stars"><span class="star-track">☆☆☆☆☆<span style="width:{story/5*100}%">★★★★★</span></span><small>{story}/5</small></span></span>'
+  elif scare is not None:
    icons=''.join(f'<span class="ghost-unit"><img src="../assets/ghost.svg" alt=""><span style="width:{max(0,min(1,scare-i))*100}%"><img src="../assets/ghost.svg" alt=""></span></span>' for i in range(5))
    ghosts=f'<span class="rating-row"><b>{"Scare" if en else "ホラー度"}</b><span class="ghost-rating">{icons}<small>{scare}/5</small></span></span>'
   collection_link = ''.join(f'<p><a href="../{slug}{suffix}.html">{esc(titles[int(en)])} →</a></p>' for slug,titles,_,picks in COLLECTIONS if any(pick[0]==m['id'] for pick in picks))

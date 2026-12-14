@@ -8,8 +8,8 @@ const DropCatalog = (() => {
         case 'genreNone': return !values.includes(movie.genre);
         case 'tagsAny': return values.some(tag => tags.includes(tag));
         case 'tagsNone': return !values.some(tag => tags.includes(tag));
-        case 'minScare': return Number.isFinite(movie.scare) && movie.scare >= values;
-        case 'maxScare': return Number.isFinite(movie.scare) && movie.scare <= values;
+        case 'minScare': return movie.rating_category==='horror' && Number.isFinite(movie.scare) && movie.scare >= values;
+        case 'maxScare': return movie.rating_category==='horror' && Number.isFinite(movie.scare) && movie.scare <= values;
         default: return false;
       }
     });

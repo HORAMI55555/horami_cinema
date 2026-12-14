@@ -26,10 +26,10 @@ const panel=document.querySelector('#panel');
 function node(tag,text,cls){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el;}
 function button(text,onClick,cls){const b=node('button',text,cls);b.onclick=onClick;return b;}
 function matchesScare(m,level){
-  if(level==='beyond')return !['horror','thriller'].includes(m.genre);
-  if(level==='soft')return m.scare==null||m.scare<=2;
-  if(level==='mid')return m.scare>=2.5&&m.scare<=3.5;
-  if(level==='high')return m.scare>=4;
+  if(level==='beyond')return m.rating_category==='non_horror';
+  if(level==='soft')return m.rating_category==='non_horror'||m.scare<=2;
+  if(level==='mid')return m.rating_category==='horror'&&m.scare>=2.5&&m.scare<=3.5;
+  if(level==='high')return m.rating_category==='horror'&&m.scare>=4;
   return true;
 }
 function recommend(rows,metadata,[format,scare,theme]){
@@ -100,7 +100,7 @@ function results(){
   for(const m of picks){
     const a=node('a',undefined,'pick');a.href='reviews/'+encodeURIComponent(m.id)+(en?'-en':'')+'.html';a.dataset.track='quiz-review/'+m.id;
     const art=node('span');if(/^(?:\.\/)?posters\/|^https:\/\//.test(m.posterUrl||'')){const img=node('img');img.alt='';img.src=m.posterUrl;art.append(img);}
-    const copy=node('span');copy.append(node('strong',(en?m.en:m.jp)+' ↗'),node('small',say('おすすめ度 ','Rating ')+(m.rating==null?'—':m.rating+'/5')+' · '+say('ホラー度 ','Scare ')+(m.scare==null?'—':m.scare+'/5')),node('small',en?m.hookEn:m.hook));a.append(art,copy);panel.append(a);
+    const copy=node('span');copy.append(node('strong',(en?m.en:m.jp)+' ↗'),node('small',say('おすすめ度 ','Rating ')+(m.rating==null?'—':m.rating+'/5')+' · '+(m.rating_category==='horror'?say('ホラー度 ','Scare ')+m.scare:say('ストーリー度 ','Story ')+m.story)+'/5'),node('small',en?m.hookEn:m.hook));a.append(art,copy);panel.append(a);
   }
   const actions=node('div',undefined,'actions'), status=node('p');status.setAttribute('role','status');
   actions.append(node('p',say('この３本、友達ならどれを選ぶ？','Which of your three would a friend pick?')));
@@ -111,7 +111,7 @@ function results(){
 }
 render();
 async function json(path){const r=await fetch(path);if(!r.ok)throw Error();return r.json();}
-Promise.all([json('data/reviews.json'),json('data/discovery.json').catch(()=>({}))]).then(([rows,metadata])=>{
+Promise.all([json('data/reviews.json?v=quality407'),json('data/discovery.json').catch(()=>({}))]).then(([rows,metadata])=>{
   movies=rows;tags=metadata;
   const ids=(params.get('picks')||'').split(',');if(ids.length===3&&new Set(ids).size===3){const saved=ids.map(id=>movies.find(m=>m.id===id));if(saved.every(Boolean))picks=saved;}
 }).catch(()=>{}).finally(()=>{loaded=true;render();});

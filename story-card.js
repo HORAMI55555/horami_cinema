@@ -73,7 +73,7 @@ async function renderMovieStory(movies,en,kind){
       text(first,left,top,fontSize,room,align);
       if(second)text(second,left,top+fontSize+6,fontSize,room,align);
       c.fillStyle=token('muted');
-      text(t('おすすめ度','Recommended')+'   '+(m.rating==null?'—':m.rating+' / 5'),left,top+(second?fontSize+6:0)+62,32,room,align);
+      text(t('おすすめ度','Recommended')+' '+m.rating+'/5   ·   '+(m.rating_category==='horror'?t('ホラー度','Scare'):t('ストーリー度','Story'))+' '+(m.rating_category==='horror'?m.scare:m.story)+'/5',left,top+(second?fontSize+6:0)+62,32,room,align);
     });
     c.fillStyle=foil;
     for(const x of [462,540,618]){

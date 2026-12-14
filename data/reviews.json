@@ -29,7 +29,9 @@
     "metadataSources": [
       "https://freshairarchive.org/segments/open-water-filmmakers-wrangled-budget-sharks",
       "https://tv.apple.com/us/movie/open-water/umc.cmc.4k6h8a69o6yhz3b93zc9ny360"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "oxygen-2021",
@@ -61,7 +63,9 @@
     "metadataSources": [
       "https://www.youtube.com/watch?v=YMZsb5vV4EE",
       "https://www.netflix.com/jp/title/81277610"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "fall-2022",
@@ -88,7 +92,9 @@
     "sourceLabel": "Scott Mann interview · SciFiNow",
     "posterUrl": "./posters/ig-17877241380087903.webp",
     "postedAt": 1717724859,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "euphoria-s3",
@@ -115,7 +121,9 @@
     "sourceLabel": "HBO · Production notes",
     "posterUrl": "./posters/ig-18405300220151287.webp",
     "postedAt": 1780713657,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "apple-cider-vinegar-2025",
@@ -142,7 +150,9 @@
     "sourceLabel": "Netflix Tudum · Cast & behind the scenes",
     "posterUrl": "./posters/ig-18262080691280869.webp",
     "postedAt": 1739181474,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18168502738469569",
@@ -169,7 +179,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/below-release-date-photos-news?inapp=true-65",
     "posterUrl": "./posters/ig-18168502738469569.webp",
     "postedAt": 1792806608,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18106841147528327",
@@ -196,7 +208,9 @@
     "sourceUrl": "https://a24films.com/notes/2024/11/a-sweet-treat-a-note-from-scott-beck-bryan-woods",
     "posterUrl": "./posters/ig-18106841147528327.webp",
     "postedAt": 1792806352,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18134693455677376",
@@ -223,7 +237,9 @@
     "sourceUrl": "https://www.moma.org/calendar/events/7978",
     "posterUrl": "./posters/ig-18134693455677376.webp",
     "postedAt": 1792726183,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17992643946097651",
@@ -250,7 +266,9 @@
     "sourceUrl": "https://www.arrowvideo.com/p/blu-ray/the-last-house-on-the-left-2009-limited-edition/14837764/",
     "posterUrl": "./posters/ig-17992643946097651.webp",
     "postedAt": 1792722775,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18093564194134759",
@@ -277,7 +295,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/la-palma-release-date-news",
     "posterUrl": "./posters/ig-18093564194134759.webp",
     "postedAt": 1789359250,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17903410638489202",
@@ -304,7 +324,9 @@
     "sourceUrl": "https://spotted.jp/2014/12/onnanokokirai/",
     "posterUrl": "./posters/ig-17903410638489202.webp",
     "postedAt": 1786861821,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18348341479173281",
@@ -331,7 +353,9 @@
     "sourceUrl": "https://dev.sonypictures.com/movies/loveagain",
     "posterUrl": "./posters/ig-18348341479173281.webp",
     "postedAt": 1786861733,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17909121513460027",
@@ -358,7 +382,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/la-dolce-villa-release-date-photos",
     "posterUrl": "./posters/ig-17909121513460027.webp",
     "postedAt": 1786861445,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18111141701080610",
@@ -385,7 +411,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/between-hamburg-and-istanbul-culture-clash-glamour-and-big-emotions-the",
     "posterUrl": "./posters/ig-18111141701080610.webp",
     "postedAt": 1786861336,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18113557048973766",
@@ -412,7 +440,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/hybe-geffen-girl-group-kpop-documentary",
     "posterUrl": "./posters/ig-18113557048973766.webp",
     "postedAt": 1786861226,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18101540420266265",
@@ -439,7 +469,9 @@
     "sourceUrl": "https://www.unspoolhollywood.com/the-mouse-trap-announces-distribution-partner-and-release-dates/",
     "posterUrl": "./posters/ig-18101540420266265.webp",
     "postedAt": 1785579883,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17945557992235078",
@@ -466,7 +498,9 @@
     "sourceUrl": "https://www.sonypictures.co.uk/movies/tarot",
     "posterUrl": "./posters/ig-17945557992235078.webp",
     "postedAt": 1782729405,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18600595909009403",
@@ -493,7 +527,9 @@
     "sourceUrl": "https://www.universalpicturesathome.com/press-release/speak-no-evil-press-release",
     "posterUrl": "./posters/ig-18600595909009403.webp",
     "postedAt": 1782639020,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18144287215522785",
@@ -520,7 +556,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/brick-release-date-news",
     "posterUrl": "./posters/ig-18144287215522785.webp",
     "postedAt": 1782544877,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18162018745457947",
@@ -547,7 +585,9 @@
     "sourceUrl": "https://www.asmik-ace.co.jp/works/lineup/1076/",
     "posterUrl": "./posters/ig-18162018745457947.webp",
     "postedAt": 1782544282,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18343222609217487",
@@ -574,7 +614,9 @@
     "sourceUrl": "https://www.cinemacafe.net/article/2007/12/07/3001.html",
     "posterUrl": "./posters/ig-18343222609217487.webp",
     "postedAt": 1782544183,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17997948098961492",
@@ -601,7 +643,9 @@
     "sourceUrl": "https://www.asmik-ace.co.jp/works/lineup/941/",
     "posterUrl": "./posters/ig-17997948098961492.webp",
     "postedAt": 1782544072,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18050036432549564",
@@ -628,7 +672,9 @@
     "sourceUrl": "https://about.netflix.com/ja/news/netflix-announces-full-cast-for-film-call-me-chihiro",
     "posterUrl": "./posters/ig-18050036432549564.webp",
     "postedAt": 1782543942,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18154253161488227",
@@ -655,7 +701,9 @@
     "sourceUrl": "https://www.netflix.com/jp-en/title/82134630",
     "posterUrl": "./posters/ig-18154253161488227.webp",
     "postedAt": 1782543752,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18067070381436280",
@@ -682,7 +730,9 @@
     "sourceUrl": "https://www.universalpicturesathome.com/press-release/cocaine-bear-press-release",
     "posterUrl": "./posters/ig-18067070381436280.webp",
     "postedAt": 1782537175,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17888646405563068",
@@ -691,7 +741,7 @@
     "year": 2018,
     "format": "film",
     "genre": "other",
-    "rating": 3.5,
+    "rating": 4,
     "scare": null,
     "hook": "変わったのは、顔じゃなくて自信。",
     "hookEn": "Same face. A whole new confidence.",
@@ -710,7 +760,9 @@
     "posterUrl": "./posters/ig-17888646405563068.webp",
     "postedAt": 1782028360,
     "yearBasis": "original-release",
-    "originalReview": "さえない毎日を送るレネーは、ある日ジムのバイクから転落し頭を強打！目が覚めると、鏡に映る自分がスーパーモデルのような「超絶美女」に見えるというハプニングが発生！実際は何も変わっていないが、脳内は究極の自信に満ち溢れていく。その勘違いのまま仕事も恋も全力で挑み、やがて「本当に大切なのは外見ではなく、自分を愛する心である」ことに気づいていくハートフルな成長物語。\n\n\nこれ面白かったし良い映画だなぁプラダを着た悪魔とかに似た要素あり！！自信出てくる映画！！凄くいい！！\nめっちゃおすすめ！"
+    "originalReview": "さえない毎日を送るレネーは、ある日ジムのバイクから転落し頭を強打！目が覚めると、鏡に映る自分がスーパーモデルのような「超絶美女」に見えるというハプニングが発生！実際は何も変わっていないが、脳内は究極の自信に満ち溢れていく。その勘違いのまま仕事も恋も全力で挑み、やがて「本当に大切なのは外見ではなく、自分を愛する心である」ことに気づいていくハートフルな成長物語。\n\n\nこれ面白かったし良い映画だなぁプラダを着た悪魔とかに似た要素あり！！自信出てくる映画！！凄くいい！！\nめっちゃおすすめ！",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18067623959447489",
@@ -738,7 +790,9 @@
     "posterUrl": "./posters/ig-18067623959447489.webp",
     "postedAt": 1782028093,
     "yearBasis": "original-release",
-    "originalReview": "11年の節約生活を経てソウルに念願のマイホームを購入した平凡なサラリーマンが、引越しパーティーの最中に巨大なシンクホール（陥没穴）に飲み込まれ、地下500メートルからの生還を目指して奮闘するディザスター・コメディ映画\n\nこれ冒頭でマイホーム陥落してまじで何事！？から始まったけど意外とちゃんとストーリー進んで見入ったよ！！\n不思議すぎて面白い新感覚\nおもろいの見たいときにはこれアリだね笑笑"
+    "originalReview": "11年の節約生活を経てソウルに念願のマイホームを購入した平凡なサラリーマンが、引越しパーティーの最中に巨大なシンクホール（陥没穴）に飲み込まれ、地下500メートルからの生還を目指して奮闘するディザスター・コメディ映画\n\nこれ冒頭でマイホーム陥落してまじで何事！？から始まったけど意外とちゃんとストーリー進んで見入ったよ！！\n不思議すぎて面白い新感覚\nおもろいの見たいときにはこれアリだね笑笑",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18036754457802112",
@@ -766,7 +820,9 @@
     "posterUrl": "./posters/ig-18036754457802112.webp",
     "postedAt": 1782027852,
     "yearBasis": "original-release",
-    "originalReview": "悪魔に憑依されて男たちを喰らう美少女と、彼女を止めようとする親友の葛藤を描いたダーク・ホラー\n\n美しい女優さんの美しいシーンは最高だ"
+    "originalReview": "悪魔に憑依されて男たちを喰らう美少女と、彼女を止めようとする親友の葛藤を描いたダーク・ホラー\n\n美しい女優さんの美しいシーンは最高だ",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18091246163577971",
@@ -793,7 +849,9 @@
     "sourceUrl": "https://www.wickedmovie.com/en-GB/synopsis",
     "posterUrl": "./posters/ig-18091246163577971.webp",
     "postedAt": 1782026696,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18131370565609130",
@@ -821,7 +879,9 @@
     "posterUrl": "./posters/ig-18131370565609130.webp",
     "postedAt": 1782026320,
     "yearBasis": "original-release",
-    "originalReview": "ドラキュラに仕える気弱な青年レンフィールドが、究極のパワハラ上司であるドラキュラ伯爵の支配から脱却しようと悪戦苦闘する姿を描いた新感覚ホラー・アクション・コメディ\n\nこれ楽し！！\nなんかディズニー感がちょっとあるしテンポが良くて楽しい\nパッと見た時興味なかったし期待してなかったけど意外と悪くなくて良かった！！\nハズレなしで皆で見る用の映画にピッタリ！"
+    "originalReview": "ドラキュラに仕える気弱な青年レンフィールドが、究極のパワハラ上司であるドラキュラ伯爵の支配から脱却しようと悪戦苦闘する姿を描いた新感覚ホラー・アクション・コメディ\n\nこれ楽し！！\nなんかディズニー感がちょっとあるしテンポが良くて楽しい\nパッと見た時興味なかったし期待してなかったけど意外と悪くなくて良かった！！\nハズレなしで皆で見る用の映画にピッタリ！",
+    "story": 2.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18105924134091645",
@@ -849,7 +909,9 @@
     "posterUrl": "./posters/ig-18105924134091645.webp",
     "postedAt": 1782026022,
     "yearBasis": "original-release",
-    "originalReview": "富豪で天才科学者のエイドリアンに束縛され、監視される生活を送っていたセシリアは、ある夜計画的に豪邸からの脱出に成功します。身を隠して怯えながら暮らしていたセシリアのもとに、エイドリアンが手首を切って自殺したという知らせと、莫大な遺産を相続する旨の遺言書が届きます。しかし、それ以降セシリアの周囲で不可解な現象が次々と発生します。何者かに見張られている気配を感じ、ついには友人や家族までもが彼女を遠ざけるような事件が起きます。セシリアは「エイドリアンは死んでおらず、姿を消して自分を追い詰めている」と主張しますが、誰にも信じてもらえません。\n\nこれかなり衝撃だったなぁ\n途中まではただのホラーかなと思ったのに、これはさすがに幽霊ではないだろ！？って思ったらまさかの展開\n最後のドキドキハラハラは中々忘れられない！！！\n非常に良い、緊張型ホラー"
+    "originalReview": "富豪で天才科学者のエイドリアンに束縛され、監視される生活を送っていたセシリアは、ある夜計画的に豪邸からの脱出に成功します。身を隠して怯えながら暮らしていたセシリアのもとに、エイドリアンが手首を切って自殺したという知らせと、莫大な遺産を相続する旨の遺言書が届きます。しかし、それ以降セシリアの周囲で不可解な現象が次々と発生します。何者かに見張られている気配を感じ、ついには友人や家族までもが彼女を遠ざけるような事件が起きます。セシリアは「エイドリアンは死んでおらず、姿を消して自分を追い詰めている」と主張しますが、誰にも信じてもらえません。\n\nこれかなり衝撃だったなぁ\n途中まではただのホラーかなと思ったのに、これはさすがに幽霊ではないだろ！？って思ったらまさかの展開\n最後のドキドキハラハラは中々忘れられない！！！\n非常に良い、緊張型ホラー",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17886343752577400",
@@ -877,7 +939,9 @@
     "posterUrl": "./posters/ig-17886343752577400.webp",
     "postedAt": 1782025645,
     "yearBasis": "original-release",
-    "originalReview": "シングルマザーのルイーズ、精神科医のデイビッド、そして彼の謎めいた妻アデルを中心に展開するサイコスリラー。禁断の不倫関係から始まり、やがて衝撃的なオカルト的真実（アストラル・プロジェクション＝幽体離脱）と驚愕のどんでん返しが待ち受けるストーリー。\n\n\nこれストーリーがやばい、まじで予想つかない結末だった、、\nこれはもう事前知識なしでそのまま見てほしい\nホラーではなくてサスペンス、ミステリー、サイコの要素がメイン\nいやぁ衝撃だァ"
+    "originalReview": "シングルマザーのルイーズ、精神科医のデイビッド、そして彼の謎めいた妻アデルを中心に展開するサイコスリラー。禁断の不倫関係から始まり、やがて衝撃的なオカルト的真実（アストラル・プロジェクション＝幽体離脱）と驚愕のどんでん返しが待ち受けるストーリー。\n\n\nこれストーリーがやばい、まじで予想つかない結末だった、、\nこれはもう事前知識なしでそのまま見てほしい\nホラーではなくてサスペンス、ミステリー、サイコの要素がメイン\nいやぁ衝撃だァ",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17923980963145468",
@@ -905,7 +969,9 @@
     "posterUrl": "./posters/ig-17923980963145468.webp",
     "postedAt": 1782025293,
     "yearBasis": "original-release",
-    "originalReview": "FBI訓練生のクラリスが、若い女性を狙う連続猟奇殺人犯「バッファロー・ビル」を逮捕するため、天才的な知能を持つ殺人鬼ハンニバル・レクター博士に心理的プロファイリングの協力を仰ぎ、事件解決に奔走するサスペンススリラー\n\nこの映画も古めで不朽の名作だよねぇ\nレクター博士と主人公の心理ゲームがすごくリアルで良い味を出してる\nスリル満点で素晴らしいサイコスリラー映画\n中身もしっかりしててストーリー性あるし深いから是非是非！"
+    "originalReview": "FBI訓練生のクラリスが、若い女性を狙う連続猟奇殺人犯「バッファロー・ビル」を逮捕するため、天才的な知能を持つ殺人鬼ハンニバル・レクター博士に心理的プロファイリングの協力を仰ぎ、事件解決に奔走するサスペンススリラー\n\nこの映画も古めで不朽の名作だよねぇ\nレクター博士と主人公の心理ゲームがすごくリアルで良い味を出してる\nスリル満点で素晴らしいサイコスリラー映画\n中身もしっかりしててストーリー性あるし深いから是非是非！",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18231128497314325",
@@ -933,7 +999,9 @@
     "posterUrl": "./posters/ig-18231128497314325.webp",
     "postedAt": 1782024690,
     "yearBasis": "original-release",
-    "originalReview": "連続殺人鬼に地下室へ監禁された13歳の少年フィニーが、繋がるはずのない「黒電話」を使って過去の犠牲者たちと協力し合い、脱出を図るサイコスリラー作品\n\nこちらは見応えがあったなぁ\nサイコのせいで絶望的な状況になったのに亡くなった友達たちが黒電話を通して何とか助けようとしてくれて、、\nドキドキハラハラと感動のフィナーレ\nこれはすごく良い！おすすめ！"
+    "originalReview": "連続殺人鬼に地下室へ監禁された13歳の少年フィニーが、繋がるはずのない「黒電話」を使って過去の犠牲者たちと協力し合い、脱出を図るサイコスリラー作品\n\nこちらは見応えがあったなぁ\nサイコのせいで絶望的な状況になったのに亡くなった友達たちが黒電話を通して何とか助けようとしてくれて、、\nドキドキハラハラと感動のフィナーレ\nこれはすごく良い！おすすめ！",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18107426906063888",
@@ -961,7 +1029,9 @@
     "posterUrl": "./posters/ig-18107426906063888.webp",
     "postedAt": 1782024194,
     "yearBasis": "original-release",
-    "originalReview": "夏休みを利用してフランスの美しい別荘にやってきた、一見すると完璧で裕福なドイツ人一家。しかしある晩、彼らが車を走らせていると、暗闇で若い女性をはねてしまう事故を起こします。パニックになった家族は、警察に通報するのではなく、その女性を自分たちの別荘に連れ帰るという最悪の選択をします。女性を匿い、自分たちの罪を隠蔽しようとする家族でしたが、その日から奇妙で不気味な現象が次々と発生。女性の存在は一家の心を徐々に蝕んでいき、表向きは「理想的」だった家族の隠された歪みや狂気が暴かれていくことになります。\n\nこちらはエスターに似てる感じです、家に招いた客がサイコで段々家族が崩壊していく！！！\nいいねーこういうの楽しいんだよね〜\nエスター好きには是非！！"
+    "originalReview": "夏休みを利用してフランスの美しい別荘にやってきた、一見すると完璧で裕福なドイツ人一家。しかしある晩、彼らが車を走らせていると、暗闇で若い女性をはねてしまう事故を起こします。パニックになった家族は、警察に通報するのではなく、その女性を自分たちの別荘に連れ帰るという最悪の選択をします。女性を匿い、自分たちの罪を隠蔽しようとする家族でしたが、その日から奇妙で不気味な現象が次々と発生。女性の存在は一家の心を徐々に蝕んでいき、表向きは「理想的」だった家族の隠された歪みや狂気が暴かれていくことになります。\n\nこちらはエスターに似てる感じです、家に招いた客がサイコで段々家族が崩壊していく！！！\nいいねーこういうの楽しいんだよね〜\nエスター好きには是非！！",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17929120593345274",
@@ -989,7 +1059,9 @@
     "posterUrl": "./posters/ig-17929120593345274.webp",
     "postedAt": 1782023433,
     "yearBasis": "original-release",
-    "originalReview": "第74回カンヌ国際映画祭「ある視点」部門に出品されたのを始め、ノルウェーのアカデミー賞と呼ばれるアマンダ賞で驚異の４冠を獲得。世界の映画祭で16もの映画賞を受賞した北欧初のサイキック・スリラー『イノセンツ』。\nノルウェーの郊外の住宅団地を舞台に、自身が不思議な力を持っていることを知った子どもたちが、やがて命をかけて対立していく姿を圧倒的な緊迫感で描いている。\n\n\nいやぁやはり北欧ホラーは狂気的だし雰囲気がまじで他の映画と違う\nこの映画はホラー要素無いしなんかよく分からないしそのまま終わっていったけど、舞台がノルウェーのアパートだからめっちゃリアルな北欧生活描いてて個人的に懐かしくなった\nそうそうこんな感じだよね！そういう北欧の雰囲気知るには良いかも！！"
+    "originalReview": "第74回カンヌ国際映画祭「ある視点」部門に出品されたのを始め、ノルウェーのアカデミー賞と呼ばれるアマンダ賞で驚異の４冠を獲得。世界の映画祭で16もの映画賞を受賞した北欧初のサイキック・スリラー『イノセンツ』。\nノルウェーの郊外の住宅団地を舞台に、自身が不思議な力を持っていることを知った子どもたちが、やがて命をかけて対立していく姿を圧倒的な緊迫感で描いている。\n\n\nいやぁやはり北欧ホラーは狂気的だし雰囲気がまじで他の映画と違う\nこの映画はホラー要素無いしなんかよく分からないしそのまま終わっていったけど、舞台がノルウェーのアパートだからめっちゃリアルな北欧生活描いてて個人的に懐かしくなった\nそうそうこんな感じだよね！そういう北欧の雰囲気知るには良いかも！！",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18143084377522425",
@@ -1017,7 +1089,9 @@
     "posterUrl": "./posters/ig-18143084377522425.webp",
     "postedAt": 1782022836,
     "yearBasis": "original-release",
-    "originalReview": "社会学者で人気作家のヴェロニカが、ある日突然、南北戦争時代のアメリカ南部にタイムスリップしたかのような悪夢に囚われるサスペンス・スリラー。境遇の異なる2人の女性の物語が交錯し、やがて驚愕の真実が明らかに。\n人種差別、奴隷制度の恐怖と暴力、映画の後半には激しいバトルが繰り広げられ、新たな真実と反転が浮き彫りになり、興味深く描かれています\n\n\nいやぁ衝撃の作品すぎる、、。\n昔の黒人奴隷時代にフォーカスが当たってる作品なんだけど本当にリアルで辛いし、現代と昔の2つの状況が並行して最後に交差して全部が明らかになる瞬間よ\n面白い、ちょっと頭に悲しいシーンが残るけど"
+    "originalReview": "社会学者で人気作家のヴェロニカが、ある日突然、南北戦争時代のアメリカ南部にタイムスリップしたかのような悪夢に囚われるサスペンス・スリラー。境遇の異なる2人の女性の物語が交錯し、やがて驚愕の真実が明らかに。\n人種差別、奴隷制度の恐怖と暴力、映画の後半には激しいバトルが繰り広げられ、新たな真実と反転が浮き彫りになり、興味深く描かれています\n\n\nいやぁ衝撃の作品すぎる、、。\n昔の黒人奴隷時代にフォーカスが当たってる作品なんだけど本当にリアルで辛いし、現代と昔の2つの状況が並行して最後に交差して全部が明らかになる瞬間よ\n面白い、ちょっと頭に悲しいシーンが残るけど",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18121170379689887",
@@ -1045,7 +1119,9 @@
     "posterUrl": "./posters/ig-18121170379689887.webp",
     "postedAt": 1782022550,
     "yearBasis": "original-release",
-    "originalReview": "失神者続出！衝撃のカニバリズム映画！！少女から女性への成長を誰も観たことのない形で描いた話題作『RAW 少女の目覚め』\n\nおー新しいねぇ、割とストーリー性は少なくてカニバリズムに焦点当ててる映画\nカニバリズム系が好きならオススメだけどそれ以外は特に見ても面白くないかも笑"
+    "originalReview": "失神者続出！衝撃のカニバリズム映画！！少女から女性への成長を誰も観たことのない形で描いた話題作『RAW 少女の目覚め』\n\nおー新しいねぇ、割とストーリー性は少なくてカニバリズムに焦点当ててる映画\nカニバリズム系が好きならオススメだけどそれ以外は特に見ても面白くないかも笑",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18094115363601459",
@@ -1073,7 +1149,9 @@
     "posterUrl": "./posters/ig-18094115363601459.webp",
     "postedAt": 1782022413,
     "yearBasis": "original-release",
-    "originalReview": "クリスマス・イブのロサンゼルス国際空港を舞台にしたサスペンス・スリラー。恋人を人質に取られた若き空港保安局員が、乗客の命を脅かす危険な荷物を機内へ持ち込ませまいと、謎の脅迫者と極限の心理戦を繰り広げる。\n\n\nこれは特に海外旅行好きで空港よく行く人にはドンピシャで最高な映画。\nまさに空港のセキュリティチェックが舞台でそこで発生したテロ事件。\nずっとハラハラドキドキ、さあどうなる！！\nすっごくオススメ！！！"
+    "originalReview": "クリスマス・イブのロサンゼルス国際空港を舞台にしたサスペンス・スリラー。恋人を人質に取られた若き空港保安局員が、乗客の命を脅かす危険な荷物を機内へ持ち込ませまいと、謎の脅迫者と極限の心理戦を繰り広げる。\n\n\nこれは特に海外旅行好きで空港よく行く人にはドンピシャで最高な映画。\nまさに空港のセキュリティチェックが舞台でそこで発生したテロ事件。\nずっとハラハラドキドキ、さあどうなる！！\nすっごくオススメ！！！",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17886349236592320",
@@ -1082,8 +1160,8 @@
     "year": 2024,
     "format": "film",
     "genre": "other",
-    "rating": 4,
-    "scare": null,
+    "rating": 3,
+    "scare": 3,
     "hook": "最高のライブが、逃げ場のない罠になる。",
     "hookEn": "The concert is a trap. The exits are watched.",
     "review": "これね、めっちゃ面白い！！！！！！\n途中まで良い娘とお父さんだぁってホッコリしてたのに、まさかのあんた犯人！？！ってなってそこからもう目が離せない\nライブ会場で逃げ切れるのか！！！娘は！？\nこれはマジおすすめ！！！",
@@ -1101,7 +1179,9 @@
     "posterUrl": "./posters/ig-17886349236592320.webp",
     "postedAt": 1782022119,
     "yearBasis": "original-release",
-    "originalReview": "家族思いの優しい父親クーパー（ジョシュ・ハートネット）は、大好きな娘ライリーへのプレゼントとして、世界的ポップスター「レディ・レイヴン」のアリーナライブチケットを手に入れる。ふたりは大興奮で会場のコンサートに足を運ぶが、クーパーはある異変に気がつく。会場周辺には異常なほど多数の警察官が集結し、厳重な警戒態勢が敷かれていた。スタッフに探りを入れたクーパーは、このライブ自体が巷を震撼させている「切り裂き魔」を捕まえるために警察が仕掛けた前代未聞の”罠（トラップ）”であることを知る。しかし、その世間を震え上がらせる残虐な殺人鬼こそが、他でもない父親のクーパー自身だった。巨大なライブ会場という名の”檻”に閉じ込められた彼が、愛する娘を守りつつ、警察の包囲網をかいくぐって脱出を図る予測不能のサスペンス・スリラー。\n\n\nこれね、めっちゃ面白い！！！！！！\n途中まで良い娘とお父さんだぁってホッコリしてたのに、まさかのあんた犯人！？！ってなってそこからもう目が離せない\nライブ会場で逃げ切れるのか！！！娘は！？\nこれはマジおすすめ！！！"
+    "originalReview": "家族思いの優しい父親クーパー（ジョシュ・ハートネット）は、大好きな娘ライリーへのプレゼントとして、世界的ポップスター「レディ・レイヴン」のアリーナライブチケットを手に入れる。ふたりは大興奮で会場のコンサートに足を運ぶが、クーパーはある異変に気がつく。会場周辺には異常なほど多数の警察官が集結し、厳重な警戒態勢が敷かれていた。スタッフに探りを入れたクーパーは、このライブ自体が巷を震撼させている「切り裂き魔」を捕まえるために警察が仕掛けた前代未聞の”罠（トラップ）”であることを知る。しかし、その世間を震え上がらせる残虐な殺人鬼こそが、他でもない父親のクーパー自身だった。巨大なライブ会場という名の”檻”に閉じ込められた彼が、愛する娘を守りつつ、警察の包囲網をかいくぐって脱出を図る予測不能のサスペンス・スリラー。\n\n\nこれね、めっちゃ面白い！！！！！！\n途中まで良い娘とお父さんだぁってホッコリしてたのに、まさかのあんた犯人！？！ってなってそこからもう目が離せない\nライブ会場で逃げ切れるのか！！！娘は！？\nこれはマジおすすめ！！！",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18111272891297132",
@@ -1129,7 +1209,9 @@
     "posterUrl": "./posters/ig-18111272891297132.webp",
     "postedAt": 1782021880,
     "yearBasis": "original-release",
-    "originalReview": "容姿を理由にいじめを受けていた少女が、自分を苦しめていた同級生たちの拉致事件を目撃したことから始まるスペイン発のサスペンス・スリラー\n\nこれはすごいなー新鮮！\nイジメられてていじめっ子たちを憎んでいたところ、たまたまその子が拉致されてるのを見てわざと見てないフリしてたけどまさかのその犯人もサイコ系で共犯者になりかけたけど最後は良心が勝つっていうね\n頭使わず見る映画としてピッタリ！深いストーリーではない"
+    "originalReview": "容姿を理由にいじめを受けていた少女が、自分を苦しめていた同級生たちの拉致事件を目撃したことから始まるスペイン発のサスペンス・スリラー\n\nこれはすごいなー新鮮！\nイジメられてていじめっ子たちを憎んでいたところ、たまたまその子が拉致されてるのを見てわざと見てないフリしてたけどまさかのその犯人もサイコ系で共犯者になりかけたけど最後は良心が勝つっていうね\n頭使わず見る映画としてピッタリ！深いストーリーではない",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18469897498106583",
@@ -1157,7 +1239,9 @@
     "posterUrl": "./posters/ig-18469897498106583.webp",
     "postedAt": 1782021471,
     "yearBasis": "original-release",
-    "originalReview": "悪魔に憑依された12歳の少女リーガンと、彼女を救おうとする神父たちの壮絶な戦いを描いたオカルトホラーの金字塔。科学では解明できない恐怖と、信仰心の間で葛藤する人間ドラマが世界的な大ヒットを生んだ。\n\nこちら悪魔祓いの原点ともなる不朽の悪魔祓い映画ですね！\n1973年と結構古いものだからそういう味はあるね\nめっちゃ怖いというか生々しい感じ、まあ悪魔祓い好きな人はここを見ておかないとね！"
+    "originalReview": "悪魔に憑依された12歳の少女リーガンと、彼女を救おうとする神父たちの壮絶な戦いを描いたオカルトホラーの金字塔。科学では解明できない恐怖と、信仰心の間で葛藤する人間ドラマが世界的な大ヒットを生んだ。\n\nこちら悪魔祓いの原点ともなる不朽の悪魔祓い映画ですね！\n1973年と結構古いものだからそういう味はあるね\nめっちゃ怖いというか生々しい感じ、まあ悪魔祓い好きな人はここを見ておかないとね！",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17989889924813103",
@@ -1185,7 +1269,9 @@
     "posterUrl": "./posters/ig-17989889924813103.webp",
     "postedAt": 1782021316,
     "yearBasis": "original-release",
-    "originalReview": "で数万回の悪魔祓いを行った実在の神父、ガブリエーレ・アモルトの回顧録を基にした実話ベースのオカルトホラー。ヴァチカンを舞台に、最強の悪魔と対峙する壮絶な戦いを描いている。\n\nヴァチカンが舞台だから本当に雰囲気があって今までの悪魔祓いエクソシスト系では結構トップで好きだった\n悪魔祓いって聞くとただのホラー要素しかないと思われがちだけど結構心理戦になることが多いから深いんだよねぇ\nホラー要素は結構強かったけど悪魔祓い系好きな人にはピッタリ"
+    "originalReview": "で数万回の悪魔祓いを行った実在の神父、ガブリエーレ・アモルトの回顧録を基にした実話ベースのオカルトホラー。ヴァチカンを舞台に、最強の悪魔と対峙する壮絶な戦いを描いている。\n\nヴァチカンが舞台だから本当に雰囲気があって今までの悪魔祓いエクソシスト系では結構トップで好きだった\n悪魔祓いって聞くとただのホラー要素しかないと思われがちだけど結構心理戦になることが多いから深いんだよねぇ\nホラー要素は結構強かったけど悪魔祓い系好きな人にはピッタリ",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18099784247607490",
@@ -1194,8 +1280,8 @@
     "year": 2022,
     "format": "film",
     "genre": "other",
-    "rating": null,
-    "scare": null,
+    "rating": 3.5,
+    "scare": 3,
     "hook": "理想の彼氏には、不思議な飼い犬がいる。",
     "hookEn": "The perfect date has a very unusual dog.",
     "review": "これまじで頭おかしすぎてやばかったwww\n北欧のホラー大体狂ってるの何？\nこれホントに衝撃すぎてずっとえ？って言ってた\nあまりあらすじとか知らずにこれ見てほしい\n頭おかしいあまり頭使わないで見れるもの見たい人どうぞこちらで、他にない栄養がここにある",
@@ -1213,7 +1299,9 @@
     "posterUrl": "./posters/ig-18099784247607490.webp",
     "postedAt": 1782020722,
     "yearBasis": "original-release",
-    "originalReview": "北欧ノルウェー発のサイコ・スリラー映画『犬人間』（原題：Good Boy）は、デートアプリで出会った完璧なイケメン富豪の家に隠された恐ろしい秘密と、人間を「飼い犬」として監禁する狂気を描いた作品\n\nこれまじで頭おかしすぎてやばかったwww\n北欧のホラー大体狂ってるの何？\nこれホントに衝撃すぎてずっとえ？って言ってた\nあまりあらすじとか知らずにこれ見てほしい\n頭おかしいあまり頭使わないで見れるもの見たい人どうぞこちらで、他にない栄養がここにある"
+    "originalReview": "北欧ノルウェー発のサイコ・スリラー映画『犬人間』（原題：Good Boy）は、デートアプリで出会った完璧なイケメン富豪の家に隠された恐ろしい秘密と、人間を「飼い犬」として監禁する狂気を描いた作品\n\nこれまじで頭おかしすぎてやばかったwww\n北欧のホラー大体狂ってるの何？\nこれホントに衝撃すぎてずっとえ？って言ってた\nあまりあらすじとか知らずにこれ見てほしい\n頭おかしいあまり頭使わないで見れるもの見たい人どうぞこちらで、他にない栄養がここにある",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18081429416552091",
@@ -1241,7 +1329,9 @@
     "posterUrl": "./posters/ig-18081429416552091.webp",
     "postedAt": 1782020007,
     "yearBasis": "original-release",
-    "originalReview": "ある日を境に、目の前で恐ろしい殺人を目撃するという「悪夢体験」に苛まれはじめるマディソン。予測不能な素早い動きと超人的能力で、人々を殺していく漆黒の殺人鬼。彼女が夢の中で見た殺人の数々は、現実世界でも起きてしまう――。 殺人が起きる度、マディソンはリアルな幻覚かのように殺人現場を疑似体験し、少しずつ自身の秘められた過去に導かれていく。そして、ついにその邪悪な手がマディソンの元へ届くとき、その“狂暴な悪夢”の正体＝G が明らかに…!?\n\n面白い！！これ結構ストーリー性あって作り込まれてる。\nInsidiousみたいにジェットコースターみたいな気分を味わえる本格ホラー\nそういうこと！？っていう衝撃の連続\nこれはオススメだねーホラー苦手な人は無理かもしれないけど！"
+    "originalReview": "ある日を境に、目の前で恐ろしい殺人を目撃するという「悪夢体験」に苛まれはじめるマディソン。予測不能な素早い動きと超人的能力で、人々を殺していく漆黒の殺人鬼。彼女が夢の中で見た殺人の数々は、現実世界でも起きてしまう――。 殺人が起きる度、マディソンはリアルな幻覚かのように殺人現場を疑似体験し、少しずつ自身の秘められた過去に導かれていく。そして、ついにその邪悪な手がマディソンの元へ届くとき、その“狂暴な悪夢”の正体＝G が明らかに…!?\n\n面白い！！これ結構ストーリー性あって作り込まれてる。\nInsidiousみたいにジェットコースターみたいな気分を味わえる本格ホラー\nそういうこと！？っていう衝撃の連続\nこれはオススメだねーホラー苦手な人は無理かもしれないけど！",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18119842756838015",
@@ -1269,7 +1359,9 @@
     "posterUrl": "./posters/ig-18119842756838015.webp",
     "postedAt": 1782019308,
     "yearBasis": "original-release",
-    "originalReview": "亡き母が遺した「10代の頃にやりたかったことリスト」を見つけた娘が、項目を一つずつクリアしていく過程で家族の秘密を知り、新しい恋に出会い、本当の自分を見つけて成長していくヒューマンドラマ\n\nこれ良かったよー！！\n自信もなくなって何もやりたくない主人公が亡き母が残したリストを見つけて1個ずつ頑張って達成していくの\n全部難しいリストなのにやってみたら人生がだんだん好転していって、、！\n普通に素敵な映画、おすすめ！"
+    "originalReview": "亡き母が遺した「10代の頃にやりたかったことリスト」を見つけた娘が、項目を一つずつクリアしていく過程で家族の秘密を知り、新しい恋に出会い、本当の自分を見つけて成長していくヒューマンドラマ\n\nこれ良かったよー！！\n自信もなくなって何もやりたくない主人公が亡き母が残したリストを見つけて1個ずつ頑張って達成していくの\n全部難しいリストなのにやってみたら人生がだんだん好転していって、、！\n普通に素敵な映画、おすすめ！",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17992785638998337",
@@ -1297,7 +1389,9 @@
     "posterUrl": "./posters/ig-17992785638998337.webp",
     "postedAt": 1782018807,
     "yearBasis": "original-release",
-    "originalReview": "近未来。人類は原因不明の突然変異によって、徐々に身体が動物と化していくパンデミックに見舞われていた。 “新生物”はその凶暴性ゆえに施設で隔離されており、フランソワの妻ラナもそのひとりだった。 しかしある日、移送中の事故によって、彼らは野に放たれる。 フランソワは 16 歳の息子エミールとともにラナの行方を必死に探すが、次第にエミールの身体に変化が出始める…。 人間と新生物の分断が激化するなかで、親子が下した最後の決断とは——？\n\n\nおー、人が段々動物に変わっていってどうしようって思い悩む映画！Wednesdayのもう能力コントローラー出来なくなった悲しい結末バージョンだぁ\n頭使わずに楽に見れるくらいで特に印象に残ってはないね！"
+    "originalReview": "近未来。人類は原因不明の突然変異によって、徐々に身体が動物と化していくパンデミックに見舞われていた。 “新生物”はその凶暴性ゆえに施設で隔離されており、フランソワの妻ラナもそのひとりだった。 しかしある日、移送中の事故によって、彼らは野に放たれる。 フランソワは 16 歳の息子エミールとともにラナの行方を必死に探すが、次第にエミールの身体に変化が出始める…。 人間と新生物の分断が激化するなかで、親子が下した最後の決断とは——？\n\n\nおー、人が段々動物に変わっていってどうしようって思い悩む映画！Wednesdayのもう能力コントローラー出来なくなった悲しい結末バージョンだぁ\n頭使わずに楽に見れるくらいで特に印象に残ってはないね！",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18594718972050636",
@@ -1306,7 +1400,7 @@
     "year": 2014,
     "format": "film",
     "genre": "other",
-    "rating": 3,
+    "rating": 4,
     "scare": null,
     "hook": "限界が消えると、人は何になる？",
     "hookEn": "What happens when human limits disappear?",
@@ -1335,7 +1429,9 @@
         "label": "BrainFacts / Society for Neuroscience",
         "url": "https://www.brainfacts.org/brain-anatomy-and-function/anatomy/2014/lucy-and-the-10-percent-brain-myth"
       }
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17895155307521579",
@@ -1363,7 +1459,9 @@
     "posterUrl": "./posters/ig-17895155307521579.webp",
     "postedAt": 1782016639,
     "yearBasis": "original-release",
-    "originalReview": "国際的な児童人身売買の闇に挑んだ元米政府職員ティム・バラードの実話を基にした衝撃のサスペンス・ドラマ\n\nいやぁこれは衝撃すぎる、実話ベースだから本当にこんなことが世界中で起きてるの！？っていう、、\nなんかただ誘拐されるだけじゃなくてそのまま服工場とかで働かされるとかあるんだね、、安い服とかにはそういう背景がある場合もあるのかなとか思った\nこれは衝撃の映画だね、見た方がいい"
+    "originalReview": "国際的な児童人身売買の闇に挑んだ元米政府職員ティム・バラードの実話を基にした衝撃のサスペンス・ドラマ\n\nいやぁこれは衝撃すぎる、実話ベースだから本当にこんなことが世界中で起きてるの！？っていう、、\nなんかただ誘拐されるだけじゃなくてそのまま服工場とかで働かされるとかあるんだね、、安い服とかにはそういう背景がある場合もあるのかなとか思った\nこれは衝撃の映画だね、見た方がいい",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17868042390564388",
@@ -1390,7 +1488,9 @@
     "sourceUrl": "https://movies.disney.com/haunted-mansion",
     "posterUrl": "./posters/ig-17868042390564388.webp",
     "postedAt": 1782012543,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18074270750688793",
@@ -1417,7 +1517,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/the-woman-in-cabin-10-release-date-photos-news",
     "posterUrl": "./posters/ig-18074270750688793.webp",
     "postedAt": 1782012401,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18104091919967463",
@@ -1445,7 +1547,9 @@
     "posterUrl": "./posters/ig-18104091919967463.webp",
     "postedAt": 1782012158,
     "yearBasis": "original-release",
-    "originalReview": "割と去年日本で有名だったLonglegsついに！\nニコラス・ケイジ初のシリアキラー役ということで豪華な映画ですが内容はサスペンスホラーでしたね\nホラー感というよりはサスペンスミステリーが強めだった！\n悪魔崇拝･連続殺人だからitとかfollow meとかのミックスみたいな感じだね\n普通に楽しかった！頭は少し使う！"
+    "originalReview": "割と去年日本で有名だったLonglegsついに！\nニコラス・ケイジ初のシリアキラー役ということで豪華な映画ですが内容はサスペンスホラーでしたね\nホラー感というよりはサスペンスミステリーが強めだった！\n悪魔崇拝･連続殺人だからitとかfollow meとかのミックスみたいな感じだね\n普通に楽しかった！頭は少し使う！",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18121963279779879",
@@ -1472,7 +1576,9 @@
     "sourceUrl": "https://www.sonypictures.jp/corp/press/2025-05-27",
     "posterUrl": "./posters/ig-18121963279779879.webp",
     "postedAt": 1782011777,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18133468303581956",
@@ -1499,7 +1605,9 @@
     "sourceUrl": "https://about.netflix.com/ja/news/badly-in-love-trailer-debut",
     "posterUrl": "./posters/ig-18133468303581956.webp",
     "postedAt": 1782009187,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17933327934312277",
@@ -1526,7 +1634,9 @@
     "sourceUrl": "https://www.20thcenturystudios.com/movies/alien-romulus",
     "posterUrl": "./posters/ig-17933327934312277.webp",
     "postedAt": 1782008936,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18370153597224869",
@@ -1553,7 +1663,9 @@
     "sourceUrl": "https://sayuri-movie.jp/",
     "posterUrl": "./posters/ig-18370153597224869.webp",
     "postedAt": 1782008786,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18123804109656339",
@@ -1580,7 +1692,9 @@
     "sourceUrl": "https://www.universalpicturesathome.com/movies/mama",
     "posterUrl": "./posters/ig-18123804109656339.webp",
     "postedAt": 1782008605,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18088152029630164",
@@ -1607,7 +1721,9 @@
     "sourceUrl": "https://www.paramountpressexpress.com/paramount-plus/shows/a-quiet-place-day-one/releases/?view=110199-a-quiet-place-day-one-comes-to-paramount-exclusively-on-august-27",
     "posterUrl": "./posters/ig-18088152029630164.webp",
     "postedAt": 1782008280,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18106817071996265",
@@ -1634,7 +1750,9 @@
     "sourceUrl": "https://www.universalpicturesathome.com/press-release/abigail-press-release",
     "posterUrl": "./posters/ig-18106817071996265.webp",
     "postedAt": 1782008080,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18132130753586936",
@@ -1662,7 +1780,9 @@
     "posterUrl": "./posters/ig-18132130753586936.webp",
     "postedAt": 1782007628,
     "yearBasis": "original-release",
-    "originalReview": "まさかの私が大好きなスーサイド・スクワッドには続編みたいなものがあったらしく早速こちらを見ました‼️\n前作から出てる人はハーレークインとあのボスくらいだけだけど内容の面白さとか構成は前作と似てる！\nシンプルに楽しい、ハーレークインが可愛い、前作よりは結構グロ要素が多くなってる！\nちょっとグロ多くない？以外は大人数で見る映画とかにもおすすめ！"
+    "originalReview": "まさかの私が大好きなスーサイド・スクワッドには続編みたいなものがあったらしく早速こちらを見ました‼️\n前作から出てる人はハーレークインとあのボスくらいだけだけど内容の面白さとか構成は前作と似てる！\nシンプルに楽しい、ハーレークインが可愛い、前作よりは結構グロ要素が多くなってる！\nちょっとグロ多くない？以外は大人数で見る映画とかにもおすすめ！",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18107025608074458",
@@ -1690,7 +1810,9 @@
     "posterUrl": "./posters/ig-18107025608074458.webp",
     "postedAt": 1782007217,
     "yearBasis": "original-release",
-    "originalReview": "コカインのゴッドマザーと呼ばれた実在の麻薬密売人グリセルダ・ブランコの人生を描いた映画\n\nYouTubeで無料で公開されてたから見たんだけどエグい作品\n主演のキャサリン・ゼタ・ジョーンズの圧巻の演技よ\n凄すぎるって、しかもこれ実話ベースのものだから本当に自分の生きる世界と全く違う世界を垣間見た感じ、、\n切ない気持ちと狂気の気持ちと色々入り交じってる、、\n皆必死に生きてるんだなって思った"
+    "originalReview": "コカインのゴッドマザーと呼ばれた実在の麻薬密売人グリセルダ・ブランコの人生を描いた映画\n\nYouTubeで無料で公開されてたから見たんだけどエグい作品\n主演のキャサリン・ゼタ・ジョーンズの圧巻の演技よ\n凄すぎるって、しかもこれ実話ベースのものだから本当に自分の生きる世界と全く違う世界を垣間見た感じ、、\n切ない気持ちと狂気の気持ちと色々入り交じってる、、\n皆必死に生きてるんだなって思った",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18009471677871586",
@@ -1717,7 +1839,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/as-you-stood-by-november-7",
     "posterUrl": "./posters/ig-18009471677871586.webp",
     "postedAt": 1782007019,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18008715764736192",
@@ -1744,7 +1868,9 @@
     "sourceUrl": "https://www.sonypictures.jp/corp/press/2023-11-08",
     "posterUrl": "./posters/ig-18008715764736192.webp",
     "postedAt": 1781760567,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18079421159225767",
@@ -1771,7 +1897,9 @@
     "sourceUrl": "https://dollhouse-movie.toho.co.jp/",
     "posterUrl": "./posters/ig-18079421159225767.webp",
     "postedAt": 1764931753,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18062442617108004",
@@ -1799,7 +1927,9 @@
     "posterUrl": "./posters/ig-18062442617108004.webp",
     "postedAt": 1759670440,
     "yearBasis": "original-release",
-    "originalReview": "お〜悪魔とか天使とかそういう要素がかなりリアルに入ってるホラー映画や！\nめっちゃ怖いホラーってよりかはハリーポッターの大人版みたいな。ゴーストバスターズとかにも似てるか。\n普通に内容濃くて見応えがあって面白かった！\n主役のキアヌ・リーブスいいねぇ敵役すぎる\nあっという間に見終わるからおすすめ！"
+    "originalReview": "お〜悪魔とか天使とかそういう要素がかなりリアルに入ってるホラー映画や！\nめっちゃ怖いホラーってよりかはハリーポッターの大人版みたいな。ゴーストバスターズとかにも似てるか。\n普通に内容濃くて見応えがあって面白かった！\n主役のキアヌ・リーブスいいねぇ敵役すぎる\nあっという間に見終わるからおすすめ！",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17983592918910362",
@@ -1826,7 +1956,9 @@
     "sourceUrl": "https://www.nbcuniversal.com/article/everything-you-need-know-about-m3gan-20",
     "posterUrl": "./posters/ig-17983592918910362.webp",
     "postedAt": 1759670119,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17861398926480604",
@@ -1853,7 +1985,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/unknown-number-the-high-school-catfish-where-are-lauryn-kendra-licari-now",
     "posterUrl": "./posters/ig-17861398926480604.webp",
     "postedAt": 1758370714,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18049511924111977",
@@ -1880,7 +2014,9 @@
     "sourceUrl": "https://press.wbd.com/ca/media-release/watchers-begins-streaming-exclusively-max-august-30?language_content_entity=en",
     "posterUrl": "./posters/ig-18049511924111977.webp",
     "postedAt": 1748774459,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18128849494442397",
@@ -1907,7 +2043,9 @@
     "sourceUrl": "https://sitgesfilmfestival.com/en/noticies/when-evil-lurks-wins-award-best-feature-film-sitges2023",
     "posterUrl": "./posters/ig-18128849494442397.webp",
     "postedAt": 1748594249,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18084781141725193",
@@ -1934,7 +2072,9 @@
     "sourceUrl": "https://press.wbd.com/us/property/euphoria/videos",
     "posterUrl": "./posters/ig-18084781141725193.webp",
     "postedAt": 1745745761,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18063444364807549",
@@ -1961,7 +2101,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/kinda-pregnant-amy-schumer-release-date-photos",
     "posterUrl": "./posters/ig-18063444364807549.webp",
     "postedAt": 1743066905,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17957067827779230",
@@ -1988,7 +2130,9 @@
     "sourceUrl": "https://www.toho-ent.co.jp/news/88539",
     "posterUrl": "./posters/ig-17957067827779230.webp",
     "postedAt": 1741781482,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18049562015254354",
@@ -2015,7 +2159,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/cassandra-release-date-news",
     "posterUrl": "./posters/ig-18049562015254354.webp",
     "postedAt": 1741780901,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17975029985683086",
@@ -2043,7 +2189,9 @@
     "posterUrl": "./posters/ig-17975029985683086.webp",
     "postedAt": 1739192641,
     "yearBasis": "original-release",
-    "originalReview": "おーーーなかなか面白くて見応えがあるホラー映画だったぞ\nさすがItも作ってた監督‼️素晴らしい\n終始え？これどうなるんだろってホラー見すぎてる私でもなかなか予想出来ないでずっと何何！？って感じで見られた\nテンポ感もいいし割とあっという間に見終わる\n結局最初のキースがあんなに秒で死ぬ必要があったのかだけが心残りだけどおもろい\n最後化け物にすら少し同情しちゃった\nこれおもろいからホラー普通に見られる人は見て欲しい\nまあ怖さは前半特にしっかり怖いからホラー無理な人は無理"
+    "originalReview": "おーーーなかなか面白くて見応えがあるホラー映画だったぞ\nさすがItも作ってた監督‼️素晴らしい\n終始え？これどうなるんだろってホラー見すぎてる私でもなかなか予想出来ないでずっと何何！？って感じで見られた\nテンポ感もいいし割とあっという間に見終わる\n結局最初のキースがあんなに秒で死ぬ必要があったのかだけが心残りだけどおもろい\n最後化け物にすら少し同情しちゃった\nこれおもろいからホラー普通に見られる人は見て欲しい\nまあ怖さは前半特にしっかり怖いからホラー無理な人は無理",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17971479794698957",
@@ -2070,7 +2218,9 @@
     "sourceUrl": "https://www.semainedelacritique.com/en/articles/entretien-avec-le-realisateur-lorcan-finnegan_714",
     "posterUrl": "./posters/ig-17971479794698957.webp",
     "postedAt": 1738989986,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17985187355639931",
@@ -2097,7 +2247,9 @@
     "sourceUrl": "https://www.universalpicturesathome.com/press-release/night-swim-press-release",
     "posterUrl": "./posters/ig-17985187355639931.webp",
     "postedAt": 1738989797,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18044225669253373",
@@ -2124,7 +2276,9 @@
     "sourceUrl": "https://filmmakermagazine.com/113776-beth-de-araujo-and-greta-zozula-soft-quiet/",
     "posterUrl": "./posters/ig-18044225669253373.webp",
     "postedAt": 1738989665,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18215119732295332",
@@ -2151,7 +2305,9 @@
     "sourceUrl": "https://horrornews.net/177087/interview-director-michael-winnick-disquiet/",
     "posterUrl": "./posters/ig-18215119732295332.webp",
     "postedAt": 1738989558,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17891214174173283",
@@ -2178,7 +2334,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/missing-you-harlan-coben-release-date-news",
     "posterUrl": "./posters/ig-17891214174173283.webp",
     "postedAt": 1738989421,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18119619865425297",
@@ -2205,7 +2363,9 @@
     "sourceUrl": "https://pophorror.com/interview-with-trauma-filmmaker-lucio-a-rojas/",
     "posterUrl": "./posters/ig-18119619865425297.webp",
     "postedAt": 1738989273,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18055056626483416",
@@ -2214,8 +2374,8 @@
     "year": 2010,
     "format": "film",
     "genre": "other",
-    "rating": 3,
-    "scare": null,
+    "rating": 3.5,
+    "scare": 2.5,
     "hook": "この島では、確信さえ疑わしい。",
     "hookEn": "On this island, even certainty feels unsafe.",
     "review": "めっちゃ有名な作品をやっと見ました‼️\nTitanic以外では私初のLeonardo DiCaprioの作品だ！\n内容は精神病棟に捜査官として調査しに来るけど様子がおかしいみたいなかんじ\nこういうの好きな人には面白いし何より最後がおおおそうきたかってなる\n普通に面白い‼️",
@@ -2232,7 +2392,9 @@
     "sourceUrl": "https://www.denofgeek.com/movies/martin-scorsese-sir-ben-kingsley-and-leonardo-dicaprio-on-shutter-island/",
     "posterUrl": "./posters/ig-18055056626483416.webp",
     "postedAt": 1738989159,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18071947831743136",
@@ -2259,7 +2421,9 @@
     "sourceUrl": "https://postperspective.com/netflixs-black-mirror-bandersnatch-lets-viewers-choose/",
     "posterUrl": "./posters/ig-18071947831743136.webp",
     "postedAt": 1738989023,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17849687520397590",
@@ -2286,7 +2450,9 @@
     "sourceUrl": "https://www.hollywood.com/general/bridget-joness-diary-renee-zellweger-interview-57158203",
     "posterUrl": "./posters/ig-17849687520397590.webp",
     "postedAt": 1738988860,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17851285572356378",
@@ -2313,7 +2479,9 @@
     "sourceUrl": "https://www.ctinsider.com/entertainment/article/Netflix-The-Watcher-filming-location-17514473.php",
     "posterUrl": "./posters/ig-17851285572356378.webp",
     "postedAt": 1738938184,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18356790901126682",
@@ -2340,7 +2508,9 @@
     "sourceUrl": "https://www.torinofilmfest.org/en/36-torino-film-festival/film/incident-in-a-ghostland/37727/",
     "posterUrl": "./posters/ig-18356790901126682.webp",
     "postedAt": 1738923041,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18105939127470973",
@@ -2367,7 +2537,9 @@
     "sourceUrl": "https://www.universalpictures.com/movies/ma",
     "posterUrl": "./posters/ig-18105939127470973.webp",
     "postedAt": 1738922776,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17959139888894289",
@@ -2394,7 +2566,9 @@
     "sourceUrl": "https://mande.net/btl/commentary/director-series/john-erick-dowdle-explores-an-underground-netherworld-in-as-above-so-below/",
     "posterUrl": "./posters/ig-17959139888894289.webp",
     "postedAt": 1738922327,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18065187622854614",
@@ -2404,7 +2578,7 @@
     "format": "film",
     "genre": "other",
     "rating": 3,
-    "scare": null,
+    "scare": 2,
     "hook": "疑い始めたら、友達がいちばん怖い。",
     "hookEn": "Once suspicion starts, friends become the threat.",
     "review": "これはあんまりホラーじゃないホラー\nまあティーンたちが別荘でゲームやってそこから妄想と勘違いとかで人がどんどん死んでくっいう感じ\n最後はめっちゃ皮肉だった\nまあ気軽に見れる面白いサスペンスホラー",
@@ -2421,7 +2595,9 @@
     "sourceUrl": "https://filmmakermagazine.com/117162-interview-cinematographer-jasper-wolf-bodies-bodies-bodies/",
     "posterUrl": "./posters/ig-18065187622854614.webp",
     "postedAt": 1738922036,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17866006860317144",
@@ -2448,7 +2624,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/our-little-secret",
     "posterUrl": "./posters/ig-17866006860317144.webp",
     "postedAt": 1738921893,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17899753350108569",
@@ -2475,7 +2653,9 @@
     "sourceUrl": "https://medias.unifrance.org/medias/210/239/258002/presse/le-tourbillon-de-la-vie-dossier-de-presse-francais.pdf",
     "posterUrl": "./posters/ig-17899753350108569.webp",
     "postedAt": 1738921778,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18146268793368183",
@@ -2502,7 +2682,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/emma-roberts-to-star-in-holidate-for-netflix",
     "posterUrl": "./posters/ig-18146268793368183.webp",
     "postedAt": 1738921644,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18056045393062511",
@@ -2512,7 +2694,7 @@
     "format": "film",
     "genre": "other",
     "rating": 1,
-    "scare": null,
+    "scare": 2,
     "hook": "父の葬儀の日、埋もれた秘密が動き出す。",
     "hookEn": "A funeral brings buried secrets to the surface.",
     "review": "いや、めっちゃ短編のホラーでたしか30分以下だったけど結局なんなの？っていうオチで意味不明\nまあよくこんな作品をNetflixに出せたもんだ\n時間の無駄",
@@ -2529,7 +2711,9 @@
     "sourceUrl": "https://www.thebluedrumfilm.com/about",
     "posterUrl": "./posters/ig-18056045393062511.webp",
     "postedAt": 1738921450,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18054519098105068",
@@ -2556,7 +2740,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/xo-kitty-season-2-renewed",
     "posterUrl": "./posters/ig-18054519098105068.webp",
     "postedAt": 1738921377,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17899342956135093",
@@ -2583,7 +2769,9 @@
     "sourceUrl": "https://www.ukscreenalliance.co.uk/news/how-the-finish-line-delivered-post-on-netflixs-i-am-a-killer/",
     "posterUrl": "./posters/ig-17899342956135093.webp",
     "postedAt": 1738921002,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18485136025010083",
@@ -2610,7 +2798,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/carry-on-ending-explained",
     "posterUrl": "./posters/ig-18485136025010083.webp",
     "postedAt": 1738920322,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18010323329695455",
@@ -2641,7 +2831,9 @@
     "researchSources": [
       "https://catalog.afi.com/Film/64730-QUARANTINE",
       "https://www.sonypictures.com/movies/quarantine"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18055419137488560",
@@ -2650,7 +2842,7 @@
     "year": 2013,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2.5,
     "hook": "姉妹を育てた「ママ」は、手放してくれない。",
     "hookEn": "The “Mama” who raised them won’t let go.",
@@ -2672,7 +2864,9 @@
     "researchSources": [
       "https://www.prnewswire.com/news-releases/from-universal-studios-home-entertainment-mama-195245561.html",
       "https://www.universalpicturesathome.com/movies/mama"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17847448284378958",
@@ -2702,7 +2896,9 @@
     "yearBasis": "original-release",
     "researchSources": [
       "https://movies.disney.com/mufasa-the-lion-king"
-    ]
+    ],
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17890753269168917",
@@ -2711,7 +2907,7 @@
     "year": 2024,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 4,
     "hook": "今年のクリスマス、来るのはサンタだけじゃない。",
     "hookEn": "Santa isn’t the only one coming this Christmas.",
@@ -2732,7 +2928,9 @@
     "yearBasis": "original-release",
     "researchSources": [
       "https://sitgesfilmfestival.com/en/film/2024/terrifier-3"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17949218798913956",
@@ -2763,7 +2961,9 @@
     "researchSources": [
       "https://abc7.com/post/run-sarah-paulson-hulu-kiera-allen/8392981/",
       "https://press.hulu.com/shows/run/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18268124680251155",
@@ -2793,7 +2993,9 @@
     "yearBasis": "original-release",
     "researchSources": [
       "https://about.netflix.com/ja/news/love-village-season-2-premieres-november-5"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18105730165476093",
@@ -2824,7 +3026,9 @@
     "researchSources": [
       "https://filmmakermagazine.com/108744-all-these-other-misogynists-waiting-to-pounce-sophia-takal-on-black-christmas/",
       "https://www.universalpicturesathome.com/movies/black-christmas-2019"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18062599660835885",
@@ -2855,7 +3059,9 @@
     "researchSources": [
       "https://rue-morgue.com/exclusive-interview-director-gerard-johnstone-on-bringing-m3gan-to-life/",
       "https://www.universalpicturesathome.com/movies/m3gan"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17887950252139820",
@@ -2886,7 +3092,9 @@
     "researchSources": [
       "https://www.screendaily.com/news/sundance-2021-werewolf-thriller-eight-for-silver-gets-new-name-us-release-date-via-ld/5166931.article",
       "https://cineuropa.org/en/film/396112/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18083345596552939",
@@ -2917,7 +3125,9 @@
     "researchSources": [
       "https://www.fandango.com/movie-news/exclusive-interview-the-purge-trilogy-director-james-demonaco-talks-about-the-movies-shocking-origin-751395",
       "https://www.universalpicturesathome.com/movies/the-purge"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17949367565888534",
@@ -2948,7 +3158,9 @@
     "researchSources": [
       "https://www.apple.com/newsroom/2022/03/apples-coda-wins-historic-oscar-for-best-picture-at-the-academy-awards/",
       "https://www.apple.com/tv-pr/originals/coda/"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18313809841165603",
@@ -2979,7 +3191,9 @@
     "researchSources": [
       "https://sivertimes.com/split-james-mcavoy-playing-as-many-characters-was-a-real-challenge-our-interview/23546",
       "https://www.universalpicturesathome.com/movies/split"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17917414290003048",
@@ -3009,7 +3223,9 @@
     "yearBasis": "original-release",
     "researchSources": [
       "https://www.filmfactoryentertainment.com/films/skins/"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18051508132820471",
@@ -3040,7 +3256,9 @@
     "researchSources": [
       "https://www.syfy.com/syfy-wire/ready-or-nots-samara-weaving-on-feminist-heroines-and-speaking-up-on-set",
       "https://www.searchlightpictures.com/readyornot/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17847385851348587",
@@ -3071,7 +3289,9 @@
     "researchSources": [
       "https://ir.paramount.com/news-releases/news-release-details/paramount-pictures-and-warner-bros-pictures-announce-start/",
       "https://www.paramountpictures.com/movies/interstellar"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17886854955138182",
@@ -3102,7 +3322,9 @@
     "researchSources": [
       "https://www.thegate.ca/film/058025/will-merrick-nick-johnson-missing/",
       "https://www.sonypictures.com/movies/missing"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18155264872333506",
@@ -3133,7 +3355,9 @@
     "researchSources": [
       "https://entractfilms.com/en/films/groenland",
       "https://www.blackfilm.com/read/exclusive-director-ric-roman-waugh-talks-angel-has-fallen/"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18049261651997528",
@@ -3163,7 +3387,9 @@
     "yearBasis": "original-release",
     "researchSources": [
       "https://www.netflix.com/tudum/articles/its-whats-inside-plot-release-date-news"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18029661221169306",
@@ -3193,7 +3419,9 @@
     "yearBasis": "original-release",
     "researchSources": [
       "https://www.netflix.com/tudum/articles/a-family-affair-nicole-kidman-zac-efron-joey-king-release-date-photo"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18028049279576037",
@@ -3223,7 +3451,9 @@
     "yearBasis": "original-release",
     "researchSources": [
       "https://www.netflix.com/tudum/articles/time-cut-release-date-cast-news"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18043160681276012",
@@ -3250,7 +3480,9 @@
     "sourceUrl": "https://www.tourismireland.com/what-we-do/global-marketing-campaigns/screen-tourism",
     "posterUrl": "./posters/ig-18043160681276012.webp",
     "postedAt": 1732166392,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18359133847189057",
@@ -3277,7 +3509,9 @@
     "sourceUrl": "https://www.europeanfilmawards.eu/efa-movie/untouchable/",
     "posterUrl": "./posters/ig-18359133847189057.webp",
     "postedAt": 1732166240,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17988028298741283",
@@ -3304,7 +3538,9 @@
     "sourceUrl": "https://catalog.afi.com/Catalog/MovieDetails/64181",
     "posterUrl": "./posters/ig-17988028298741283.webp",
     "postedAt": 1732166130,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18036743591250086",
@@ -3331,7 +3567,9 @@
     "sourceUrl": "https://www.sonypictures.com/movies/passengers",
     "posterUrl": "./posters/ig-18036743591250086.webp",
     "postedAt": 1732165913,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18081143257549439",
@@ -3358,7 +3596,9 @@
     "sourceUrl": "https://media.netflix.com/en/only-on-netflix/80171659",
     "posterUrl": "./posters/ig-18081143257549439.webp",
     "postedAt": 1729910961,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18030055727521303",
@@ -3385,7 +3625,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/uglies-release-date-photos-news",
     "posterUrl": "./posters/ig-18030055727521303.webp",
     "postedAt": 1729910153,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17889138891105635",
@@ -3412,7 +3654,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/the-deliverance-ending-explained",
     "posterUrl": "./posters/ig-17889138891105635.webp",
     "postedAt": 1729908564,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18044809106030214",
@@ -3439,7 +3683,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/the-platform-2-release-date-news",
     "posterUrl": "./posters/ig-18044809106030214.webp",
     "postedAt": 1729908329,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18045412253332443",
@@ -3466,7 +3712,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/terror-tuesday-extreme-trailer",
     "posterUrl": "./posters/ig-18045412253332443.webp",
     "postedAt": 1729908082,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18041549095901010",
@@ -3493,7 +3741,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/dont-move-release-date-cast-news",
     "posterUrl": "./posters/ig-18041549095901010.webp",
     "postedAt": 1729907899,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17947773965830320",
@@ -3502,7 +3752,7 @@
     "year": 2016,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "その悲鳴、まだドッキリの中？",
     "hookEn": "At what point does the prank become real?",
@@ -3520,7 +3770,9 @@
     "sourceUrl": "https://www.screenaustralia.gov.au/screen-guide/scare-campaign-33589/",
     "posterUrl": "./posters/ig-17947773965830320.webp",
     "postedAt": 1723800860,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17932758062912015",
@@ -3547,7 +3799,9 @@
     "sourceUrl": "https://clairesplace.squarespace.com/posts/five-feet-apart-and-close-to-our-heart",
     "posterUrl": "./posters/ig-17932758062912015.webp",
     "postedAt": 1723800731,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18329042149178954",
@@ -3574,7 +3828,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/you-caroline-kepnes-for-you-and-only-you-interview",
     "posterUrl": "./posters/ig-18329042149178954.webp",
     "postedAt": 1723800550,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18035385080501283",
@@ -3601,7 +3857,9 @@
     "sourceUrl": "https://www.20thcenturystudios.com/movies/the-first-omen",
     "posterUrl": "./posters/ig-18035385080501283.webp",
     "postedAt": 1721997139,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18056650843711507",
@@ -3610,7 +3868,7 @@
     "year": 2022,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 3.5,
     "hook": "90秒の遊びが、戻れない恐怖になる。",
     "hookEn": "A party game with a ninety-second limit.",
@@ -3628,7 +3886,9 @@
     "sourceUrl": "https://gaga.ne.jp/talktome/about.html",
     "posterUrl": "./posters/ig-18056650843711507.webp",
     "postedAt": 1721996858,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18091389430430395",
@@ -3655,7 +3915,9 @@
     "sourceUrl": "https://www.koreanfilm.or.kr/eng/news/newfilm.jsp?mode=VIEW&seq=430",
     "posterUrl": "./posters/ig-18091389430430395.webp",
     "postedAt": 1716702956,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18047189779704989",
@@ -3682,7 +3944,9 @@
     "sourceUrl": "https://stephenking.com/works/movie/doctor-sleep.html",
     "posterUrl": "./posters/ig-18047189779704989.webp",
     "postedAt": 1716702600,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18119105581366046",
@@ -3709,7 +3973,9 @@
     "sourceUrl": "https://www.wbsl.com/studios/2023/07/21/barbie-the-movie-filmed-at-wbsl/",
     "posterUrl": "./posters/ig-18119105581366046.webp",
     "postedAt": 1716702428,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17941682876704169",
@@ -3736,7 +4002,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/3-body-problem-science-explained-burning-questions",
     "posterUrl": "./posters/ig-17941682876704169.webp",
     "postedAt": 1713069234,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17914770875827619",
@@ -3763,7 +4031,9 @@
     "sourceUrl": "https://www.miramax.com/movie/good-will-hunting/",
     "posterUrl": "./posters/ig-17914770875827619.webp",
     "postedAt": 1711512403,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18018277756984177",
@@ -3790,7 +4060,9 @@
     "sourceUrl": "https://www.paramount.com/movies/how-to-lose-a-guy-in-10-days",
     "posterUrl": "./posters/ig-18018277756984177.webp",
     "postedAt": 1711511016,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18014077157191287",
@@ -3800,7 +4072,7 @@
     "format": "film",
     "genre": "other",
     "rating": 2,
-    "scare": null,
+    "scare": 1.5,
     "hook": "帰ってきた母に、何かが違う。",
     "hookEn": "Her mother has returned. Something has not.",
     "review": "めちゃめちゃ久しぶりに日本のホラー見てみた‼️\nホラーというよりなんだろう、怖くないけどホラーのジャンルなのかな\nもう少し頑張って欲しかった！あと普通にスッキリしないなんかモヤモヤが残る\n誰が悪いとかは分からない",
@@ -3817,7 +4089,9 @@
     "sourceUrl": "https://happinet-phantom.com/lineup/1273/",
     "posterUrl": "./posters/ig-18014077157191287.webp",
     "postedAt": 1710719700,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18258606940172374",
@@ -3844,7 +4118,9 @@
     "sourceUrl": "https://prtimes.jp/main/html/rd/p/000001377.000031422.html",
     "posterUrl": "./posters/ig-18258606940172374.webp",
     "postedAt": 1710719553,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18038399917840699",
@@ -3871,7 +4147,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/through-my-window-to-get-two-sequels",
     "posterUrl": "./posters/ig-18038399917840699.webp",
     "postedAt": 1710719321,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18037402024780638",
@@ -3898,7 +4176,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/one-day-release-date",
     "posterUrl": "./posters/ig-18037402024780638.webp",
     "postedAt": 1708875995,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17891890259979331",
@@ -3925,7 +4205,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/everything-now-release-date-cast-photos-news",
     "posterUrl": "./posters/ig-17891890259979331.webp",
     "postedAt": 1708806790,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18325924930116653",
@@ -3952,7 +4234,9 @@
     "sourceUrl": "https://www.johngreenbooks.com/let-it-snow-movie-on-netflix",
     "posterUrl": "./posters/ig-18325924930116653.webp",
     "postedAt": 1706446543,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17993824631314824",
@@ -3979,7 +4263,9 @@
     "sourceUrl": "https://www.sonypictures.com/movies/burlesque",
     "posterUrl": "./posters/ig-17993824631314824.webp",
     "postedAt": 1706405284,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18052344262527684",
@@ -4006,7 +4292,9 @@
     "sourceUrl": "https://www.meganabbott.com/dare-me",
     "posterUrl": "./posters/ig-18052344262527684.webp",
     "postedAt": 1705714867,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18028778146803914",
@@ -4033,7 +4321,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/jennifer-garner-on-why-everyone-should-have-a-yes-day",
     "posterUrl": "./posters/ig-18028778146803914.webp",
     "postedAt": 1705624207,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17925397898796980",
@@ -4060,7 +4350,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/ginny-%26-georgia-season-1-ending-explained",
     "posterUrl": "./posters/ig-17925397898796980.webp",
     "postedAt": 1701054554,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18037906972527192",
@@ -4087,7 +4379,9 @@
     "sourceUrl": "https://www.20thcenturystudios.com/movies/the-boogeyman",
     "posterUrl": "./posters/ig-18037906972527192.webp",
     "postedAt": 1700026115,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17936014025765195",
@@ -4114,7 +4408,9 @@
     "sourceUrl": "https://www.searchlightpictures.com/the-menu",
     "posterUrl": "./posters/ig-17936014025765195.webp",
     "postedAt": 1699933473,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18008002217107815",
@@ -4124,7 +4420,7 @@
     "format": "film",
     "genre": "other",
     "rating": 4,
-    "scare": null,
+    "scare": 3.5,
     "hook": "1994、1978、1666。恐怖の始まりへ、時をさかのぼる。",
     "hookEn": "1994. 1978. 1666. Follow the terror back to its beginning.",
     "review": "久しぶりに楽しいホラー映画を見た！！！素晴らしいね\nこれ年代別にだんだん古くなっていく三部作なんだけど最後はとうその呪いの始まりの魔女狩り時代にいくからすごく楽しい\n宗教×ホラー映画は本当に面白い\nいやーいいねー楽しかった是非お勧め\nインシディアス好きな人は好きそう〜",
@@ -4141,7 +4437,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/fear-street-how-rl-stines-book-series-became-our-ambitious-new-film-trilogy",
     "posterUrl": "./posters/ig-18008002217107815.webp",
     "postedAt": 1699855393,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17888158601946471",
@@ -4168,7 +4466,9 @@
     "sourceUrl": "https://www.20thcenturystudios.com/movies/rise-of-the-planet-of-the-apes",
     "posterUrl": "./posters/ig-17888158601946471.webp",
     "postedAt": 1699676925,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17994505037357618",
@@ -4195,7 +4495,9 @@
     "sourceUrl": "https://movies.disney.com/dumbo-2019",
     "posterUrl": "./posters/ig-17994505037357618.webp",
     "postedAt": 1699676843,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17990329940227396",
@@ -4222,7 +4524,9 @@
     "sourceUrl": "https://movies.disney.com/the-jungle-book-2016",
     "posterUrl": "./posters/ig-17990329940227396.webp",
     "postedAt": 1699676661,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18030756376646738",
@@ -4249,7 +4553,9 @@
     "sourceUrl": "https://media.netflix.com/en/only-on-netflix/81478540",
     "posterUrl": "./posters/ig-18030756376646738.webp",
     "postedAt": 1699676541,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17872135707004074",
@@ -4276,7 +4582,9 @@
     "sourceUrl": "https://www.oscars.org/oscars/ceremonies/2020",
     "posterUrl": "./posters/ig-17872135707004074.webp",
     "postedAt": 1699676425,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17901437483889295",
@@ -4303,7 +4611,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/netflix-welcomes-newest-it-squad-in-hilarious-show-miseducation",
     "posterUrl": "./posters/ig-17901437483889295.webp",
     "postedAt": 1699343508,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18001373063022709",
@@ -4312,8 +4622,8 @@
     "year": 2021,
     "format": "film",
     "genre": "other",
-    "rating": 4,
-    "scare": null,
+    "rating": 4.5,
+    "scare": 3,
     "hook": "憧れの60年代、その輝きの裏へ。",
     "hookEn": "Step behind the glitter of the swinging sixties.",
     "review": "最っ高っっっ余韻がすごい！！！こんなにオシャレで楽しくてでも切なくてなんか気持ちにズシッと残るようなホラー映画は久しぶりだ、なんて素敵な映画なんだ\nこの世界観天才すぎる、1960年代の夢に生きる素敵な少女がぶつかった現実の壁…悲しいね😭\nいや〜久しぶりに大満足です\n教えてくれてありがとう",
@@ -4330,7 +4640,9 @@
     "sourceUrl": "https://www.focusfeatures.com/article/interview_actor_matt-smith_last-night-in-soho",
     "posterUrl": "./posters/ig-18001373063022709.webp",
     "postedAt": 1699343241,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18078964420406479",
@@ -4357,7 +4669,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/mats-strandbergs-bestseller-the-conference-comes-to-netflix-starring-katia",
     "posterUrl": "./posters/ig-18078964420406479.webp",
     "postedAt": 1699014834,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18273256420087666",
@@ -4384,7 +4698,9 @@
     "sourceUrl": "https://www.netflix.com/jp-en/title/81459931",
     "posterUrl": "./posters/ig-18273256420087666.webp",
     "postedAt": 1698805507,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17980760870322140",
@@ -4411,7 +4727,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/mask-girl-release-date-news",
     "posterUrl": "./posters/ig-17980760870322140.webp",
     "postedAt": 1697373573,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18208166482260303",
@@ -4438,7 +4756,9 @@
     "sourceUrl": "https://www.paramountpressexpress.com/paramount-plus/shows/smile/releases/?view=101271-the-edge-of-your-seat-1-horror-film-of-the-year-will-stream-exclusively-on-paramount-and-will-be-available-to-buy-on-digital-nov-15",
     "posterUrl": "./posters/ig-18208166482260303.webp",
     "postedAt": 1697009406,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17909273906831468",
@@ -4465,7 +4785,9 @@
     "sourceUrl": "https://www.netflix.com/title/81217751",
     "posterUrl": "./posters/ig-17909273906831468.webp",
     "postedAt": 1696555911,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18010745839899995",
@@ -4492,7 +4814,9 @@
     "sourceUrl": "https://www.netflix.com/na/title/81276519",
     "posterUrl": "./posters/ig-18010745839899995.webp",
     "postedAt": 1695560512,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18000391388084990",
@@ -4519,7 +4843,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/5-reasons-you-must-watch-rrr-the-indian-blockbuster-of-the-year",
     "posterUrl": "./posters/ig-18000391388084990.webp",
     "postedAt": 1694256609,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17996503175316961",
@@ -4546,7 +4872,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/a-first-look-at-barracuda-queens-coming-to-netflix-june-8",
     "posterUrl": "./posters/ig-17996503175316961.webp",
     "postedAt": 1692180539,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 1,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18029731141577351",
@@ -4573,7 +4901,9 @@
     "sourceUrl": "https://www.dontworrydarling.movie/",
     "posterUrl": "./posters/ig-18029731141577351.webp",
     "postedAt": 1692087373,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18274395319146207",
@@ -4582,7 +4912,7 @@
     "year": 2023,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 3,
     "hook": "娘の言葉が、封じた過去を呼び戻す。",
     "hookEn": "Her daughter’s words awaken a buried past.",
@@ -4600,7 +4930,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/how-run-rabbit-run-delivers-a-uniquely-australian-thrill",
     "posterUrl": "./posters/ig-18274395319146207.webp",
     "postedAt": 1692063440,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18056745943431593",
@@ -4627,7 +4959,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/celebrity-release-date-news",
     "posterUrl": "./posters/ig-18056745943431593.webp",
     "postedAt": 1690720756,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17988530114015157",
@@ -4654,7 +4988,9 @@
     "sourceUrl": "https://www.universalpicturesathome.com/movies/nope",
     "posterUrl": "./posters/ig-17988530114015157.webp",
     "postedAt": 1690168178,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17887508594817008",
@@ -4681,7 +5017,9 @@
     "sourceUrl": "https://paramountglobalcontent.com/title/orphan-first-kill",
     "posterUrl": "./posters/ig-17887508594817008.webp",
     "postedAt": 1689999671,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18300086665103943",
@@ -4708,7 +5046,9 @@
     "sourceUrl": "https://www.youtube.com/watch?v=xIJl1xtJjM8",
     "posterUrl": "./posters/ig-18300086665103943.webp",
     "postedAt": 1688172919,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17968234628264938",
@@ -4735,7 +5075,9 @@
     "sourceUrl": "https://www.netflix.com/title/80155477/",
     "posterUrl": "./posters/ig-17968234628264938.webp",
     "postedAt": 1685677325,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17981365316031039",
@@ -4744,8 +5086,8 @@
     "year": 2023,
     "format": "film",
     "genre": "other",
-    "rating": null,
-    "scare": null,
+    "rating": 3.5,
+    "scare": 3,
     "hook": "無邪気な信仰が、家庭を侵食する。",
     "hookEn": "Innocent faith becomes a family’s nightmare.",
     "review": "最高だ〜エスター好きな人は絶対好き\nエスターの年齢詐称はしてないバージョンに宗教観、ミッドサマー感を足した感じ\nいや〜宗教ガチガチで雰囲気出てて非常に良かった満足です\n孤児院からもらったサイコパスなお2人をぜひ見てください\nここで新鮮なのがこのサイコパスたち自覚してないし意図的じゃないんだよねそこがホラー系だと意外とレアである\n\n幽霊は出てこない",
@@ -4762,7 +5104,9 @@
     "sourceUrl": "https://www.netflix.com/title/81483306",
     "posterUrl": "./posters/ig-17981365316031039.webp",
     "postedAt": 1685452700,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18046138075452935",
@@ -4789,7 +5133,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/xo-kitty-starts-production-and-adds-cast",
     "posterUrl": "./posters/ig-18046138075452935.webp",
     "postedAt": 1684638318,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17993094373821036",
@@ -4816,7 +5162,9 @@
     "sourceUrl": "https://media.netflix.com/en/only-on-netflix/81446305",
     "posterUrl": "./posters/ig-17993094373821036.webp",
     "postedAt": 1684638134,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17969169650192800",
@@ -4843,7 +5191,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/jorge-lendeborg-jr-debby-ryan-lucy-fry-raul-castillo-and-alfie-allen-to-star-in-netflix-thriller-night-teeth",
     "posterUrl": "./posters/ig-17969169650192800.webp",
     "postedAt": 1684155867,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17954937755435399",
@@ -4870,7 +5220,9 @@
     "sourceUrl": "https://www.netflix.com/title/80179905",
     "posterUrl": "./posters/ig-17954937755435399.webp",
     "postedAt": 1683802994,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18279816199186984",
@@ -4897,7 +5249,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/emily-in-paris-season-4-fashion",
     "posterUrl": "./posters/ig-18279816199186984.webp",
     "postedAt": 1683381351,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18004210669708418",
@@ -4924,7 +5278,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/to-all-the-boys-ive-loved-before-bts-photos",
     "posterUrl": "./posters/ig-18004210669708418.webp",
     "postedAt": 1682602515,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17980455740123578",
@@ -4951,7 +5307,9 @@
     "sourceUrl": "https://www.oscars.org/events/family-day-academy-makeup-hairstyling-art-wonder",
     "posterUrl": "./posters/ig-17980455740123578.webp",
     "postedAt": 1682393716,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17982606422028824",
@@ -4978,7 +5336,9 @@
     "sourceUrl": "https://www.universityofcalifornia.edu/news/how-clueless-used-costumes-create-its-characters",
     "posterUrl": "./posters/ig-17982606422028824.webp",
     "postedAt": 1682054138,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18205557310217977",
@@ -5005,7 +5365,9 @@
     "sourceUrl": "https://www.paramount.com/movies/mean-girls",
     "posterUrl": "./posters/ig-18205557310217977.webp",
     "postedAt": 1682054013,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18093337726325480",
@@ -5032,7 +5394,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/netflix-acquires-hes-all-that-starring-tiktok-sensation-addison-rae-and",
     "posterUrl": "./posters/ig-18093337726325480.webp",
     "postedAt": 1682046396,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17996004841802754",
@@ -5059,7 +5423,9 @@
     "sourceUrl": "https://www.20thcenturystudios.com/movies/the-internship",
     "posterUrl": "./posters/ig-17996004841802754.webp",
     "postedAt": 1681039907,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17991109381883198",
@@ -5086,7 +5452,9 @@
     "sourceUrl": "https://ushikubi-movie.jp/intro/",
     "posterUrl": "./posters/ig-17991109381883198.webp",
     "postedAt": 1679738843,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18000799564646187",
@@ -5113,7 +5481,9 @@
     "sourceUrl": "https://tv.apple.com/us/movie/the-fk-it-list/umc.cmc.50rbjjfp79ivgkkyldwor5kiw",
     "posterUrl": "./posters/ig-18000799564646187.webp",
     "postedAt": 1678620206,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18253005124146282",
@@ -5140,7 +5510,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/do-revenge-is-paging-disciples-of-the-90s-teen-movie?inapp=true",
     "posterUrl": "./posters/ig-18253005124146282.webp",
     "postedAt": 1677762996,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17974473476114888",
@@ -5167,7 +5539,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/lili-reinhart-look-both-ways-trailer",
     "posterUrl": "./posters/ig-17974473476114888.webp",
     "postedAt": 1677585169,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17977391471064934",
@@ -5194,7 +5568,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/senior-year-britney-spears-crazy-video-rebel-wilson",
     "posterUrl": "./posters/ig-17977391471064934.webp",
     "postedAt": 1677399073,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17983446610909489",
@@ -5221,7 +5597,9 @@
     "sourceUrl": "https://www.sonypictures.com/corp/press_releases/2011/01_11/010511_tsn.html",
     "posterUrl": "./posters/ig-17983446610909489.webp",
     "postedAt": 1677066943,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17899146221751000",
@@ -5248,7 +5626,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/boo-bitch-release-date-photos",
     "posterUrl": "./posters/ig-17899146221751000.webp",
     "postedAt": 1677066781,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17978327083982150",
@@ -5275,7 +5655,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/unsolved-mysteries-volume-4",
     "posterUrl": "./posters/ig-17978327083982150.webp",
     "postedAt": 1675843273,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17942630864570678",
@@ -5302,7 +5684,9 @@
     "sourceUrl": "https://www.merufilm.com/",
     "posterUrl": "./posters/ig-17942630864570678.webp",
     "postedAt": 1675843078,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17872573019835410",
@@ -5329,7 +5713,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/netflix-acquires-dumplin",
     "posterUrl": "./posters/ig-17872573019835410.webp",
     "postedAt": 1675603211,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18012769129524152",
@@ -5356,7 +5742,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/netflix-dance-comedy-work-it-finds-its-troupe",
     "posterUrl": "./posters/ig-18012769129524152.webp",
     "postedAt": 1675521131,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18268747948116374",
@@ -5365,7 +5753,7 @@
     "year": 2021,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 2.5,
     "scare": 0.5,
     "hook": "その家族の幸せは、自然の掟に触れてしまう。",
     "hookEn": "Their new family crosses a boundary nature remembers.",
@@ -5383,7 +5771,9 @@
     "sourceUrl": "https://neweuropefilmsales.com/wp-content/uploads/2019/11/LAMB_press_notes.pdf",
     "posterUrl": "./posters/ig-18268747948116374.webp",
     "postedAt": 1675399458,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17977228681864983",
@@ -5410,7 +5800,9 @@
     "sourceUrl": "https://archiecomics.com/caos-release-date/",
     "posterUrl": "./posters/ig-17977228681864983.webp",
     "postedAt": 1675341071,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17965956599314375",
@@ -5437,7 +5829,9 @@
     "sourceUrl": "https://wwws.warnerbros.co.jp/myintern/production_notes.pdf",
     "posterUrl": "./posters/ig-17965956599314375.webp",
     "postedAt": 1673875336,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17986139410750785",
@@ -5464,7 +5858,9 @@
     "sourceUrl": "https://www.youtube.com/watch?v=nGUrIqR4Zh8",
     "posterUrl": "./posters/ig-17986139410750785.webp",
     "postedAt": 1672776349,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17854424240889908",
@@ -5491,7 +5887,9 @@
     "sourceUrl": "https://about.netflix.com/ja/news/alice-in-borderland-renewed-for-season-2-heres-10-things-to-know",
     "posterUrl": "./posters/ig-17854424240889908.webp",
     "postedAt": 1672691048,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17963675000294218",
@@ -5518,7 +5916,9 @@
     "sourceUrl": "https://www.netflix.com/jp/title/81397887",
     "posterUrl": "./posters/ig-17963675000294218.webp",
     "postedAt": 1672667675,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18265827940106645",
@@ -5545,7 +5945,9 @@
     "sourceUrl": "https://koenokatachi-movie.com/music/",
     "posterUrl": "./posters/ig-18265827940106645.webp",
     "postedAt": 1670999787,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17947222283268277",
@@ -5572,7 +5974,9 @@
     "sourceUrl": "https://www.netflix.com/tudum/articles/wednesday-thing-interview-video",
     "posterUrl": "./posters/ig-17947222283268277.webp",
     "postedAt": 1670980952,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17993112058613974",
@@ -5599,7 +6003,9 @@
     "sourceUrl": "https://playbill.com/article/watch-2-numbers-from-riverdales-carrie-the-musicalthemed-episode",
     "posterUrl": "./posters/ig-17993112058613974.webp",
     "postedAt": 1670158914,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17963665327956714",
@@ -5626,7 +6032,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/netflix-goes-back-to-school-for-reboot-of-iconic-aussie-series-heartbreak",
     "posterUrl": "./posters/ig-17963665327956714.webp",
     "postedAt": 1670158682,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17998100617550210",
@@ -5635,8 +6043,8 @@
     "year": 2008,
     "format": "film",
     "genre": "other",
-    "rating": null,
-    "scare": null,
+    "rating": 2.5,
+    "scare": 2.5,
     "hook": "お菓子より気になるのは、この家に誰が住んでいるか。",
     "hookEn": "The real question is who lives in the cottage.",
     "review": "ヘンゼルとグレーテルの実写版のショートムービー\n10分で終わるから是非見て欲しい！\nこんな短時間の映画なのに凄い引き込まれるし不気味で怖かった、、\nちなみにこの8歳の男の子はティモシーシャラメ😍\n登録したらすぐ見れるから是非〜",
@@ -5653,7 +6061,9 @@
     "sourceUrl": "https://tv.apple.com/us/movie/sweet-tooth/umc.cmc.6lcf5h4thxq91l9uxdbpmrjc7",
     "posterUrl": "./posters/ig-17998100617550210.webp",
     "postedAt": 1667020850,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17973405559659489",
@@ -5662,8 +6072,8 @@
     "year": 2018,
     "format": "series",
     "genre": "other",
-    "rating": null,
-    "scare": null,
+    "rating": 3.5,
+    "scare": 3.5,
     "hook": "いちばん怖いのは、話し始めた友達の顔かもしれない。",
     "hookEn": "Sometimes the scariest thing is your friend’s face as they start telling the story.",
     "review": "これは実際に起きたホラーの話を本人の語りと再現VTRでめっちゃリアルなんだけど他のリアリティホラー番組とはなんか違う面白さと怖さがある、、めちゃくちゃオススメ\n1話20～30分完結で、色んなシリーズ出てるから永遠に見れる",
@@ -5680,7 +6090,9 @@
     "sourceUrl": "https://www.netflix.com/jp/title/80195378",
     "posterUrl": "./posters/ig-17973405559659489.webp",
     "postedAt": 1660370828,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17877162539710407",
@@ -5707,7 +6119,9 @@
     "sourceUrl": "https://www.netflix.com/jp/title/81021245",
     "posterUrl": "./posters/ig-17877162539710407.webp",
     "postedAt": 1658992803,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17882788844689681",
@@ -5734,7 +6148,9 @@
     "sourceUrl": "https://filmmakermagazine.com/95734-found-footage-with-style-cinematographer-maryse-alberti-on-m-night-shyamalans-the-visit/",
     "posterUrl": "./posters/ig-17882788844689681.webp",
     "postedAt": 1657687562,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17960774491840105",
@@ -5743,7 +6159,7 @@
     "year": 2022,
     "format": "film",
     "genre": "horror",
-    "rating": 4.5,
+    "rating": 4,
     "scare": 4.5,
     "hook": "画面の向こうのお願いに、あなたなら応える？",
     "hookEn": "When the woman on screen asks for your help, will you answer?",
@@ -5761,7 +6177,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/taiwans-horror-blockbuster-incantation-brings-terror-to-netflix-on-8-july",
     "posterUrl": "./posters/ig-17960774491840105.webp",
     "postedAt": 1657549517,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17949002668891734",
@@ -5788,7 +6206,9 @@
     "sourceUrl": "https://www.mbs.jp/asukano/intro.shtml",
     "posterUrl": "./posters/ig-17949002668891734.webp",
     "postedAt": 1656566325,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17977726414574698",
@@ -5815,7 +6235,9 @@
     "sourceUrl": "https://www.nativeamericacalling.com/friday-june-14-2019-a-conversation-with-chambers-actor-sivan-alyra-rose/",
     "posterUrl": "./posters/ig-17977726414574698.webp",
     "postedAt": 1656566023,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17956530799745988",
@@ -5842,7 +6264,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/stephen-king-joe-hill-novella-in-the-tall-grass-starts-filming-in-toronto-for-netflix",
     "posterUrl": "./posters/ig-17956530799745988.webp",
     "postedAt": 1655952128,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17944092329101541",
@@ -5869,7 +6293,9 @@
     "sourceUrl": "https://www.wmagazine.com/story/even-the-monkey-in-ratched-got-a-custom-wardrobe",
     "posterUrl": "./posters/ig-17944092329101541.webp",
     "postedAt": 1655855699,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17936638997213223",
@@ -5896,7 +6322,9 @@
     "sourceUrl": "https://www.asmik-ace.co.jp/works/lineup/5895/",
     "posterUrl": "./posters/ig-17936638997213223.webp",
     "postedAt": 1655855492,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17966912902657243",
@@ -5923,7 +6351,9 @@
     "sourceUrl": "https://www.pbs.org/wnet/americanmasters/podcast/podcast-filmmaker-m-night-shyamalan/",
     "posterUrl": "./posters/ig-17966912902657243.webp",
     "postedAt": 1655855344,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17912422550467111",
@@ -5933,7 +6363,7 @@
     "format": "film",
     "genre": "other",
     "rating": 4,
-    "scare": null,
+    "scare": 3.5,
     "hook": "あのリボンを見るだけで、もう落ち着かない。",
     "hookEn": "How can a little ribbon make me this uneasy?",
     "review": "人生四回目のエスターだけどまぁもうこれは歴史にのこるサイコホラー映画\n最高すぎるし何度でも見れる！内容はざっくりいうと8歳の孤児を引き取ったんだけどまあその子がおかしな子供なわけです\nしかもエスター２が今年出るらしくて最高すぎる楽しみ\n\nホラーではないけどサイコ度★★★★✰︎",
@@ -5950,7 +6380,9 @@
     "sourceUrl": "https://www.pep.ph/news/local/26832/meet-isabelle-fuhrman-the-orphan-from-hell",
     "posterUrl": "./posters/ig-17912422550467111.webp",
     "postedAt": 1655562821,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17897968589619764",
@@ -5977,7 +6409,9 @@
     "sourceUrl": "https://www.space.com/greenland-movie-director-interview",
     "posterUrl": "./posters/ig-17897968589619764.webp",
     "postedAt": 1655516327,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17962666342693837",
@@ -6004,7 +6438,9 @@
     "sourceUrl": "https://www.visualhollywood.com/escape-room-2019-production-notes",
     "posterUrl": "./posters/ig-17962666342693837.webp",
     "postedAt": 1655425713,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17921912225320982",
@@ -6031,7 +6467,9 @@
     "sourceUrl": "https://bloody-disgusting.com/interviews/3664302/conjuring-devil-made-director-michael-chaves-confirms-nightmare-elm-street-dream-master-connection/",
     "posterUrl": "./posters/ig-17921912225320982.webp",
     "postedAt": 1655425537,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17943156394957836",
@@ -6058,7 +6496,9 @@
     "sourceUrl": "https://parade.com/93535/erinhill/leighton-meester-the-roommate/",
     "posterUrl": "./posters/ig-17943156394957836.webp",
     "postedAt": 1655425367,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17931361091116476",
@@ -6085,7 +6525,9 @@
     "sourceUrl": "https://wherefilmed.com/en/notting-hill/",
     "posterUrl": "./posters/ig-17931361091116476.webp",
     "postedAt": 1654063458,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17858551802723227",
@@ -6112,7 +6554,9 @@
     "sourceUrl": "https://www.yahoo.com/entertainment/exclusive-watch-jordan-peele-explain-150050485.html",
     "posterUrl": "./posters/ig-17858551802723227.webp",
     "postedAt": 1654063342,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17902887905581593",
@@ -6139,7 +6583,9 @@
     "sourceUrl": "https://mande.net/btl/crafts/camera/dont-breathe-2-pedro-luque",
     "posterUrl": "./posters/ig-17902887905581593.webp",
     "postedAt": 1651554118,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17948605177867766",
@@ -6166,7 +6612,9 @@
     "sourceUrl": "https://www.radiotimes.com/movies/choose-or-die-robert-englund-exclusive-newsupdate/",
     "posterUrl": "./posters/ig-17948605177867766.webp",
     "postedAt": 1650532283,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17974545568536597",
@@ -6176,7 +6624,7 @@
     "format": "film",
     "genre": "horror",
     "rating": 3.5,
-    "scare": 5,
+    "scare": 4,
     "hook": "抗議活動の帰り道、飛行機がアマゾンに落ちる。",
     "hookEn": "Their protest is over. Their flight home never makes it.",
     "review": "ついに見る勇気が出たホラー界一のグロさを誇るこの映画\n設定はめっちゃ面白いわけよ、絶滅寸前の民族を守るためにペルーに行くんだけどその民族は人食い族で、、みたいな\nグロさはえぐくてほぼ目を閉じてたけど話はとても面白かった\nぐろいのむりなひとは誰かと一緒に見てやばいとこは目を閉じれば見れる",
@@ -6193,7 +6641,9 @@
     "sourceUrl": "https://dailydead.com/interview-the-green-inferno-co-star-daryl-sabara-on-working-with-eli-roth-tarantulas-more/",
     "posterUrl": "./posters/ig-17974545568536597.webp",
     "postedAt": 1650156175,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18025643383352069",
@@ -6220,7 +6670,9 @@
     "sourceUrl": "https://www.cheatsheet.com/news/singles-inferno-song-ji-a-youtube-channel-instagram.html/",
     "posterUrl": "./posters/ig-18025643383352069.webp",
     "postedAt": 1646402527,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17889978674517018",
@@ -6247,7 +6699,9 @@
     "sourceUrl": "https://catalog.afi.com/Film/67913-GHOSTBUSTERS-II",
     "posterUrl": "./posters/ig-17889978674517018.webp",
     "postedAt": 1646402385,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17937027103942890",
@@ -6274,7 +6728,9 @@
     "sourceUrl": "https://news.mit.edu/2016/how-mit-gave-ghostbusters-geek-cred-0715",
     "posterUrl": "./posters/ig-17937027103942890.webp",
     "postedAt": 1646402311,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17930615678072461",
@@ -6301,7 +6757,9 @@
     "sourceUrl": "https://rue-morgue.com/exclusive-interview-director-david-blue-garcia-brings-texas-chainsaw-massacre-into-the-2020s/",
     "posterUrl": "./posters/ig-17930615678072461.webp",
     "postedAt": 1646221026,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17923717070182052",
@@ -6328,7 +6786,9 @@
     "sourceUrl": "https://www.moviefone.com/news/emily-ting-talks-tall-girl-2/",
     "posterUrl": "./posters/ig-17923717070182052.webp",
     "postedAt": 1646220833,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18008495482383313",
@@ -6355,7 +6815,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/ava-michelle-lands-lead-role-in-netflix-2019-original-live-action-comedy-film-tall-girl",
     "posterUrl": "./posters/ig-18008495482383313.webp",
     "postedAt": 1646220754,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17981682790469941",
@@ -6382,7 +6844,9 @@
     "sourceUrl": "https://media.netflix.com/en/only-on-netflix/80244781",
     "posterUrl": "./posters/ig-17981682790469941.webp",
     "postedAt": 1646220626,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18152824639235763",
@@ -6409,7 +6873,9 @@
     "sourceUrl": "https://www.annapurna.com/film/wounds",
     "posterUrl": "./posters/ig-18152824639235763.webp",
     "postedAt": 1645190141,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17873743862606496",
@@ -6436,7 +6902,9 @@
     "sourceUrl": "https://www.imdb.com/title/tt2018069/fullcredits/",
     "posterUrl": "./posters/ig-17873743862606496.webp",
     "postedAt": 1645190026,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17932171453989829",
@@ -6463,7 +6931,9 @@
     "sourceUrl": "https://freshfiction.tv/cigarette-burns-and-childhood-dreams-a-conversation-with-ouija-origin-of-evil-director-mike-flanagan/",
     "posterUrl": "./posters/ig-17932171453989829.webp",
     "postedAt": 1645189868,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18279545686010546",
@@ -6490,7 +6960,9 @@
     "sourceUrl": "https://transcripts.cnn.com/show/camp/date/2024-04-06/segment/01",
     "posterUrl": "./posters/ig-18279545686010546.webp",
     "postedAt": 1644692891,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17959355653586280",
@@ -6517,7 +6989,9 @@
     "sourceUrl": "https://www.publishersweekly.com/pw/by-topic/authors/interviews/article/56728-q-a-with-beth-reekles.html",
     "posterUrl": "./posters/ig-17959355653586280.webp",
     "postedAt": 1644692821,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17908371821416016",
@@ -6544,7 +7018,9 @@
     "sourceUrl": "https://media.netflix.com/en/only-on-netflix/80998853",
     "posterUrl": "./posters/ig-17908371821416016.webp",
     "postedAt": 1644692736,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17978013850484249",
@@ -6571,7 +7047,9 @@
     "sourceUrl": "https://www.digitalspy.com/tv/ustv/a846505/why-black-mirror-is-called-black-mirror/",
     "posterUrl": "./posters/ig-17978013850484249.webp",
     "postedAt": 1644692654,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18164433832168225",
@@ -6598,7 +7076,9 @@
     "sourceUrl": "https://about.netflix.com/ja/news/a-classic-horror-story-official-trailer-and-key-art-of-roberto-de-feo-and",
     "posterUrl": "./posters/ig-18164433832168225.webp",
     "postedAt": 1644692584,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17924596022023891",
@@ -6625,7 +7105,9 @@
     "sourceUrl": "https://rue-morgue.com/interview-director-ciaran-foy-and-producer-trevor-macy-on-netflixs-eli/",
     "posterUrl": "./posters/ig-17924596022023891.webp",
     "postedAt": 1644692379,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17945590756776799",
@@ -6652,7 +7134,9 @@
     "sourceUrl": "https://www.dearproducer.com/p/15077613_bernadette-higgins-on-producing-the-tinder-swindler",
     "posterUrl": "./posters/ig-17945590756776799.webp",
     "postedAt": 1644692255,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17929924994064567",
@@ -6679,7 +7163,9 @@
     "sourceUrl": "https://sede.mcu.gob.es/CatalogoICAA/es-es/Peliculas/Detalle?Pelicula=158519",
     "posterUrl": "./posters/ig-17929924994064567.webp",
     "postedAt": 1644692121,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17923754495148457",
@@ -6706,7 +7192,9 @@
     "sourceUrl": "https://www.rottentomatoes.com/m/malevolent_2018",
     "posterUrl": "./posters/ig-17923754495148457.webp",
     "postedAt": 1644518160,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17920396622192516",
@@ -6733,7 +7221,9 @@
     "sourceUrl": "https://lrmonline.com/news/netflixs-the-silence-interview-with-novels-author-tim-lebbon/amp/",
     "posterUrl": "./posters/ig-17920396622192516.webp",
     "postedAt": 1644487635,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17885023334527936",
@@ -6760,7 +7250,9 @@
     "sourceUrl": "https://filmsandfestivals.britishcouncil.org/projects/the-boy-in-the-striped-pyjamas",
     "posterUrl": "./posters/ig-17885023334527936.webp",
     "postedAt": 1644487500,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17926333430101447",
@@ -6787,7 +7279,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/netflix-confirms-new-korean-original-series-hellbound-partnering-with-train-to-busan-director-yeon-sang-ho",
     "posterUrl": "./posters/ig-17926333430101447.webp",
     "postedAt": 1644156756,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18046932034309462",
@@ -6814,7 +7308,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/netflix-acquires-global-rights-to-horror-film-his-house",
     "posterUrl": "./posters/ig-18046932034309462.webp",
     "postedAt": 1644156721,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17943710293773720",
@@ -6841,7 +7337,9 @@
     "sourceUrl": "https://media.netflix.com/en/only-on-netflix/81059942",
     "posterUrl": "./posters/ig-17943710293773720.webp",
     "postedAt": 1643742684,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17923156838127368",
@@ -6868,7 +7366,9 @@
     "sourceUrl": "https://lbbonline.com/news/rodrigo-cortes-on-the-statistical-improbability-of-filmmaking?edition=france",
     "posterUrl": "./posters/ig-17923156838127368.webp",
     "postedAt": 1643637024,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17910774551343837",
@@ -6895,7 +7395,9 @@
     "sourceUrl": "https://www.webtenerife.co.uk/tenerifefilm/how-shoot/productions-on-tenerife/2017/maus/",
     "posterUrl": "./posters/ig-17910774551343837.webp",
     "postedAt": 1643636657,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17947365760731458",
@@ -6922,7 +7424,9 @@
     "sourceUrl": "https://www.causewayfilms.com.au/films/cargo",
     "posterUrl": "./posters/ig-17947365760731458.webp",
     "postedAt": 1643636439,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18278897899011708",
@@ -6949,7 +7453,9 @@
     "sourceUrl": "https://media.netflix.com/en/only-on-netflix/81079914",
     "posterUrl": "./posters/ig-18278897899011708.webp",
     "postedAt": 1643635478,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17918751563091794",
@@ -6976,7 +7482,9 @@
     "sourceUrl": "https://www.fastcompany.com/90272334/blumhouses-stylish-horror-movie-cam-strips-sex-work-of-shame-and-judgement",
     "posterUrl": "./posters/ig-17918751563091794.webp",
     "postedAt": 1643387432,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17905557005426037",
@@ -7003,7 +7511,9 @@
     "sourceUrl": "https://wiki.d-addicts.com/Faith",
     "posterUrl": "./posters/ig-17905557005426037.webp",
     "postedAt": 1643368343,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17929554352997768",
@@ -7030,7 +7540,9 @@
     "sourceUrl": "https://wiki.d-addicts.com/You%27re_Beautiful",
     "posterUrl": "./posters/ig-17929554352997768.webp",
     "postedAt": 1643368198,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17927414585060830",
@@ -7057,7 +7569,9 @@
     "sourceUrl": "https://www.viki.com/tv/504c-playful-kiss",
     "posterUrl": "./posters/ig-17927414585060830.webp",
     "postedAt": 1643368103,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17873529935598551",
@@ -7084,7 +7598,9 @@
     "sourceUrl": "https://www.viki.com/tv/24722c-full-house",
     "posterUrl": "./posters/ig-17873529935598551.webp",
     "postedAt": 1643368000,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17963238448531511",
@@ -7111,7 +7627,9 @@
     "sourceUrl": "https://www.viki.com/tv/36844c-stairway-to-heaven-series",
     "posterUrl": "./posters/ig-17963238448531511.webp",
     "postedAt": 1643367950,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17939381164865157",
@@ -7138,7 +7656,9 @@
     "sourceUrl": "https://www.viki.com/tv/32240c-legend-of-the-blue-sea",
     "posterUrl": "./posters/ig-17939381164865157.webp",
     "postedAt": 1643367869,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17918132783232428",
@@ -7165,7 +7685,9 @@
     "sourceUrl": "https://about.netflix.com/en/news/highly-anticipated-korean-drama-the-king-eternal-monarch-to-premiere-on-netflix-in-april",
     "posterUrl": "./posters/ig-17918132783232428.webp",
     "postedAt": 1643367730,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18164447029200213",
@@ -7192,7 +7714,9 @@
     "sourceUrl": "https://www.netflix.com/kr-en/title/70213130",
     "posterUrl": "./posters/ig-18164447029200213.webp",
     "postedAt": 1643367577,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": 5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17874340739634707",
@@ -7222,7 +7746,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://wetv.vip/en/play/bvmfpoewhkj0ggt-The%20Heirs/d0034aihk0k-EP1%3A%20Inheritors"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17866283069657263",
@@ -7252,7 +7778,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.littlewomenthemovie.com/synopsis/"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17929821259997122",
@@ -7282,7 +7810,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://watch.afi.com/movie/birds-of-prey"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17985650887447640",
@@ -7312,7 +7842,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.dc.com/movies/suicide-squad-2016"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17919762104179858",
@@ -7342,7 +7874,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://movies.disney.com/aladdin-2019"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17937499012788646",
@@ -7372,7 +7906,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://d23.com/a-to-z/cinderella-film-2015/"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17928302801013453",
@@ -7402,7 +7938,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://en.unifrance.org/film/34226/beauty-and-the-beast"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17958609430580106",
@@ -7432,7 +7970,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://movies.disney.com/beauty-and-the-beast-2017/"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18147649399216506",
@@ -7462,7 +8002,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://movies.disney.com/alice-through-the-looking-glass"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17916263966258501",
@@ -7492,7 +8034,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://movies.disney.com/alice-in-wonderland-2010"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17936997907768807",
@@ -7522,7 +8066,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://movies.disney.com/maleficent"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18020979232358548",
@@ -7552,7 +8098,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.universalpicturesathome.com/movies/snow-white-the-huntsman"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17931744934958402",
@@ -7582,7 +8130,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.rottentomatoes.com/m/girl_with_the_red_riding_hood/cast-and-crew"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17957849584526911",
@@ -7612,7 +8162,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.imdb.com/title/tt0387564/fullcredits/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18276092116011174",
@@ -7642,7 +8194,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://watch.afi.com/movie/gretel-and-hansel"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17934448960840806",
@@ -7673,7 +8227,9 @@
     "metadataSources": [
       "https://www.sonypictures.com/movies/fantasyisland",
       "https://www.imdb.com/title/tt0983946/fullcredits/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17959488844577732",
@@ -7703,7 +8259,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/title/81349306"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18255749524078472",
@@ -7712,7 +8270,7 @@
     "year": 2001,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 2,
     "hook": "フィレンツェでは、怪物も紳士に見える。",
     "hookEn": "In Florence, a monster can pass for a gentleman.",
@@ -7733,7 +8291,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://en.wikipedia.org/wiki/Hannibal_%282001_film%29"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17910161228219594",
@@ -7763,7 +8323,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/81399298"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17899396388375926",
@@ -7793,7 +8355,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.imaginariumuk.com/projects/the-ritual"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17996086009409567",
@@ -7824,7 +8388,9 @@
     "metadataSources": [
       "https://filmcommission.gov.cz/en/film/hostel/",
       "https://filmcommission.gov.cz/en/hostel-filmed-in-the-czech-republic-this-year-premiered-at-the-iff-toronto-in-september-2005/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17876788565567417",
@@ -7833,7 +8399,7 @@
     "year": 2021,
     "format": "film",
     "genre": "other",
-    "rating": 4,
+    "rating": 3.5,
     "scare": null,
     "hook": "最高峰は一つ。八千メートル峰は十四。",
     "hookEn": "One highest peak. Fourteen above 8,000 metres.",
@@ -7854,7 +8420,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/81464765"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17907365747274486",
@@ -7885,7 +8453,9 @@
     "metadataSources": [
       "https://www.severnscreen.com/apostle",
       "https://www.netflix.com/jp-en/title/80158148"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17958310366568000",
@@ -7915,7 +8485,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.universalpicturesathome.com/movies/everest"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17925713174033492",
@@ -7946,7 +8518,9 @@
     "metadataSources": [
       "https://about.netflix.com/en/news/ensemble-cast-rounds-out-the-guilty-starring-jake-gyllenhaal",
       "https://www.netflix.com/dk-en/title/81345983"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17905806128465674",
@@ -7977,7 +8551,9 @@
     "metadataSources": [
       "https://about.netflix.com/en/news/sandra-bullock-shows-a-new-side-in-the-unforgivable",
       "https://www.netflix.com/gb/TITLE/81028975"
-    ]
+    ],
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18021919048323709",
@@ -8007,7 +8583,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/80198661"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17926084729913365",
@@ -8037,7 +8615,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.universalpicturesathome.com/movies/the-invisible-man-2020"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18200673403121935",
@@ -8067,7 +8647,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/tudum/squid-game"
-    ]
+    ],
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17908777976349760",
@@ -8076,7 +8658,7 @@
     "year": 2014,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 2,
     "hook": "その依頼、カメラを止めて帰れますか。",
     "hookEn": "Can you put the camera down and leave?",
@@ -8097,7 +8679,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.amcglobalmedia.com/2024/09/12/shudder-to-debut-next-installment-of-iconic-creep-film-franchise-a-new-original-series-the-creep-tapes-from-writers-and-executive-producers-mark-duplass-and-patrick-brice/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17937461902884622",
@@ -8127,7 +8711,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.universalpicturesathome.com/movies/love-actually"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17953156687554282",
@@ -8157,7 +8743,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/81152779"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17907613487225027",
@@ -8187,7 +8775,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.youtube.com/watch?v=O6bNooc1yAU"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17899029347470371",
@@ -8196,7 +8786,7 @@
     "year": 2021,
     "format": "series",
     "genre": "other",
-    "rating": null,
+    "rating": 2.5,
     "scare": null,
     "hook": "壁の向こうと話すための電話は、独房にあるものを使う。",
     "hookEn": "To talk through the walls, the women make their own phone line.",
@@ -8217,7 +8807,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/title/81250179?fromWatch=true"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17943242086628110",
@@ -8226,7 +8818,7 @@
     "year": 2019,
     "format": "series",
     "genre": "other",
-    "rating": null,
+    "rating": 2.5,
     "scare": null,
     "hook": "壁を隔てても、会話は止まらない。",
     "hookEn": "Even these walls can't stop a conversation.",
@@ -8247,7 +8839,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/title/80216756?fromWatch=true"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17901895256138813",
@@ -8256,7 +8850,7 @@
     "year": 2021,
     "format": "film",
     "genre": "other",
-    "rating": null,
+    "rating": 2.5,
     "scare": null,
     "hook": "舞台の光が届かない場所で、誰が決めていた？",
     "hookEn": "Offstage, who was calling the shots?",
@@ -8277,7 +8871,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/81177110"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17900609156148187",
@@ -8287,7 +8883,7 @@
     "format": "film",
     "genre": "other",
     "rating": 4,
-    "scare": null,
+    "scare": 3.5,
     "hook": "上の階で食べたぶん、下の階から消える。",
     "hookEn": "What the floor above eats, the floor below loses.",
     "review": "もうね、これはめちゃくちゃNetflixでも配信前から期待されててすごく人気のホラー映画ですよね、とても楽しみにしていました\nやっとフィンランドで見れて嬉しい\n日本語の字幕も何も無かったのだけムカつきますがね\nいやまず設定とか全部面白くて新鮮だったし色んな比喩があって深すぎ、聖書からインスピレーション受けてるやつが多いし身終わったあと解説とか見てさらにまた楽しめる\nちなみにめっちゃグロくて何度も死にかけたから気をつけてね",
@@ -8307,7 +8903,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/81128579"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17891874890501239",
@@ -8337,7 +8935,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/jp-en/title/81435227"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17854370372635799",
@@ -8346,7 +8946,7 @@
     "year": 2019,
     "format": "film",
     "genre": "other",
-    "rating": 3,
+    "rating": 2.5,
     "scare": null,
     "hook": "別れを決めても、家族の話は続く。",
     "hookEn": "A marriage ends. The family story keeps going.",
@@ -8367,7 +8967,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/80223779"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17910632990085188",
@@ -8397,7 +8999,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/81159258"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17862694385561895",
@@ -8427,7 +9031,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.primevideo.com/detail/0GW258AT5FK9O4K5DE7RBT6GT5"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17916121777929439",
@@ -8457,7 +9063,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/jp-en/title/80179190"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18249963685049439",
@@ -8487,7 +9095,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.20thcenturystudios.jp/movies/titanic"
-    ]
+    ],
+    "story": 5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18247598380010601",
@@ -8517,7 +9127,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.sonypictures.com/movies/zombieland"
-    ]
+    ],
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18126832615237751",
@@ -8547,7 +9159,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.sonypictures.com/movies/anaconda-1997"
-    ]
+    ],
+    "story": 1,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17905938445982556",
@@ -8577,7 +9191,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/title/81076586"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17889022982353087",
@@ -8586,7 +9202,7 @@
     "year": 2020,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 3,
     "hook": "家計を支える虫たちの、食欲が変わった。",
     "hookEn": "Her family's livelihood develops a dangerous appetite.",
@@ -8607,7 +9223,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/81222576"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17904268769089378",
@@ -8616,7 +9234,7 @@
     "year": 1960,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 2.5,
     "scare": 2,
     "hook": "そのモーテルには、空室がある。",
     "hookEn": "There's a vacancy at the Bates Motel.",
@@ -8637,7 +9255,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.universalpicturesathome.com/movies/psycho-1960"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17912606434932024",
@@ -8667,7 +9287,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/title/80051137"
-    ]
+    ],
+    "story": 5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17925666565702373",
@@ -8697,7 +9319,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.warnerbros.co.jp/home_entertainment/119gym5lde/"
-    ]
+    ],
+    "story": 5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17881478585439933",
@@ -8706,7 +9330,7 @@
     "year": 2017,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 1,
     "hook": "自分の家なのに、帰ってほしいと言えない。",
     "hookEn": "It's her house. Why can't she ask them to leave?",
@@ -8727,7 +9351,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.labiennale.org/en/cinema/2017/program-cinema-2017-press/darren-aronofsky-mother-1"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17899563746048674",
@@ -8757,7 +9383,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/title/80175722?fromWatch=true&source=35"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17934282658579437",
@@ -8766,7 +9394,7 @@
     "year": 2017,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 1,
     "hook": "残されたのは、家にいるほうだった。",
     "hookEn": "The one left behind is the one who haunts the house.",
@@ -8787,7 +9415,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://a24films.com/films/a-ghost-story"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17888943701251430",
@@ -8796,7 +9426,7 @@
     "year": 2020,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 3,
     "hook": "家の外にも、音を立てられない世界がある。",
     "hookEn": "Beyond their home, silence is still the rule.",
@@ -8817,7 +9447,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://paramountglobalcontent.com/title/quiet-place-part-ii-a"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17872509377424816",
@@ -8826,7 +9458,7 @@
     "year": 2016,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 3,
     "hook": "消した電気を、もう一度つけて。",
     "hookEn": "Turn the light back on. Please.",
@@ -8847,7 +9479,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.latimes.com/entertainment/movies/la-et-mn-laff-lights-out-david-sandberg-20160602-snap-story.html"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17941104337484228",
@@ -8856,7 +9490,7 @@
     "year": 2003,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "留守電から聞こえたのは、未来の自分の声。",
     "hookEn": "Your voicemail has a message from your future self.",
@@ -8877,7 +9511,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://globalcinema.kadokawa.co.jp/library/entry-3378.html"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17928365227611427",
@@ -8907,7 +9543,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://woodyallen.com/a-rainy-day-in-new-york/"
-    ]
+    ],
+    "story": 2,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17945866633491797",
@@ -8916,7 +9554,7 @@
     "year": 2019,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 2,
     "scare": 2,
     "hook": "今書かれているのは、あなたの話。",
     "hookEn": "The book is writing about you.",
@@ -8937,7 +9575,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://scarystoriestotellinthedark.com/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17874247208480960",
@@ -8946,8 +9586,8 @@
     "year": 2006,
     "format": "film",
     "genre": "horror",
-    "rating": null,
-    "scare": 1,
+    "rating": 0.5,
+    "scare": 1.5,
     "hook": "灰が降る街で、娘の名前だけが響く。",
     "hookEn": "In a town blanketed by ash, a mother calls one name.",
     "review": "本気でゴミカス映画\n途中でつまらなさ過ぎて見るのやめた\nただのビデオゲーム",
@@ -8968,7 +9608,9 @@
     "metadataSources": [
       "https://www.imdb.com/title/tt0384537/soundtrack/",
       "https://www.rottentomatoes.com/m/silent_hill/cast-and-crew"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17884129271282533",
@@ -8977,8 +9619,8 @@
     "year": 1974,
     "format": "film",
     "genre": "horror",
-    "rating": null,
-    "scare": 2,
+    "rating": 3.5,
+    "scare": 3.5,
     "hook": "テキサスの一軒家。ドアを開けるまでは、ただの寄り道だった。",
     "hookEn": "A stop at a Texas farmhouse seems harmless from the road.",
     "review": "うーんただグロいだけだなぁ\nホラーランキングこれが1位なの解せぬ",
@@ -8998,7 +9640,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.tshaonline.org/handbook/entries/the-texas-chain-saw-massacre-1974"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17872005320416086",
@@ -9028,7 +9672,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.youtube.com/watch?v=-EQmUsPpxxA"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17875001420367014",
@@ -9037,7 +9683,7 @@
     "year": 2021,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 2.5,
     "scare": 1,
     "hook": "壁の向こうと、隣で眠る夫。どちらを信じる？",
     "hookEn": "Trust the ghost in the house, or the man beside you?",
@@ -9058,7 +9704,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/81048729"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17978575915363349",
@@ -9067,7 +9715,7 @@
     "year": 2015,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 2,
     "hook": "森のそばで、家族の中に疑いが宿る。",
     "hookEn": "Exiled to the edge of a forest, a family turns inward.",
@@ -9088,7 +9736,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://a24films.com/films/the-witch"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17910142318728647",
@@ -9118,7 +9768,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.rottentomatoes.com/m/1201402-17_again/cast-and-crew"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17926027324543509",
@@ -9127,7 +9779,7 @@
     "year": 2019,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 3,
     "hook": "埋めた場所だけは、間違ってはいけない。",
     "hookEn": "Be careful where you lay the dead to rest.",
@@ -9148,7 +9800,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.paramountpictures.com/movies/pet-sematary-2019"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17875526402197223",
@@ -9157,7 +9811,7 @@
     "year": 2016,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 3,
     "hook": "窓の外の男に、彼女が気づくまで。",
     "hookEn": "He can see her. She hasn't seen him yet.",
@@ -9178,7 +9832,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://mikeflanaganfilm.com/project/hush/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17884641050118036",
@@ -9187,7 +9843,7 @@
     "year": 2020,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 1,
     "hook": "受話器の向こうも同じ家。ただし、二十年前。",
     "hookEn": "Same house. Same phone. Twenty years apart.",
@@ -9208,7 +9864,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20182591"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17865201458349246",
@@ -9217,7 +9875,7 @@
     "year": 2020,
     "format": "series",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 2,
     "hook": "この屋敷では、思い出にも部屋がある。",
     "hookEn": "At Bly, even memories have rooms.",
@@ -9238,7 +9896,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://media.netflix.com/en/only-on-netflix/81237854"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18144859228151201",
@@ -9269,7 +9929,9 @@
     "metadataSources": [
       "https://www.gamesradar.com/whats-it-like-to-play-a-movies-main-character-if-theyre-a-corpse-we-quiz-one-to-find-out/",
       "https://lrmonline.com/news/the-lrm-interview-emile-hirsch-and-andr-vredal-on-the-autopsy-of-jane-doe/amp/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17854846028517259",
@@ -9299,7 +9961,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.cecelia-ahern.com/love-rosie"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17875156994197396",
@@ -9329,7 +9993,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://watch.afi.com/movie/about-time"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17920924147577233",
@@ -9338,7 +10004,7 @@
     "year": 2011,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "朝になったら開くはずの、病院の扉。",
     "hookEn": "The hospital doors are supposed to open in the morning.",
@@ -9359,7 +10025,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://tribecafilm.com/press-center/tribeca-film/films/45"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17937953656468450",
@@ -9389,7 +10057,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.sonypictures.com/corp/press_releases/2018/08_18/082018_searching.html"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17855004269496006",
@@ -9398,7 +10068,7 @@
     "year": 2018,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 3,
     "hook": "昨夜閉めた鍵が、今朝も安心をくれるとは限らない。",
     "hookEn": "A locked door should mean no one got in.",
@@ -9420,7 +10090,9 @@
     "metadataSources": [
       "https://koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20179230",
       "https://en.wikipedia.org/wiki/Door_Lock_%28film%29"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17897747251880762",
@@ -9451,7 +10123,9 @@
     "metadataSources": [
       "https://www.nine.com.au/entertainment/celebrity/the-notebook-star-gena-rowlands-living-with-alzheimers-son-director-nick-cassavetes-says-20240626-p5pmji.html",
       "https://www.rogerebert.com/reviews/the-notebook-2004"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17904995155663926",
@@ -9460,7 +10134,7 @@
     "year": 2018,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 3,
     "hook": "祖母のいない家で、誰かの気配だけが濃くなる。",
     "hookEn": "Grandma is gone. Her presence fills the house.",
@@ -9478,7 +10152,9 @@
     "sourceUrl": "https://a24films.com/films/hereditary",
     "posterUrl": "./posters/ig-17904995155663926.webp",
     "postedAt": 1611559376,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18176414899065624",
@@ -9508,7 +10184,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://paramountglobalcontent.com/title/13-reasons-why"
-    ]
+    ],
+    "story": 5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17868084704128937",
@@ -9538,7 +10216,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/title/81079914/"
-    ]
+    ],
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17872332098060887",
@@ -9547,7 +10227,7 @@
     "year": 2019,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "夜が来ない村では、怖いものまでよく見える。",
     "hookEn": "In a village without night, you can see the horror perfectly.",
@@ -9565,7 +10245,9 @@
     "sourceUrl": "https://a24films.com/films/midsommar",
     "posterUrl": "./posters/ig-17872332098060887.webp",
     "postedAt": 1608084649,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17912836390521183",
@@ -9574,8 +10256,8 @@
     "year": 2009,
     "format": "film",
     "genre": "other",
-    "rating": null,
-    "scare": null,
+    "rating": 3.5,
+    "scare": 3,
     "hook": "助けを求めて入った家が、医師の実験室だった。",
     "hookEn": "The doctor who offers shelter has already planned the experiment.",
     "review": "そういやこれ前に友達とおすすめで見たんだった、、グロくて死んで後悔しかない\nグロいの平気な人は面白いと思う\n\nグロい度★★★★☆",
@@ -9595,7 +10277,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://cineuropa.org/en/film/204879/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17850983510461157",
@@ -9626,7 +10310,9 @@
     "metadataSources": [
       "https://www.simonandschuster.com/authors/Anna-Todd/474410587",
       "https://www.imdb.com/title/tt4126476/fullcredits/?_ssoLoop=1"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17859551996327939",
@@ -9656,7 +10342,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.bfi.org.uk/film/28b90582-4f74-5c1f-a1a4-e8b9b91e6614/me-before-you"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17972758384330479",
@@ -9665,7 +10353,7 @@
     "year": 2019,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 2,
     "hook": "結婚初夜、義家族が始めたのは本気のかくれんぼ。",
     "hookEn": "On her wedding night, the in-laws insist on hide-and-seek.",
@@ -9687,7 +10375,9 @@
     "metadataSources": [
       "https://press.searchlightpictures.com/ready-or-not",
       "https://www.youtube.com/watch?v=hXj5WCZpx2c"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18169536154011817",
@@ -9696,7 +10386,7 @@
     "year": 2018,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 2,
     "hook": "子ども二人を連れ、目を閉じたまま川を下る。",
     "hookEn": "Two children, a river, and one rule: keep the blindfold on.",
@@ -9718,7 +10408,9 @@
     "metadataSources": [
       "https://www.netflix.com/title/80196789/",
       "https://www.netflix.com/tudum/articles/thriller-book-adaptations-movies-shows"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17970474331324315",
@@ -9727,7 +10419,7 @@
     "year": 2013,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "香港の路地で、生きている人だけに会えるとは限らない。",
     "hookEn": "Not everyone you meet in Hong Kong's back streets is alive.",
@@ -9749,7 +10441,9 @@
     "metadataSources": [
       "https://en.wikipedia.org/wiki/Tales_from_the_Dark_1",
       "https://www.imdb.com/title/tt3054776/fullcredits/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17849748608307471",
@@ -9758,7 +10452,7 @@
     "year": 2020,
     "format": "series",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "夜のエレベーターには、試さないほうがいい手順がある。",
     "hookEn": "Some elevator instructions are better left untested.",
@@ -9779,7 +10473,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.netflix.com/title/81307048?s=a&t=cp.&trkid=13747225"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17842404725398253",
@@ -9788,7 +10484,7 @@
     "year": 2019,
     "format": "series",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 2,
     "hook": "仮面の収集家が集めるのは、子どもたちの奇妙な体験。",
     "hookEn": "The masked collector doesn't collect things. He collects stories.",
@@ -9810,7 +10506,9 @@
     "metadataSources": [
       "https://www.netflix.com/title/80214792?fromWatch=true",
       "https://www.netflix.com/title/80214792?fromWatch=true&source=35"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17880688756773928",
@@ -9819,7 +10517,7 @@
     "year": 2013,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 1,
     "hook": "初めてのプロム。誰にも知られたくなかった力。",
     "hookEn": "Her first prom. A power she never wanted anyone to see.",
@@ -9840,7 +10538,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://watch.afi.com/movie/carrie"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17848861964319372",
@@ -9849,7 +10549,7 @@
     "year": 2020,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 3,
     "hook": "その橋では、名前を呼ばれても振り返らないで。",
     "hookEn": "If someone calls your name on the bridge, keep walking.",
@@ -9871,7 +10571,9 @@
     "metadataSources": [
       "https://www.netflix.com/tw-en/title/81224632",
       "https://fareastfilms.com/film/the-bridge-curse/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18046125172249740",
@@ -9880,7 +10582,7 @@
     "year": 2018,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "動画を閉じても、森の奥の人影が消えない。",
     "hookEn": "Close the video. The figure in the woods is still there.",
@@ -9901,7 +10603,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.rogerebert.com/reviews/slender-man-2018"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18140665447077599",
@@ -9910,7 +10614,7 @@
     "year": 2016,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4.5,
     "scare": 2,
     "hook": "子ども部屋から、子どもではない声がする。",
     "hookEn": "A child's room. A voice that doesn't belong to a child.",
@@ -9931,7 +10635,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.theguardian.com/film/2016/jun/16/the-conjuring-2-enfield-horror-sequel"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17883303247667853",
@@ -9940,7 +10646,7 @@
     "year": 2017,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 1,
     "hook": "名前を教えなければ守れる。でも、もう考えてしまった。",
     "hookEn": "You could save someone by keeping quiet. But now you're thinking it.",
@@ -9961,7 +10667,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.imdb.com/title/tt4030600/fullcredits/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18040296700269220",
@@ -9970,7 +10678,7 @@
     "year": 1973,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "娘の声をいちばんよく知る母が、その声に怯える。",
     "hookEn": "A mother knows her daughter’s voice. This isn’t it.",
@@ -9988,7 +10696,9 @@
     "sourceUrl": "https://watch.afi.com/movie/the-exorcist",
     "posterUrl": "./posters/ig-18040296700269220.webp",
     "postedAt": 1596428561,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17881679554688396",
@@ -9997,7 +10707,7 @@
     "year": 2019,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 1,
     "hook": "午前零時、送りたい相手の名前を入力する。",
     "hookEn": "At midnight, enter the name of the person you want sent to hell.",
@@ -10019,7 +10729,9 @@
     "metadataSources": [
       "https://www.cinematoday.jp/movie/T0023452",
       "https://mantan-web.jp/article/20191113dog00m200015000c.html"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17872714129838823",
@@ -10028,7 +10740,7 @@
     "year": 2016,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 2.5,
     "scare": 1,
     "hook": "七人に七日間。食料の代わりに、大きな鍋がひとつ。",
     "hookEn": "Seven strangers, seven days, one pot. No food.",
@@ -10049,7 +10761,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://eiga.com/movie/83815/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17898827935517773",
@@ -10058,7 +10772,7 @@
     "year": 2013,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 2,
     "hook": "隣室の物音は、誰かが生きている証拠だと思っていた。",
     "hookEn": "She took the noise next door as a sign of life.",
@@ -10080,7 +10794,9 @@
     "metadataSources": [
       "https://www.shochiku.co.jp/cinema/database/04772/",
       "https://www.cinematoday.jp/news/N0057145"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17865010984930560",
@@ -10089,7 +10805,7 @@
     "year": 2012,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 1,
     "hook": "いつもの帰り道、気のせいで済ませたいことが起きる。",
     "hookEn": "On the way home, something you'd rather dismiss as nothing happens.",
@@ -10110,7 +10826,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://jfdb.jp/omnibus/187"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17849325728205372",
@@ -10119,7 +10837,7 @@
     "year": 2009,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 2,
     "scare": 2,
     "hook": "踏切を渡ったあとも、その音だけが追ってくる。",
     "hookEn": "You've crossed the tracks. The sound keeps coming.",
@@ -10141,7 +10859,9 @@
     "metadataSources": [
       "https://jfdb.jp/title/1898",
       "https://www.cinema-factory.jp/2009/03/18/28511/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17908918738469678",
@@ -10150,7 +10870,7 @@
     "year": 2009,
     "format": "film",
     "genre": "other",
-    "rating": null,
+    "rating": 3,
     "scare": null,
     "hook": "「大人になったら」の約束が、二人には少し重すぎた。",
     "hookEn": "For these two children, “when we grow up” is a huge promise.",
@@ -10171,7 +10891,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://jfdb.jp/title/1889"
-    ]
+    ],
+    "story": 3,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18156978868011821",
@@ -10180,7 +10902,7 @@
     "year": 1997,
     "format": "film",
     "genre": "other",
-    "rating": null,
+    "rating": 4.5,
     "scare": null,
     "hook": "父が守ろうとしたのは、息子が信じられる世界。",
     "hookEn": "What his father tries to save is the world his son believes in.",
@@ -10202,7 +10924,9 @@
     "metadataSources": [
       "https://www.oscars.org/oscars/ceremonies/1999",
       "https://development.miramax.com/movie/life-is-beautiful-la-vita-e-bella/"
-    ]
+    ],
+    "story": 5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17943403219371671",
@@ -10232,7 +10956,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.rottentomatoes.com/tv/the_end_of_the_f_ing_world/cast-and-crew"
-    ]
+    ],
+    "story": 4,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17879655745709992",
@@ -10262,7 +10988,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://eiga.com/movie/34269/"
-    ]
+    ],
+    "story": 3.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17956711762339489",
@@ -10293,7 +11021,9 @@
     "metadataSources": [
       "https://vinodchoprafilms.com/movies/3-idiots/",
       "https://mits.ac.in/public/uploads/sac/Film%2520Makers%2520Club%2520Events%2520Summary.pdf"
-    ]
+    ],
+    "story": 4.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-18112500295093976",
@@ -10324,7 +11054,9 @@
     "metadataSources": [
       "https://www.imdb.com/title/tt1068680/faq/",
       "https://catalog.afi.com/Film/64816-YES-MAN"
-    ]
+    ],
+    "story": 4.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17892687469567669",
@@ -10333,7 +11065,7 @@
     "year": 1962,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 2,
     "scare": 0,
     "hook": "拍手を忘れられないジェーンと、助けを呼べないブランチ。",
     "hookEn": "One sister still hears the applause. The other needs someone to hear her.",
@@ -10355,7 +11087,9 @@
     "metadataSources": [
       "https://bfidatadigipres.github.io/bette%20davis%20%E2%80%93%20hollywood%20rebel/2021/08/04/what-ever-happened-to-baby-jane/",
       "https://digitalcollections.oscars.org/digital/api/collection/p15759coll4/id/15665/download"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17845216862292766",
@@ -10364,7 +11098,7 @@
     "year": 2014,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "通話を切りたい。相手は一年前に亡くなった。",
     "hookEn": "They want to hang up. The caller died a year ago.",
@@ -10386,7 +11120,9 @@
     "metadataSources": [
       "https://www.slashfilm.com/537124/unfriended-movie-single-take/",
       "https://www.chch.com/chch-news/unfriended/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18108928111176550",
@@ -10417,7 +11153,9 @@
     "metadataSources": [
       "https://www.koreanfilm.or.kr/eng/films/index/filmsView.jsp?movieCd=20127593",
       "https://www.rottentomatoes.com/m/miracle_in_cell_no_7/cast-and-crew"
-    ]
+    ],
+    "story": 5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17846261312273615",
@@ -10426,7 +11164,7 @@
     "year": 2016,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4.5,
     "scare": 3,
     "hook": "盗みに入った家で、いちばん危ないのは自分の足音。",
     "hookEn": "In this house, a footstep can give everything away.",
@@ -10447,7 +11185,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.imdb.com/title/tt4160708/fullcredits/cast"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17870307892868139",
@@ -10478,7 +11218,9 @@
     "metadataSources": [
       "https://www.biography.com/actors/natalie-portman",
       "https://en.wikipedia.org/wiki/L%C3%A9on%3A_The_Professional"
-    ]
+    ],
+    "story": 4.5,
+    "rating_category": "non_horror"
   },
   {
     "id": "ig-17884609732637681",
@@ -10487,7 +11229,7 @@
     "year": 2014,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 0,
     "hook": "運び屋にされた彼女を、もう誰も制御できない。",
     "hookEn": "They made her a courier. They can't control what she's carrying.",
@@ -10509,7 +11251,9 @@
     "metadataSources": [
       "https://www.video.unext.jp/title/SID0028643",
       "https://www.youtube.com/watch?v=hfOqREtLmpU"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17862365534007187",
@@ -10518,7 +11262,7 @@
     "year": 2018,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 2,
     "scare": 0,
     "hook": "雪が解けるまで、この町から出られない。",
     "hookEn": "Until the snow melts, there's nowhere to go.",
@@ -10539,7 +11283,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.nikkatsu.com/movie/33096.html"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17923904077422171",
@@ -10548,7 +11294,7 @@
     "year": 1999,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 2,
     "hook": "少年が怖いのは、見えることより、信じてもらえないこと。",
     "hookEn": "Seeing them is frightening. Telling someone is harder.",
@@ -10570,7 +11316,9 @@
     "metadataSources": [
       "https://www.oscars.org/oscars/ceremonies/embed/2000",
       "https://www.awarddb.com/works/film/the-sixth-sense"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18037761880264848",
@@ -10579,7 +11327,7 @@
     "year": 1984,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 0,
     "hook": "幽霊が出たら、ニューヨークには請求書を出す人たちがいる。",
     "hookEn": "In New York, there's a business that bills by the ghost.",
@@ -10600,7 +11348,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.imdb.com/title/tt0087332/fullcredits/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18073590301211981",
@@ -10609,7 +11359,7 @@
     "year": 2004,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 2,
     "hook": "森へ入らなければ、村は安全。その約束を誰が守っている？",
     "hookEn": "Stay out of the woods and the village is safe. Who keeps that promise?",
@@ -10631,7 +11381,9 @@
     "metadataSources": [
       "https://catalog.afi.com/Catalog/MovieDetails/63275",
       "https://watch.afi.com/movie/the-village-2004"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17865483697943889",
@@ -10640,8 +11392,8 @@
     "year": 2014,
     "format": "film",
     "genre": "horror",
-    "rating": null,
-    "scare": 1,
+    "rating": 4,
+    "scare": 2,
     "hook": "走れば逃げられる。でも、向こうは歩くのをやめない。",
     "hookEn": "You can outrun it. It never stops walking.",
     "review": "新しいタイプのホラー\n怖くはない",
@@ -10661,7 +11413,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://fest.afi.com/2014/midnight-2014/it-follows/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17878849066733747",
@@ -10670,7 +11424,7 @@
     "year": 2016,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "子守の規則は、人形相手でも破ってはいけない。",
     "hookEn": "Babysitting rules still apply when the child is porcelain.",
@@ -10691,7 +11445,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.bohemiamp.cz/downloads/misc/The%20Boy-The%20Boy/The%20Boy-Materialy/The%20Boy-Production%20Notes.pdf"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17863996243971052",
@@ -10700,8 +11456,8 @@
     "year": 1999,
     "format": "film",
     "genre": "horror",
-    "rating": null,
-    "scare": 1,
+    "rating": 3.5,
+    "scare": 2,
     "hook": "道は消えた。カメラだけが回っている。",
     "hookEn": "The trail is gone. The cameras are still rolling.",
     "review": "めっちゃ昔から有名だから見たけど何が怖いか分からなかった\n人によっては面白いのかもしれない",
@@ -10721,7 +11477,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.theguardian.com/theguardian/1999/oct/23/weekend7.weekend1"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17860021067051621",
@@ -10730,8 +11488,8 @@
     "year": 2019,
     "format": "film",
     "genre": "horror",
-    "rating": null,
-    "scare": 1,
+    "rating": 3.5,
+    "scare": 2,
     "hook": "やっと迎えた翌朝、別の人が同じ日を繰り返す。",
     "hookEn": "She finally got to tomorrow. Now someone else is stuck.",
     "review": "好きすぎて2も見たけど期待を裏切らず面白かった。おもろいなぁぁぁ見てくれみんな",
@@ -10751,7 +11509,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://en.wikipedia.org/wiki/Happy_Death_Day_2U"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17848565537219266",
@@ -10760,7 +11520,7 @@
     "year": 2016,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 2.5,
     "scare": 0,
     "hook": "きれいと言われるたび、周囲の視線が冷えていく。",
     "hookEn": "Every compliment leaves the room a little colder.",
@@ -10782,7 +11542,9 @@
     "metadataSources": [
       "https://www.screendaily.com/features/cliff-martinez-talks-scoring-the-neon-demon-and-keeping-it-cool/5104601.article",
       "https://www.soundtrackinfo.com/OST/neon-demon/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17881176694712844",
@@ -10791,7 +11553,7 @@
     "year": 2002,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "テープを見たあと、家の電話が鳴る。",
     "hookEn": "First the tape ends. Then the phone rings.",
@@ -10809,7 +11571,9 @@
     "sourceUrl": "https://watch.afi.com/movie/the-ring-2002",
     "posterUrl": "./posters/ig-17881176694712844.webp",
     "postedAt": 1595295110,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18077434027204606",
@@ -10818,7 +11582,7 @@
     "year": 2018,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 2,
     "hook": "視聴者数は増えている。誰も助けには来ない。",
     "hookEn": "The viewer count climbs. Help doesn't.",
@@ -10839,7 +11603,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.koreanfilm.or.kr/eng/news/newfilm.jsp?mode=VIEW&pageIndex=1&seq=307"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17894368486544828",
@@ -10848,8 +11614,8 @@
     "year": 1977,
     "format": "film",
     "genre": "horror",
-    "rating": null,
-    "scare": 2,
+    "rating": 3.5,
+    "scare": 3,
     "hook": "名門校の歓迎は、赤い光とささやき声。",
     "hookEn": "At this academy, the welcome comes in red light and whispers.",
     "review": "まぁまぁ怖くはない古い",
@@ -10870,7 +11636,9 @@
     "metadataSources": [
       "https://mubi.com/en/notebook/posts/scores-on-screen-moogs-and-magic-goblin-s-score-for-suspiria",
       "https://www.viennale.at/en/films/suspiria"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17965890991315288",
@@ -10879,8 +11647,8 @@
     "year": 2018,
     "format": "film",
     "genre": "horror",
-    "rating": null,
-    "scare": 1,
+    "rating": 4,
+    "scare": 3,
     "hook": "家族に「危ない」と叫ぶことさえできない。",
     "hookEn": "Even shouting a warning could get them killed.",
     "review": "有名すぎか、怖くはない、面白い",
@@ -10900,7 +11668,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.thewrap.com/quiet-place-star-john-krasinski-on-learning-sign-language-for-the-film-exclusive-video/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17886711763617836",
@@ -10909,8 +11679,8 @@
     "year": 2017,
     "format": "film",
     "genre": "horror",
-    "rating": null,
-    "scare": 1,
+    "rating": 3.5,
+    "scare": 2.5,
     "hook": "誕生日の朝は、殺されてもやってくる。",
     "hookEn": "Her birthday morning keeps coming back. So does her killer.",
     "review": "これ本当に好き面白い\n怖さは無いからみんなにおすすめ\nこういうタイプはなかなかない",
@@ -10931,7 +11701,9 @@
     "metadataSources": [
       "https://www.rottentomatoes.com/m/happy_death_day",
       "https://filmsuits.com/wp-content/uploads/2020/08/Happy-Death-Day-lawsuit01.pdf"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17884578775629069",
@@ -10940,7 +11712,7 @@
     "year": 1996,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 3,
     "hook": "好きなホラー映画を聞かれたら、どう答える？",
     "hookEn": "What’s your favourite scary movie?",
@@ -10958,7 +11730,9 @@
     "sourceUrl": "https://www.paramountpictures.com/movies/scream-1996",
     "posterUrl": "./posters/ig-17884578775629069.webp",
     "postedAt": 1595294843,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17855855579105599",
@@ -10967,7 +11741,7 @@
     "year": 2019,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 3,
     "hook": "二十七年ぶりの同窓会。招待したのは、あの町の恐怖。",
     "hookEn": "Twenty-seven years later, Derry calls the children home.",
@@ -10988,7 +11762,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.youtube.com/watch?v=zqUopiAYdRg"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17864144506972011",
@@ -10997,7 +11773,7 @@
     "year": 2009,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 3.5,
     "hook": "湖に来た目的は違っても、帰り道は同じ森。",
     "hookEn": "Different reasons to visit the lake. One way back through the woods.",
@@ -11018,7 +11794,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.rottentomatoes.com/m/friday_the_13th_2009/cast-and-crew"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17855025860119691",
@@ -11027,7 +11805,7 @@
     "year": 1988,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 3,
     "hook": "息子の新しい友達は、電池を抜いても黙らない。",
     "hookEn": "Her son's new friend has a voice no battery can explain.",
@@ -11048,7 +11826,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://catalog.afi.com/Film/58582-CHILDS-PLAY?cp=1&pos=0&sid=b2053beb-7706-4ff8-b523-9dfce4759e47&sr=0.15606606"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18152776849015155",
@@ -11057,8 +11837,8 @@
     "year": 2017,
     "format": "film",
     "genre": "horror",
-    "rating": null,
-    "scare": 1,
+    "rating": 4,
+    "scare": 1.5,
     "hook": "頭の上にはサメ。手元の空気はあと少し。",
     "hookEn": "Sharks overhead. A dwindling air supply.",
     "review": "ホラーじゃないですね。でも結構新鮮で面白かったし見て損は無いね。エンディングがなかなか読めない\n海が少し怖くなる",
@@ -11075,7 +11855,9 @@
     "sourceUrl": "https://kfd.kinepolis.be/wp-content/uploads/2017/04/47-METERS-DOWN-PRODUCTION-NOTES_AMENDED.pdf",
     "posterUrl": "./posters/ig-18152776849015155.webp",
     "postedAt": 1595294508,
-    "yearBasis": "original-release"
+    "yearBasis": "original-release",
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17843506007307349",
@@ -11084,7 +11866,7 @@
     "year": 2017,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 4,
     "hook": "日食が終わっても、交霊会は終わっていなかった。",
     "hookEn": "The eclipse ends. The séance doesn't.",
@@ -11105,7 +11887,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://sede.mcu.gob.es/CatalogoICAA/en-us/Peliculas/Detalle?pelicula=119216&q=true"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17872138231821273",
@@ -11114,8 +11898,8 @@
     "year": 2012,
     "format": "series",
     "genre": "horror",
-    "rating": null,
-    "scare": 1,
+    "rating": 4,
+    "scare": 1.5,
     "hook": "取材に入った病院で、記者自身の言葉が信じてもらえなくなる。",
     "hookEn": "She arrives to report a story. Inside, no one takes her word for it.",
     "review": "内容が新鮮で面白い。ホラーではない。これもハマる人はハマる。",
@@ -11135,7 +11919,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.fxnetworks.com/shows/american-horror-story/ahs-asylum/cast"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18137653540075091",
@@ -11144,7 +11930,7 @@
     "year": 2011,
     "format": "series",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 2,
     "hook": "この家では、前の住人はまだ過去になっていない。",
     "hookEn": "Here, former residents aren't altogether former.",
@@ -11165,7 +11951,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.fxnetworks.com/shows/american-horror-story/ahs-murder-house"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17881542448684385",
@@ -11174,7 +11962,7 @@
     "year": 2018,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 3,
     "hook": "亡霊を迎えるために、今夜も一部屋増やす。",
     "hookEn": "Tonight the builders add a room for the dead.",
@@ -11196,7 +11984,9 @@
     "metadataSources": [
       "https://winchestermysteryhouse.com/winchester-movie/",
       "https://www.rottentomatoes.com/m/winchester/cast-and-crew"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17860471898031293",
@@ -11205,7 +11995,7 @@
     "year": 1984,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 4,
     "hook": "朝になれば助かる。でも、いつまでも起きてはいられない。",
     "hookEn": "Morning might save them. Staying awake is another matter.",
@@ -11226,7 +12016,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://watch.afi.com/movie/a-nightmare-on-elm-street-1984"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18002532856289562",
@@ -11235,7 +12027,7 @@
     "year": 1980,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 3,
     "hook": "冬のホテルには、家族三人分では足りないほど足音がある。",
     "hookEn": "Too many footsteps for a hotel with just one family in it.",
@@ -11257,7 +12049,9 @@
     "metadataSources": [
       "https://theasc.com/article/steadicam-shining-revisited/",
       "https://www.youtube.com/watch?v=xql5Yy9gu30"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17869112980896039",
@@ -11266,7 +12060,7 @@
     "year": 2007,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 1.5,
     "hook": "外には何かがいる。店内には、答えを知っていると言う人がいる。",
     "hookEn": "Something waits outside. Inside, someone claims to know why.",
@@ -11288,7 +12082,9 @@
     "metadataSources": [
       "https://filmadelphia.org/movies/the-mist-black-white-version/",
       "https://stephenking.com/works/movie/mist.html"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18110203003151873",
@@ -11297,7 +12093,7 @@
     "year": 2015,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 0,
     "hook": "制服の次は花嫁衣装。何を着ても、逃げるのは自分だ。",
     "hookEn": "School uniform, wedding dress, running kit. The chase keeps changing clothes.",
@@ -11318,7 +12114,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.shochiku.co.jp/cinema/database/04841/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17854031192136731",
@@ -11327,7 +12125,7 @@
     "year": 2014,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 2.5,
     "scare": 1,
     "hook": "「だるまさんがころんだ」。今日は負けても笑えない。",
     "hookEn": "Red light, green light. This time nobody laughs when you lose.",
@@ -11348,7 +12146,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://jfdb.jp/title/5464"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17927645755399307",
@@ -11357,7 +12157,7 @@
     "year": 2010,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4.5,
     "scare": 4,
     "hook": "家を替えても、息子は目を覚まさない。",
     "hookEn": "They can move house. Their son still won't wake up.",
@@ -11378,7 +12178,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.metacritic.com/movie/insidious/credits/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17859105581033166",
@@ -11387,7 +12189,7 @@
     "year": 2002,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3,
     "scare": 4,
     "hook": "仕事で訪ねただけの家から、何かがついてくる。",
     "hookEn": "A routine home visit. Something comes home with her.",
@@ -11408,7 +12210,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://eiga.com/movie/40675/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17858594363065244",
@@ -11417,7 +12221,7 @@
     "year": 2011,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 3.5,
     "scare": 1,
     "hook": "山小屋に着く前から、誰かの仕事は始まっている。",
     "hookEn": "Someone's workday starts before the kids reach the cabin.",
@@ -11438,7 +12242,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://www.imdb.com/title/tt1259521/fullcredits/"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17917852852439892",
@@ -11447,7 +12253,7 @@
     "year": 2013,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4.5,
     "scare": 4,
     "hook": "家族が越してきた日のことを、この家は覚えている。",
     "hookEn": "A family moves in. The house already has a history.",
@@ -11468,7 +12274,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://catalog.afi.com/Catalog/MovieDetails/69558?cxt=filmography"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18044526553251802",
@@ -11477,7 +12285,7 @@
     "year": 2017,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 2,
     "hook": "初めて会う恋人の家族が、どうして自分をそこまで知りたがる？",
     "hookEn": "Why are her parents' friends so interested in him?",
@@ -11499,7 +12307,9 @@
     "metadataSources": [
       "https://www.oscars.org/de/oscars/ceremonies/2018",
       "https://www.celluloidportraits.com/documenti/pressbook/Get%20Out%20-%20Pressbook%20inglese.pdf"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-17887882387614175",
@@ -11508,7 +12318,7 @@
     "year": 2009,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4.5,
     "scare": 2.5,
     "hook": "新しい家族の中で、彼女だけが秘密の扱いを知っている。",
     "hookEn": "The newest member of the family knows how to keep a secret.",
@@ -11529,7 +12339,9 @@
     "yearBasis": "original-release",
     "metadataSources": [
       "https://catalog.afi.com/Film/64967-ORPHAN"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   },
   {
     "id": "ig-18077239573207940",
@@ -11538,7 +12350,7 @@
     "year": 2014,
     "format": "film",
     "genre": "horror",
-    "rating": null,
+    "rating": 4,
     "scare": 3.5,
     "hook": "出産祝いの人形を、捨てたはずだった。",
     "hookEn": "They left the doll behind. It got there anyway.",
@@ -11560,6 +12372,8 @@
     "metadataSources": [
       "https://www.fastcompany.com/3036809/how-the-director-of-annabelle-borrowed-from-hitchcock-to-make-a-surprise-hit",
       "https://catalog.afi.com/Film/70587-ANNABELLE"
-    ]
+    ],
+    "story": null,
+    "rating_category": "horror"
   }
 ]

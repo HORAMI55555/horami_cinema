@@ -48,7 +48,7 @@ def render_edition(root, rows, base, slug, titles, intros, picks):
         for mid, ja, en, desc, desc_en in picks:
             movie = movies[mid]
             name = escape(movie[tr('jp', 'en')])
-            scare = '' if movie['scare'] is None else f' · {tr("ホラー度","Scare")} {movie["scare"]}/5'
+            scare = f' · {tr("ストーリー度","Story")} {movie["story"]}/5' if movie['rating_category']=='non_horror' else f' · {tr("ホラー度","Scare")} {movie["scare"]}/5'
             cards.append(f'''<article><img src="{escape(movie['posterUrl'])}" alt=""><div><small>{tr(ja,en)}</small><h2><a data-track="collection/{slug}/review/{lang}/{mid}" href="reviews/{mid}{suffix}.html">{name}</a></h2><p>{tr(desc,desc_en)}</p><small>{tr("おすすめ度","Recommended")} ★ {movie["rating"]}/5{scare}</small><button type="button" data-save="{mid}" hidden></button></div></article>''')
         hero_class = ' class="haunted-home-header"' if slug == "haunted-homes" else ""
         css_version = "20" if hero_class else "step11"
