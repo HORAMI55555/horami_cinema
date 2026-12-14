@@ -1,0 +1,54 @@
+name: HORAMI Fanart posters
+on:
+  workflow_dispatch:
+    inputs:
+      scope:
+        type: choice
+        description: 対象
+        options: [pilot, priority, all, new]
+        default: pilot
+        required: true
+      refresh:
+        description: 取得済みのメタデータも再取得
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: fanart-posters
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/cache/restore@v4
+        with:
+          path: .fanart-cache
+          key: horami-v32-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: horami-v32-
+      - name: Collect metadata
+        env:
+          FANART_API_KEY: ${{ secrets.FANART_API_KEY }}
+          SCOPE: ${{ inputs.scope }}
+          REFRESH: ${{ inputs.refresh }}
+        run: python scripts/fanart.py "$SCOPE"
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('.fanart-cache/*.json') != ''
+        with:
+          path: .fanart-cache
+          key: horami-v32-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: horami-fanart-${{ inputs.scope }}
+          path: fanart-results/*.csv
+          retention-days: 14
+          if-no-files-found: warn
