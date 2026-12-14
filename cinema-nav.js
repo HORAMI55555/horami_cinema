@@ -43,3 +43,10 @@
   localize();
   new MutationObserver(localize).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
 })();
+
+// Shared by the static review pages and the interactive collections.
+if (!window.HoramiPosters && !document.querySelector('script[src$="poster-cdn.js"]')) {
+  const posters = document.createElement('script');
+  posters.src = new URL('poster-cdn.js', document.currentScript.src).href;
+  document.head.append(posters);
+}
