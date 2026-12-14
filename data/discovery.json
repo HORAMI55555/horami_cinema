@@ -5,103 +5,122 @@
       "trapped"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Amazon Prime Video",
         "url": "https://www.amazon.co.jp/dp/B0B8SCJ851",
         "accessJa": "見放題・レンタル・購入",
         "accessEn": "Subscription / Rental / Purchase",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/fall"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/fall",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Hulu",
         "url": "https://www.hulu.jp/fall",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/fall"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/fall",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "U-NEXT",
-        "url": "https://video.unext.jp/title/SID0079935",
+        "url": "https://www.video.unext.jp/title/SID0079935",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/fall"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0079935",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
         "url": "https://fod.fujitv.co.jp/title/11a8/",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/fall"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/fall",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
         "url": "https://tv.apple.com/jp/movie/fallフォール/umc.cmc.5a3tgaq1sy2jkct0x96a3ilot",
         "accessJa": "レンタル・購入",
         "accessEn": "Rental / Purchase",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/fall"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/fall",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/fall",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向け配信一覧で確認。料金・提供状況は移動先でご確認ください。",
-    "availabilityNoteEn": "Checked against Japan availability listings. Please confirm price and availability at the destination."
+    "availabilityStatus": "verified"
   },
   "ig-18106841147528327": {
     "tags": [
       "psychological"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
         "url": "https://www.justwatch.com/jp/映画/heretic",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/heretic"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/heretic",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Amazon Prime Video",
         "url": "https://www.justwatch.com/jp/映画/heretic",
         "accessJa": "見放題・レンタル・購入",
         "accessEn": "Subscription / Rental / Purchase",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/heretic"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/heretic",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Hulu",
-        "url": "https://www.justwatch.com/jp/映画/heretic",
+        "url": "https://www.hulu.jp/heretic",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/heretic"
+        "sourceUrl": "https://www.hulu.jp/heretic",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/heretic",
+        "url": "https://www.video.unext.jp/title/SID0210783",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/heretic"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0210783",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/heretic",
         "accessJa": "レンタル・購入",
         "accessEn": "Rental / Purchase",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/heretic"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/heretic",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/heretic",
         "accessJa": "レンタル",
         "accessEn": "Rental",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/heretic"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/heretic",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/heretic",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向け配信一覧で確認。料金・提供状況は移動先でご確認ください。",
-    "availabilityNoteEn": "Checked against Japan availability listings. Please confirm price and availability at the destination."
+    "availabilityStatus": "verified"
   },
   "ig-18134693455677376": {
     "tags": [
@@ -109,48 +128,59 @@
       "supernatural"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Amazon Prime Video",
         "url": "https://www.justwatch.com/jp/映画/herureiza",
         "accessJa": "見放題・レンタル・購入",
         "accessEn": "Subscription / Rental / Purchase",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/herureiza"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/herureiza",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Hulu",
-        "url": "https://www.justwatch.com/jp/映画/herureiza",
+        "url": "https://www.hulu.jp/hellraiser",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/herureiza"
+        "sourceUrl": "https://www.hulu.jp/hellraiser",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/herureiza",
-        "accessJa": "レンタル",
-        "accessEn": "Rental",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/herureiza"
+        "url": "https://www.video.unext.jp/title/SID0026989",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0026989",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/herureiza",
         "accessJa": "レンタル・購入",
         "accessEn": "Rental / Purchase",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/herureiza"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/herureiza",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/herureiza",
         "accessJa": "レンタル",
         "accessEn": "Rental",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/herureiza"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/herureiza",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/herureiza",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向け配信一覧で確認。料金・提供状況は移動先でご確認ください。",
-    "availabilityNoteEn": "Checked against Japan availability listings. Please confirm price and availability at the destination."
+    "availabilityStatus": "verified"
   },
   "ig-18093564194134759": {
     "tags": [
@@ -158,26 +188,45 @@
       "survival"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
         "url": "https://www.netflix.com/jp/title/81640070",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/テレビ番組/la-palma"
+        "sourceUrl": "https://www.netflix.com/jp/title/81640070",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/テレビ番組/la-palma",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向け配信一覧で確認。料金・提供状況は移動先でご確認ください。",
-    "availabilityNoteEn": "Checked against Japan availability listings. Please confirm price and availability at the destination."
+    "availabilityStatus": "verified"
   },
   "ig-17945557992235078": {
     "tags": [
       "supernatural"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81691511",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81691511",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18600595909009403": {
     "tags": [
@@ -191,46 +240,182 @@
       "creature",
       "darkcomedy"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0095769",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0095769",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18067623959447489": {
     "tags": [
       "disaster",
       "survival"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0084924",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0084924",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18105924134091645": {
     "tags": [
       "psychological"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0052635",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0052635",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17886343752577400": {
     "tags": [
       "mystery",
       "psychological"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80244630",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80244630",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17923980963145468": {
     "tags": [
       "crime",
       "psychological"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/the-silence-of-the-lambs",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/the-silence-of-the-lambs",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/14546747",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/14546747",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0029643",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0029643",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18231128497314325": {
     "tags": [
       "supernatural"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0075950",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0075950",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18094115363601459": {
     "tags": [
       "survival"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81476963",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81476963",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17886349236592320": {
     "tags": [
@@ -243,7 +428,23 @@
       "possession",
       "supernatural"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0033391",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0033391",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17989889924813103": {
     "tags": [
@@ -256,14 +457,58 @@
     "tags": [
       "psychological"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0097763",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0097763",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17992785638998337": {
     "tags": [
       "body",
       "creature"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/the-animal-kingdom",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/the-animal-kingdom",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0170610",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0170610",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17868042390564388": {
     "tags": [
@@ -359,7 +604,7 @@
       "supernatural"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
@@ -367,7 +612,8 @@
         "accessJa": "見放題",
         "accessEn": "Subscription",
         "sourceUrl": "https://www.justwatch.com/jp/映画/sayuri-2024",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Amazon Prime Video",
@@ -375,23 +621,34 @@
         "accessJa": "見放題・レンタル・購入",
         "accessEn": "Subscription / rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/sayuri-2024",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Hulu",
-        "url": "https://www.justwatch.com/jp/映画/sayuri-2024",
+        "url": "https://www.hulu.jp/sayuri-movie",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/sayuri-2024",
-        "linkType": "availabilityListing"
+        "sourceUrl": "https://www.hulu.jp/sayuri-movie",
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/sayuri-2024",
+        "url": "https://www.video.unext.jp/title/SID0189165",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/sayuri-2024",
-        "linkType": "availabilityListing"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0189165",
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "Apple TV Store",
@@ -399,7 +656,8 @@
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/sayuri-2024",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "FOD",
@@ -407,20 +665,19 @@
         "accessJa": "レンタル",
         "accessEn": "Rent",
         "sourceUrl": "https://www.justwatch.com/jp/映画/sayuri-2024",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/sayuri-2024",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向けの掲載情報。料金・対象プランは視聴前に配信先で確認してください。",
-    "availabilityNoteEn": "Japan listings; confirm current terms and plans before watching."
+    "availabilityStatus": "verified"
   },
   "ig-18123804109656339": {
     "tags": [
       "supernatural"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Amazon Prime Video",
@@ -428,15 +685,21 @@
         "accessJa": "見放題・レンタル・購入",
         "accessEn": "Subscription / rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/mama",
+        "url": "https://www.video.unext.jp/title/SID0053730",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0053730",
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
@@ -444,7 +707,8 @@
         "accessJa": "レンタル",
         "accessEn": "Rent",
         "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
@@ -452,13 +716,12 @@
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/mama",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向けの掲載情報。料金・対象プランは視聴前に配信先で確認してください。",
-    "availabilityNoteEn": "Japan listings; confirm current terms and plans before watching."
+    "availabilityStatus": "verified"
   },
   "ig-18088152029630164": {
     "tags": [
@@ -511,7 +774,7 @@
       "vampire"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
@@ -519,7 +782,8 @@
         "accessJa": "見放題",
         "accessEn": "Subscription",
         "sourceUrl": "https://www.justwatch.com/jp/映画/abigail-2024",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Amazon Prime Video",
@@ -527,7 +791,8 @@
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/abigail-2024",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
@@ -535,7 +800,8 @@
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/abigail-2024",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "FOD",
@@ -543,13 +809,24 @@
         "accessJa": "レンタル",
         "accessEn": "Rent",
         "sourceUrl": "https://www.justwatch.com/jp/映画/abigail-2024",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0157821",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0157821",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/abigail-2024",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向けの掲載情報。料金・対象プランは視聴前に配信先で確認してください。",
-    "availabilityNoteEn": "Japan listings; confirm current terms and plans before watching."
+    "availabilityStatus": "verified"
   },
   "ig-18079421159225767": {
     "tags": [
@@ -603,15 +880,20 @@
       "supernatural"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/constantine",
+        "url": "https://www.video.unext.jp/title/SID0019734",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/constantine",
-        "linkType": "availabilityListing"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0019734",
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
@@ -619,7 +901,8 @@
         "accessJa": "レンタル",
         "accessEn": "Rent",
         "sourceUrl": "https://www.justwatch.com/jp/映画/constantine",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Amazon Prime Video",
@@ -627,7 +910,8 @@
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/constantine",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
@@ -635,13 +919,24 @@
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/constantine",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
+      },
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/constantine-2005",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/constantine-2005",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/constantine",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向けの掲載情報。料金・対象プランは視聴前に配信先で確認してください。",
-    "availabilityNoteEn": "Japan listings; confirm current terms and plans before watching."
+    "availabilityStatus": "verified"
   },
   "ig-18128849494442397": {
     "tags": [
@@ -649,7 +944,7 @@
       "village"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Amazon Prime Video",
@@ -657,15 +952,21 @@
         "accessJa": "見放題・レンタル・購入",
         "accessEn": "Subscription / rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/when-evil-lurks",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Hulu",
-        "url": "https://www.justwatch.com/jp/映画/when-evil-lurks",
+        "url": "https://www.hulu.jp/when-evil-lurks",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/when-evil-lurks",
-        "linkType": "availabilityListing"
+        "sourceUrl": "https://www.hulu.jp/when-evil-lurks",
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
@@ -673,32 +974,103 @@
         "accessJa": "レンタル",
         "accessEn": "Rent",
         "sourceUrl": "https://www.justwatch.com/jp/映画/when-evil-lurks",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0186777",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0186777",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/when-evil-lurks",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向けの掲載情報。料金・対象プランは視聴前に配信先で確認してください。",
-    "availabilityNoteEn": "Japan listings; confirm current terms and plans before watching."
+    "availabilityStatus": "verified"
   },
   "ig-17985187355639931": {
     "tags": [
       "supernatural"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0147947",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0147947",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18055056626483416": {
     "tags": [
       "mystery",
       "psychological"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/shutter-island",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/shutter-island",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0003836",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0003836",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18105939127470973": {
     "tags": [
       "psychological"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0049582",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0049582",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18485136025010083": {
     "tags": [
@@ -718,7 +1090,7 @@
       "supernatural"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Amazon Prime Video",
@@ -726,15 +1098,21 @@
         "accessJa": "見放題・レンタル・購入",
         "accessEn": "Subscription / rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/mama",
+        "url": "https://www.video.unext.jp/title/SID0053730",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0053730",
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
@@ -742,7 +1120,8 @@
         "accessJa": "レンタル",
         "accessEn": "Rent",
         "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
@@ -750,13 +1129,12 @@
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/mama",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向けの掲載情報。料金・対象プランは視聴前に配信先で確認してください。",
-    "availabilityNoteEn": "Japan listings; confirm current terms and plans before watching."
+    "availabilityStatus": "verified"
   },
   "euphoria-s3": {
     "region": "JP",
@@ -780,20 +1158,23 @@
   },
   "apple-cider-vinegar-2025": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
         "url": "https://www.netflix.com/jp/title/81637595",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/テレビ番組/apple-cider-vinegar/シーズン-1"
+        "sourceUrl": "https://www.netflix.com/jp/title/81637595",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/テレビ番組/apple-cider-vinegar/シーズン-1",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向け配信一覧で確認。料金・提供状況は移動先でご確認ください。",
-    "availabilityNoteEn": "Checked against Japan availability listings. Please confirm price and availability at the destination.",
     "tags": [
       "truecrime",
       "drama"
@@ -822,16 +1203,25 @@
   },
   "ig-18113557048973766": {
     "region": "JP",
-    "checkedAt": "2026-11-13",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
-        "url": "https://www.netflix.com/jp/title/81587828"
+        "url": "https://www.netflix.com/jp/title/81587828",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81587828",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "tags": [
       "documentary"
-    ]
+    ],
+    "availabilityStatus": "verified"
   },
   "ig-17957067827779230": {
     "tags": [
@@ -843,14 +1233,30 @@
     "tags": [
       "mystery"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81258639",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81258639",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18104091919967463": {
     "tags": [
       "crime"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Amazon Prime Video",
@@ -858,15 +1264,21 @@
         "accessJa": "見放題・レンタル・購入",
         "accessEn": "Subscription / rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/longlegs",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Hulu",
-        "url": "https://www.justwatch.com/jp/映画/longlegs",
+        "url": "https://www.hulu.jp/longlegs",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/longlegs",
-        "linkType": "availabilityListing"
+        "sourceUrl": "https://www.hulu.jp/longlegs",
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
@@ -874,7 +1286,8 @@
         "accessJa": "見放題",
         "accessEn": "Subscription",
         "sourceUrl": "https://www.justwatch.com/jp/映画/longlegs",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
@@ -882,13 +1295,24 @@
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/longlegs",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0198221",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0198221",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/longlegs",
-    "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向けの掲載情報。料金・対象プランは視聴前に配信先で確認してください。",
-    "availabilityNoteEn": "Japan listings; confirm current terms and plans before watching."
+    "availabilityStatus": "verified"
   },
   "ig-18107025608074458": {
     "tags": [
@@ -917,7 +1341,23 @@
       "documentary",
       "truecrime"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80202283",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80202283",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18348341479173281": {
     "tags": [
@@ -929,25 +1369,101 @@
     "tags": [
       "romance"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0028645",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0028645",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17866006860317144": {
     "tags": [
       "romance"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81498404",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81498404",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18146268793368183": {
     "tags": [
       "romance"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81034553",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81034553",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17888646405563068": {
     "tags": [
       "comedy"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/i-feel-pretty",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/i-feel-pretty",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0040611",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0040611",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18131370565609130": {
     "tags": [
@@ -955,7 +1471,23 @@
       "darkcomedy",
       "vampire"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0095087",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0095087",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18063444364807549": {
     "tags": [
@@ -967,7 +1499,23 @@
     "tags": [
       "scifi"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0028643",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0028643",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17983592918910362": {
     "tags": [
@@ -1019,7 +1567,23 @@
     "tags": [
       "scifi"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81621534",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81621534",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17971479794698957": {
     "tags": [
@@ -1027,7 +1591,23 @@
       "trapped",
       "village"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/vivarium",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/vivarium",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17992643946097651": {
     "tags": [
@@ -1110,13 +1690,45 @@
     "tags": [
       "body"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0035183",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0035183",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18144287215522785": {
     "tags": [
       "trapped"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81731553",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81731553",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18036754457802112": {
     "tags": [
@@ -1162,36 +1774,87 @@
     "tags": [
       "heartwarming"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0019140",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0019140",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18343222609217487": {
     "tags": [
       "heartwarming"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0029889",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0029889",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18065187622854614": {
     "tags": [
       "darkcomedy"
     ],
-    "services": []
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0078050",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0078050",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18168502738469569": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
         "url": "https://www.netflix.com/jp/title/81652677",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.netflix.com/jp/title/81652677"
+        "sourceUrl": "https://www.netflix.com/jp/title/81652677",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.netflix.com/jp/title/81652677",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向け配信一覧で確認。料金・提供状況は移動先でご確認ください。",
-    "availabilityNoteEn": "Checked against Japan availability listings. Please confirm price and availability at the destination.",
     "tags": [
       "creature",
       "mystery"
@@ -1199,55 +1862,63 @@
   },
   "ig-17903410638489202": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Amazon Prime Video",
         "url": "https://www.justwatch.com/jp/映画/onnanokokirai",
         "accessJa": "見放題・レンタル・購入",
         "accessEn": "Subscription / Rental / Purchase",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Hulu",
         "url": "https://www.justwatch.com/jp/映画/onnanokokirai",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/onnanokokirai",
+        "url": "https://www.video.unext.jp/title/SID0027398",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0027398",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/onnanokokirai",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/onnanokokirai",
         "accessJa": "レンタル・購入",
         "accessEn": "Rental / Purchase",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "ビデックス",
         "url": "https://www.videx.jp/detail/cinema/v_c_ryosenmytheater/cmyc0955_0001/index.htm",
         "accessJa": "レンタル",
         "accessEn": "Rental",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/onnanokokirai",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/onnanokokirai",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向け配信一覧で確認。料金・提供状況は移動先でご確認ください。",
-    "availabilityNoteEn": "Checked against Japan availability listings. Please confirm price and availability at the destination.",
     "tags": [
       "drama"
     ]
@@ -1297,36 +1968,44 @@
   },
   "ig-18133468303581956": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
-        "url": "https://www.justwatch.com/jp/テレビ番組/ravushang-deng",
+        "url": "https://www.netflix.com/jp/title/81769466",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/テレビ番組/ravushang-deng",
-        "linkType": "availabilityListing"
+        "sourceUrl": "https://www.netflix.com/jp/title/81769466",
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/テレビ番組/ravushang-deng",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "日本向けの掲載情報。料金・対象プランは視聴前に配信先で確認してください。",
-    "availabilityNoteEn": "Japan listings; confirm current terms and plans before watching.",
     "tags": [
       "romance"
     ]
   },
   "ig-18132130753586936": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/the-suicide-squad",
+        "url": "https://www.video.unext.jp/title/SID0062177",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/the-suicide-squad",
-        "linkType": "availabilityListing"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0062177",
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
@@ -1334,7 +2013,8 @@
         "accessJa": "レンタル",
         "accessEn": "Rent",
         "sourceUrl": "https://www.justwatch.com/jp/映画/the-suicide-squad",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Amazon Prime Video",
@@ -1342,7 +2022,8 @@
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/the-suicide-squad",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
@@ -1350,13 +2031,12 @@
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / buy",
         "sourceUrl": "https://www.justwatch.com/jp/映画/the-suicide-squad",
-        "linkType": "availabilityListing"
+        "linkType": "availabilityListing",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/the-suicide-squad",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "U-NEXTのHBO Max作品として掲載。その他は都度課金です。",
-    "availabilityNoteEn": "Japan listings; confirm current terms and plans before watching.",
     "tags": [
       "action",
       "darkcomedy"
@@ -1452,20 +2132,35 @@
   },
   "ig-17949218798913956": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Hulu",
         "url": "https://www.hulu.jp/run",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.hulu.jp/run"
+        "sourceUrl": "https://www.hulu.jp/run",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0060944",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0060944",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.hulu.jp/run",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "psychological",
       "trapped"
@@ -1473,81 +2168,101 @@
   },
   "ig-18268124680251155": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
-        "url": "https://about.netflix.com/ja/news/love-village-3-trailer",
+        "url": "https://www.netflix.com/jp/title/81521365",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://about.netflix.com/ja/news/love-village-3-trailer"
+        "sourceUrl": "https://www.netflix.com/jp/title/81521365",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://about.netflix.com/ja/news/love-village-3-trailer",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "romance"
     ]
   },
   "ig-18105730165476093": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/black-christmas",
         "accessJa": "見放題・レンタル",
         "accessEn": "Subscription / Rent",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/black-christmas"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/black-christmas",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/black-christmas",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/black-christmas"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/black-christmas",
+        "checkedAt": "2026-11-14"
+      },
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81151909",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81151909",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/black-christmas",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "slasher"
     ]
   },
   "ig-18062599660835885": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/m3gan",
+        "url": "https://www.video.unext.jp/title/SID0091081",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/m3gan"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0091081",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/m3gan",
         "accessJa": "レンタル",
         "accessEn": "Rent",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/m3gan"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/m3gan",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/m3gan",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/m3gan"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/m3gan",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/m3gan",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "doll",
       "scifi"
@@ -1568,41 +2283,47 @@
   },
   "ig-18083345596552939": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/the-purge",
+        "url": "https://www.video.unext.jp/title/SID0022598",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/the-purge"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0022598",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "Amazon Video",
         "url": "https://www.justwatch.com/jp/映画/the-purge",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/the-purge"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/the-purge",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/the-purge",
         "accessJa": "レンタル",
         "accessEn": "Rent",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/the-purge"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/the-purge",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/the-purge",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/the-purge"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/the-purge",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/the-purge",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "survival",
       "crime"
@@ -1610,55 +2331,63 @@
   },
   "ig-17949367565888534": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Amazon Prime Video",
         "url": "https://www.justwatch.com/jp/映画/coda-2021",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Hulu",
         "url": "https://www.justwatch.com/jp/映画/coda-2021",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/coda-2021",
+        "url": "https://www.video.unext.jp/title/SID0073089",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0073089",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/coda-2021",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Amazon Video",
         "url": "https://www.justwatch.com/jp/映画/coda-2021",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/coda-2021",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/coda-2021",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/coda-2021",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "music",
       "heartwarming",
@@ -1667,41 +2396,47 @@
   },
   "ig-18313809841165603": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/supuritsuto",
+        "url": "https://www.video.unext.jp/title/SID0030485",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/supuritsuto"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0030485",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/supuritsuto",
         "accessJa": "レンタル",
         "accessEn": "Rent",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/supuritsuto"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/supuritsuto",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Amazon Video",
         "url": "https://www.justwatch.com/jp/映画/supuritsuto",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/supuritsuto"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/supuritsuto",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/supuritsuto",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/supuritsuto"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/supuritsuto",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/supuritsuto",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "trapped",
       "psychological"
@@ -1751,55 +2486,67 @@
   },
   "ig-17847385851348587": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Amazon Prime Video",
         "url": "https://www.justwatch.com/jp/映画/intasutera",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/intasutera"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/intasutera",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Hulu",
-        "url": "https://www.justwatch.com/jp/映画/intasutera",
+        "url": "https://www.hulu.jp/interstellar",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/intasutera"
+        "sourceUrl": "https://www.hulu.jp/interstellar",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/intasutera",
+        "url": "https://www.video.unext.jp/title/SID0017988",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/intasutera"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0017988",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "Amazon Video",
         "url": "https://www.justwatch.com/jp/映画/intasutera",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/intasutera"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/intasutera",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/intasutera",
         "accessJa": "レンタル",
         "accessEn": "Rent",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/intasutera"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/intasutera",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/intasutera",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/intasutera"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/intasutera",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/intasutera",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "scifi",
       "adventure"
@@ -1828,41 +2575,67 @@
   },
   "ig-17886854955138182": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Amazon Prime Video",
         "url": "https://www.justwatch.com/jp/映画/missing-2023",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/missing-2023"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/missing-2023",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/missing-2023",
         "accessJa": "レンタル",
         "accessEn": "Rent",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/missing-2023"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/missing-2023",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Amazon Video",
         "url": "https://www.justwatch.com/jp/映画/missing-2023",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/missing-2023"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/missing-2023",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/missing-2023",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/missing-2023"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/missing-2023",
+        "checkedAt": "2026-11-14"
+      },
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/missing-movie-us",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/missing-movie-us",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0086752",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0086752",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/missing-2023",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "mystery",
       "crime"
@@ -1870,41 +2643,47 @@
   },
   "ig-18155264872333506": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/greenland",
+        "url": "https://www.video.unext.jp/title/SID0061074",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/greenland"
+        "sourceUrl": "https://www.video.unext.jp/title/SID0061074",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "Amazon Video",
         "url": "https://www.justwatch.com/jp/映画/greenland",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/greenland"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/greenland",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/greenland",
         "accessJa": "レンタル・購入",
         "accessEn": "Rent / Buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/greenland"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/greenland",
+        "checkedAt": "2026-11-14"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/greenland",
         "accessJa": "レンタル",
         "accessEn": "Rent",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/greenland"
+        "sourceUrl": "https://www.justwatch.com/jp/映画/greenland",
+        "checkedAt": "2026-11-14"
       }
     ],
     "availabilitySource": "https://www.justwatch.com/jp/映画/greenland",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "disaster",
       "survival"
@@ -1912,20 +2691,23 @@
   },
   "ig-18029661221169306": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
         "url": "https://www.netflix.com/jp/title/81361154",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.netflix.com/jp/title/81361154"
+        "sourceUrl": "https://www.netflix.com/jp/title/81361154",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.netflix.com/jp/title/81361154",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "comedy",
       "romance"
@@ -1933,20 +2715,23 @@
   },
   "ig-18028049279576037": {
     "region": "JP",
-    "checkedAt": "2026-11-14",
+    "checkedAt": "2026-12-14",
     "services": [
       {
         "name": "Netflix",
         "url": "https://www.netflix.com/jp/title/81504326",
         "accessJa": "見放題",
         "accessEn": "Subscription",
-        "sourceUrl": "https://www.netflix.com/jp/title/81504326"
+        "sourceUrl": "https://www.netflix.com/jp/title/81504326",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       }
     ],
     "availabilitySource": "https://www.netflix.com/jp/title/81504326",
     "availabilityStatus": "verified",
-    "availabilityNoteJa": "配信条件は変わる場合があります。リンク先で最新条件をご確認ください。",
-    "availabilityNoteEn": "Availability may change. Check the linked page for current terms.",
     "tags": [
       "slasher",
       "scifi"
@@ -1980,25 +2765,93 @@
       "trapped",
       "scifi",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81277610",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81277610",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "open-water-2003": {
     "tags": [
       "survival",
       "creature"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0045788",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0045788",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17977228681864983": {
     "tags": [
       "supernatural",
       "teen"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80223989",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80223989",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17965956599314375": {
     "tags": [
       "comedy",
       "heartwarming"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0020807",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0020807",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17959139888894289": {
     "tags": [
@@ -2016,19 +2869,70 @@
     "tags": [
       "possession",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81582382",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81582382",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18044809106030214": {
     "tags": [
       "trapped",
       "survival"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81284730",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81284730",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18041549095901010": {
     "tags": [
       "survival",
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81767564",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81767564",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18035385080501283": {
     "tags": [
@@ -2040,18 +2944,81 @@
     "tags": [
       "supernatural",
       "teen"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/talk-to-me",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/talk-to-me",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18091389430430395": {
     "tags": [
       "possession",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/the-medium",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/the-medium",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0076803",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0076803",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18047189779704989": {
     "tags": [
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0046010",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0046010",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18037906972527192": {
     "tags": [
@@ -2075,7 +3042,24 @@
     "tags": [
       "slasher",
       "darkcomedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81517749",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81517749",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18208166482260303": {
     "tags": [
@@ -2087,19 +3071,82 @@
     "tags": [
       "psychological",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0078732",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0078732",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17988530114015157": {
     "tags": [
       "scifi",
       "creature"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0075997",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0075997",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17887508594817008": {
     "tags": [
       "psychological",
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/orphan-first-kill",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/orphan-first-kill",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0093671",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0093671",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17882788844689681": {
     "tags": [
@@ -2111,54 +3158,231 @@
     "tags": [
       "supernatural",
       "village"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81599888",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81599888",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17956530799745988": {
     "tags": [
       "trapped",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80237905",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80237905",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17936638997213223": {
     "tags": [
       "village",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81464249",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81464249",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0049430",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0049430",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17966912902657243": {
     "tags": [
       "trapped",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0065074",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0065074",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17962666342693837": {
     "tags": [
       "trapped",
       "survival"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0047611",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0047611",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17921912225320982": {
     "tags": [
       "possession",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0064434",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0064434",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17858551802723227": {
     "tags": [
       "survival",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0044558",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0044558",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17902887905581593": {
     "tags": [
       "survival",
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/dont-breathe-2",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/dont-breathe-2",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0062155",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0062155",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17930615678072461": {
     "tags": [
       "slasher"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81483977",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81483977",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17873743862606496": {
     "tags": [
@@ -2169,7 +3393,24 @@
     "tags": [
       "supernatural",
       "possession"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0030010",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0030010",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17920396622192516": {
     "tags": [
@@ -2228,7 +3469,24 @@
   "ig-17872509377424816": {
     "tags": [
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0026727",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0026727",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17875526402197223": {
     "tags": [
@@ -2240,7 +3498,24 @@
     "tags": [
       "supernatural",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/the-autopsy-of-jane-doe",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/the-autopsy-of-jane-doe",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17920924147577233": {
     "tags": [
@@ -2254,7 +3529,7 @@
       "psychological"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-12-14",
     "availabilitySource": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
     "availabilityStatus": "verified",
     "services": [
@@ -2263,35 +3538,44 @@
         "url": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
         "sourceUrl": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
         "accessJa": "見放題・レンタル・購入",
-        "accessEn": "Subscription / rental / purchase"
+        "accessEn": "Subscription / rental / purchase",
+        "checkedAt": "2026-11-22"
       },
       {
         "name": "Hulu",
         "url": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
         "sourceUrl": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
         "accessJa": "見放題",
-        "accessEn": "Subscription"
+        "accessEn": "Subscription",
+        "checkedAt": "2026-11-22"
       },
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
+        "url": "https://www.video.unext.jp/title/SID0039705",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0039705",
         "accessJa": "見放題",
-        "accessEn": "Subscription"
+        "accessEn": "Subscription",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
         "sourceUrl": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
         "accessJa": "レンタル",
-        "accessEn": "Rental"
+        "accessEn": "Rental",
+        "checkedAt": "2026-11-22"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
         "sourceUrl": "https://www.justwatch.com/jp/映画/heredeitari-ji-cheng",
         "accessJa": "レンタル・購入",
-        "accessEn": "Rental / purchase"
+        "accessEn": "Rental / purchase",
+        "checkedAt": "2026-11-22"
       }
     ]
   },
@@ -2301,7 +3585,7 @@
       "psychological"
     ],
     "region": "JP",
-    "checkedAt": "2026-11-22",
+    "checkedAt": "2026-12-14",
     "availabilitySource": "https://www.justwatch.com/jp/映画/mitsudosama",
     "availabilityStatus": "verified",
     "services": [
@@ -2310,35 +3594,44 @@
         "url": "https://www.justwatch.com/jp/映画/mitsudosama",
         "sourceUrl": "https://www.justwatch.com/jp/映画/mitsudosama",
         "accessJa": "見放題・レンタル・購入",
-        "accessEn": "Subscription / rental / purchase"
+        "accessEn": "Subscription / rental / purchase",
+        "checkedAt": "2026-11-22"
       },
       {
         "name": "Hulu",
         "url": "https://www.justwatch.com/jp/映画/mitsudosama",
         "sourceUrl": "https://www.justwatch.com/jp/映画/mitsudosama",
         "accessJa": "見放題",
-        "accessEn": "Subscription"
+        "accessEn": "Subscription",
+        "checkedAt": "2026-11-22"
       },
       {
         "name": "U-NEXT",
-        "url": "https://www.justwatch.com/jp/映画/mitsudosama",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/mitsudosama",
+        "url": "https://www.video.unext.jp/title/SID0048817",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0048817",
         "accessJa": "見放題",
-        "accessEn": "Subscription"
+        "accessEn": "Subscription",
+        "checkedAt": "2026-12-14",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
       },
       {
         "name": "FOD",
         "url": "https://www.justwatch.com/jp/映画/mitsudosama",
         "sourceUrl": "https://www.justwatch.com/jp/映画/mitsudosama",
         "accessJa": "レンタル",
-        "accessEn": "Rental"
+        "accessEn": "Rental",
+        "checkedAt": "2026-11-22"
       },
       {
         "name": "Apple TV Store",
         "url": "https://www.justwatch.com/jp/映画/mitsudosama",
         "sourceUrl": "https://www.justwatch.com/jp/映画/mitsudosama",
         "accessJa": "レンタル・購入",
-        "accessEn": "Rental / purchase"
+        "accessEn": "Rental / purchase",
+        "checkedAt": "2026-11-22"
       }
     ]
   },
@@ -2346,19 +3639,70 @@
     "tags": [
       "possession",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0026184",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0026184",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18040296700269220": {
     "tags": [
       "possession",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0033391",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0033391",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17846261312273615": {
     "tags": [
       "trapped",
       "survival"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0028575",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0028575",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17923904077422171": {
     "tags": [
@@ -2370,13 +3714,47 @@
     "tags": [
       "supernatural",
       "teen"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0023498",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0023498",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17881176694712844": {
     "tags": [
       "supernatural",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0015012",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0015012",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17965890991315288": {
     "tags": [
@@ -2388,25 +3766,93 @@
     "tags": [
       "slasher",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0038419",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0038419",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18152776849015155": {
     "tags": [
       "survival",
       "creature"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0031209",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0031209",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17997948098961492": {
     "tags": [
       "romance",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0051254",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0051254",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18050036432549564": {
     "tags": [
       "drama",
       "heartwarming"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81486812",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81486812",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18154253161488227": {
     "tags": [
@@ -2430,48 +3876,208 @@
     "tags": [
       "supernatural",
       "psychological"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/the-innocents",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/the-innocents",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0096051",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0096051",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18143084377522425": {
     "tags": [
       "psychological",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0066411",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0066411",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18111272891297132": {
     "tags": [
       "teen",
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0095797",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0095797",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18081429416552091": {
     "tags": [
       "mystery",
       "body"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/malignant",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/malignant",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0064435",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0064435",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18119842756838015": {
     "tags": [
       "heartwarming",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81246107",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81246107",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17895155307521579": {
     "tags": [
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0171306",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0171306",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17975029985683086": {
     "tags": [
       "trapped",
       "survival"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0075528",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0075528",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18044225669253373": {
     "tags": [
       "crime",
       "psychological"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0089904",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0089904",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18215119732295332": {
     "tags": [
@@ -2501,13 +4107,47 @@
     "tags": [
       "psychological",
       "trapped"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0045707",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0045707",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17899753350108569": {
     "tags": [
       "drama",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0090168",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0090168",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18056045393062511": {
     "tags": [
@@ -2525,46 +4165,218 @@
     "tags": [
       "heartwarming",
       "comedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/the-intouchables",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/the-intouchables",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0011169",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0011169",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17988028298741283": {
     "tags": [
       "heartwarming",
       "adventure"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/the-bucket-list",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/the-bucket-list",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0014900",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0014900",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18036743591250086": {
     "tags": [
       "scifi",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/passengers-2016",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/passengers-2016",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0029725",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0029725",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18081143257549439": {
     "tags": [
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80171659",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80171659",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18030055727521303": {
     "tags": [
       "scifi",
       "teen"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81002266",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81002266",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18045412253332443": {
     "tags": [
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81665508",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81665508",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17947773965830320": {
     "tags": [
       "slasher"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0028535",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0028535",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17932758062912015": {
     "tags": [
       "teen",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0067146",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0067146",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18329042149178954": {
     "tags": [
@@ -2582,7 +4394,24 @@
     "tags": [
       "scifi",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81024821",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81024821",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17914770875827619": {
     "tags": [
@@ -2600,25 +4429,105 @@
     "tags": [
       "psychological",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81759082",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81759082",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0078715",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0078715",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18258606940172374": {
     "tags": [
       "darkcomedy",
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0076478",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0076478",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18038399917840699": {
     "tags": [
       "teen",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81388078",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81388078",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18037402024780638": {
     "tags": [
       "romance",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81256740",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81256740",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17891890259979331": {
     "tags": [
@@ -2631,13 +4540,47 @@
       "teen",
       "romance",
       "comedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80201542",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80201542",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17993824631314824": {
     "tags": [
       "music",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0021986",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0021986",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18052344262527684": {
     "tags": [
@@ -2649,7 +4592,24 @@
     "tags": [
       "comedy",
       "heartwarming"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81011712",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81011712",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17925397898796980": {
     "tags": [
@@ -2685,19 +4645,82 @@
     "tags": [
       "darkcomedy",
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/parasite",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/parasite",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0049047",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0049047",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17901437483889295": {
     "tags": [
       "teen",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81473652",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81473652",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18001373063022709": {
     "tags": [
       "supernatural",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0068224",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0068224",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18273256420087666": {
     "tags": [
@@ -2710,12 +4733,46 @@
     "tags": [
       "crime",
       "darkcomedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81516491",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81516491",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17909273906831468": {
     "tags": [
       "survival"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81217751",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81217751",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18010745839899995": {
     "tags": [
@@ -2732,7 +4789,24 @@
     "tags": [
       "crime",
       "teen"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81481477",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81481477",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18274395319146207": {
     "tags": [
@@ -2744,7 +4818,24 @@
     "tags": [
       "mystery",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81361096",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81361096",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18300086665103943": {
     "tags": [
@@ -2761,13 +4852,47 @@
   "ig-17981365316031039": {
     "tags": [
       "psychological"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81483306",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81483306",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18046138075452935": {
     "tags": [
       "teen",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81324724",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81324724",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17993094373821036": {
     "tags": [
@@ -2779,62 +4904,244 @@
     "tags": [
       "vampire",
       "action"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81043660",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81043660",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17954937755435399": {
     "tags": [
       "teen",
       "darkcomedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80179905",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80179905",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18279816199186984": {
     "tags": [
       "romance",
       "comedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81037371",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81037371",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18004210669708418": {
     "tags": [
       "teen",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80203147",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80203147",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17980455740123578": {
     "tags": [
       "heartwarming",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/wonder",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/wonder",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0037302",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0037302",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17982606422028824": {
     "tags": [
       "teen",
       "comedy",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0019179",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0019179",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18205557310217977": {
     "tags": [
       "teen",
       "comedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0019195",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0019195",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18093337726325480": {
     "tags": [
       "teen",
       "romance",
       "comedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81446038",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81446038",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17996004841802754": {
     "tags": [
       "comedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0017970",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0017970",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17991109381883198": {
     "tags": [
       "supernatural",
       "village"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0067464",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0067464",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18000799564646187": {
     "tags": [
@@ -2846,24 +5153,92 @@
     "tags": [
       "teen",
       "darkcomedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81127150",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81127150",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17974473476114888": {
     "tags": [
       "romance",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81050546",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81050546",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17977391471064934": {
     "tags": [
       "teen",
       "comedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80217525",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80217525",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17983446610909489": {
     "tags": [
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0022007",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0022007",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17899146221751000": {
     "tags": [
@@ -2876,7 +5251,24 @@
     "tags": [
       "documentary",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81026055",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81026055",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17942630864570678": {
     "tags": [
@@ -2895,26 +5287,106 @@
     "tags": [
       "teen",
       "music"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81132038",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81132038",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18268747948116374": {
     "tags": [
       "creature",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/lamb",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/lamb",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0079937",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0079937",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17986139410750785": {
     "tags": [
       "scifi",
       "survival",
       "zombie"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0022334",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0022334",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17854424240889908": {
     "tags": [
       "survival",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80200575",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80200575",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17963675000294218": {
     "tags": [
@@ -2932,14 +5404,48 @@
       "teen",
       "mystery",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81231974",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81231974",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17993112058613974": {
     "tags": [
       "teen",
       "mystery",
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80133311",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80133311",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17963665327956714": {
     "tags": [
@@ -2956,13 +5462,47 @@
   "ig-17973405559659489": {
     "tags": [
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80195378",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80195378",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17877162539710407": {
     "tags": [
       "teen",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81021245",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81021245",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17949002668891734": {
     "tags": [
@@ -2986,30 +5526,127 @@
     "tags": [
       "psychological",
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/orphan",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/orphan",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0032934",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0032934",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17897968589619764": {
     "tags": [
       "disaster",
       "survival"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0061074",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0061074",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17943156394957836": {
     "tags": [
       "psychological"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0179270",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0179270",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17931361091116476": {
     "tags": [
       "romance",
       "comedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0022808",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0022808",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17948605177867766": {
     "tags": [
       "survival",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81488262",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81488262",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17974545568536597": {
     "tags": [
@@ -3019,19 +5656,82 @@
   "ig-18025643383352069": {
     "tags": [
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81436209",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81436209",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17889978674517018": {
     "tags": [
       "comedy",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/ghostbusters-ii",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/ghostbusters-ii",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0014791",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0014791",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17937027103942890": {
     "tags": [
       "comedy",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0027106",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0027106",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17923717070182052": {
     "tags": [
@@ -3055,20 +5755,71 @@
     "tags": [
       "supernatural",
       "psychological"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80207495",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80207495",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18279545686010546": {
     "tags": [
       "music",
       "romance",
       "comedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0022787",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0022787",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17959355653586280": {
     "tags": [
       "teen",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80143556",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80143556",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17908371821416016": {
     "tags": [
@@ -3080,20 +5831,71 @@
     "tags": [
       "scifi",
       "psychological"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/70264888",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/70264888",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18164433832168225": {
     "tags": [
       "survival",
       "village"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81248435",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81248435",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17924596022023891": {
     "tags": [
       "trapped",
       "mystery",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80206910",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80206910",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17945590756776799": {
     "tags": [
@@ -3125,7 +5927,24 @@
   "ig-17943710293773720": {
     "tags": [
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81059942",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81059942",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17910774551343837": {
     "tags": [
@@ -3175,31 +5994,128 @@
     "tags": [
       "romance",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/stairway-to-heaven",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/stairway-to-heaven",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0024428",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0024428",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17939381164865157": {
     "tags": [
       "fantasy",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0032242",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0032242",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17918132783232428": {
     "tags": [
       "fantasy",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81260283",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81260283",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18164447029200213": {
     "tags": [
       "teen",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0016372",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0016372",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17874340739634707": {
     "tags": [
       "teen",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0017711",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0017711",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17866283069657263": {
     "tags": [
@@ -3212,7 +6128,24 @@
       "crime",
       "action",
       "darkcomedy"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0047936",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0047936",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17985650887447640": {
     "tags": [
@@ -3268,7 +6201,24 @@
     "tags": [
       "fantasy",
       "adventure"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0028001",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0028001",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17931744934958402": {
     "tags": [
@@ -3334,7 +6284,24 @@
     "tags": [
       "crime",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81345983",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81345983",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17905806128465674": {
     "tags": [
@@ -3352,7 +6319,24 @@
     "tags": [
       "survival",
       "trapped"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81040344",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81040344",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17908777976349760": {
     "tags": [
@@ -3418,7 +6402,24 @@
     "tags": [
       "romance",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81159258",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81159258",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17862694385561895": {
     "tags": [
@@ -3492,13 +6493,47 @@
     "tags": [
       "supernatural",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0044126",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0044126",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17941104337484228": {
     "tags": [
       "supernatural",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0031099",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0031099",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17928365227611427": {
     "tags": [
@@ -3522,7 +6557,24 @@
     "tags": [
       "slasher",
       "survival"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0289413",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0289413",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17872005320416086": {
     "tags": [
@@ -3534,7 +6586,24 @@
     "tags": [
       "supernatural",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81048729",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81048729",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17978575915363349": {
     "tags": [
@@ -3564,7 +6633,24 @@
     "tags": [
       "supernatural",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81237854",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81237854",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17854846028517259": {
     "tags": [
@@ -3594,14 +6680,60 @@
     "tags": [
       "romance",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/the-notebook",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/the-notebook",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0012566",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0012566",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18176414899065624": {
     "tags": [
       "teen",
       "mystery",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80117470",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80117470",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17868084704128937": {
     "tags": [
@@ -3619,13 +6751,71 @@
     "tags": [
       "romance",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80244311",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80244311",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17859551996327939": {
     "tags": [
       "romance",
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/me-before-you",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/me-before-you",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80043744",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80043744",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0027627",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0027627",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17972758384330479": {
     "tags": [
@@ -3637,7 +6827,24 @@
     "tags": [
       "survival",
       "disaster"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/80196789",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/80196789",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17970474331324315": {
     "tags": [
@@ -3647,7 +6854,24 @@
   "ig-17849748608307471": {
     "tags": [
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Netflix",
+        "url": "https://www.netflix.com/jp/title/81307048",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.netflix.com/jp/title/81307048",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17842404725398253": {
     "tags": [
@@ -3658,7 +6882,24 @@
     "tags": [
       "teen",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0033345",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0033345",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17848861964319372": {
     "tags": [
@@ -3674,29 +6915,114 @@
   "ig-17883303247667853": {
     "tags": [
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0046123",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0046123",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17881679554688396": {
     "tags": [
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0048098",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0048098",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17872714129838823": {
     "tags": [
       "trapped",
       "survival"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0026223",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0026223",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17898827935517773": {
     "tags": [
       "supernatural",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0014686",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0014686",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17865010984930560": {
     "tags": [
       "psychological"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0015989",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0015989",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17849325728205372": {
     "tags": [
@@ -3707,12 +7033,46 @@
     "tags": [
       "teen",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0029888",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0029888",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18156978868011821": {
     "tags": [
       "drama"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0037010",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0037010",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17943403219371671": {
     "tags": [
@@ -3725,19 +7085,82 @@
     "tags": [
       "teen",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0029921",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0029921",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17956711762339489": {
     "tags": [
       "comedy",
       "heartwarming"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/3-idiots",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/3-idiots",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0014481",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0014481",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18112500295093976": {
     "tags": [
       "comedy",
       "romance"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0019134",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0019134",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17892687469567669": {
     "tags": [
@@ -3749,7 +7172,24 @@
     "tags": [
       "supernatural",
       "teen"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0027178",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0027178",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18108928111176550": {
     "tags": [
@@ -3767,37 +7207,139 @@
     "tags": [
       "scifi",
       "action"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0028643",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0028643",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17862365534007187": {
     "tags": [
       "teen",
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0037517",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0037517",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18037761880264848": {
     "tags": [
       "comedy",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0023186",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0023186",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18073590301211981": {
     "tags": [
       "village",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0046436",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0046436",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17878849066733747": {
     "tags": [
       "doll",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0029183",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0029183",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17863996243971052": {
     "tags": [
       "supernatural",
       "survival"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0027536",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0027536",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17860021067051621": {
     "tags": [
@@ -3814,7 +7356,24 @@
   "ig-18077434027204606": {
     "tags": [
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0041868",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0041868",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17894368486544828": {
     "tags": [
@@ -3832,18 +7391,69 @@
     "tags": [
       "creature",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0044929",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0044929",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17864144506972011": {
     "tags": [
       "slasher"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0003838",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0003838",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17855025860119691": {
     "tags": [
       "doll",
       "slasher"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0029623",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0029623",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17843506007307349": {
     "tags": [
@@ -3866,13 +7476,59 @@
     "tags": [
       "supernatural",
       "mystery"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0038790",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0038790",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17860471898031293": {
     "tags": [
       "slasher",
       "supernatural"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/a-nightmare-on-elm-street",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/a-nightmare-on-elm-street",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0027729",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0027729",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18002532856289562": {
     "tags": [
@@ -3884,13 +7540,47 @@
     "tags": [
       "creature",
       "trapped"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0019432",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0019432",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18110203003151873": {
     "tags": [
       "survival",
       "action"
-    ]
+    ],
+    "services": [
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0020434",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0020434",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-17854031192136731": {
     "tags": [
@@ -3919,7 +7609,36 @@
     "tags": [
       "supernatural",
       "possession"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/the-conjuring",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/the-conjuring",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0015220",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0015220",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18044526553251802": {
     "tags": [
@@ -3931,7 +7650,36 @@
     "tags": [
       "psychological",
       "crime"
-    ]
+    ],
+    "services": [
+      {
+        "name": "Hulu",
+        "url": "https://www.hulu.jp/orphan",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.hulu.jp/orphan",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      },
+      {
+        "name": "U-NEXT",
+        "url": "https://www.video.unext.jp/title/SID0032934",
+        "checkedAt": "2026-12-14",
+        "sourceUrl": "https://www.video.unext.jp/title/SID0032934",
+        "accessJa": "見放題",
+        "accessEn": "Subscription",
+        "accessTypes": [
+          "subscription"
+        ],
+        "verificationMethod": "provider_page"
+      }
+    ],
+    "region": "JP",
+    "availabilityStatus": "verified",
+    "checkedAt": "2026-12-14"
   },
   "ig-18077239573207940": {
     "tags": [

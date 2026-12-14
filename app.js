@@ -68,7 +68,7 @@ function initializeDiscovery(reviews, posterQuality) {
 function isDiscoveryBrowse() {
   return !activeDrop && !norm($('#search').value) && !watchOnly &&
     category === 'all' && $('#sort').value === 'browse' &&
-    !$('#mood-filter').value && !$('#scare-filter').value && !Number($('#rating-filter').value);
+    !$('#provider-filter').value && !$('#access-filter').value && !$('#mood-filter').value && !$('#scare-filter').value && !Number($('#rating-filter').value);
 }
 
 window.addEventListener('pagehide', () => {
@@ -106,7 +106,7 @@ function paintWatchButton() {
   button.textContent = saved ? t('✓ 観たいリストに追加済み','✓ On my watchlist') : t('＋ 観たいリストに追加','＋ Add to my watchlist');
 }
 
-const detailFilters = {'scare-filter':'','rating-filter':'0','mood-filter':'',sort:'browse'};
+const detailFilters = {'provider-filter':'','access-filter':'','scare-filter':'','rating-filter':'0','mood-filter':'',sort:'browse'};
 function syncFilterPanel(){
   const count=Object.entries(detailFilters).filter(([id,initial])=>$('#'+id).value!==initial).length;
   $('#filters-toggle').setAttribute('aria-label',t('詳細フィルター','Detailed filters')+' ('+count+')');
@@ -184,13 +184,15 @@ document.querySelectorAll("[data-ja]").forEach(e=>e.textContent=e.dataset[lang])
  ['story-low','ストーリー度が低い順','Story: low to high']
 ]),...(category==='films'?[]:[['scare-high','ホラー度が高い順','Scare: high to low'],['scare-low','ホラー度が低い順','Scare: low to high']])];$('#sort').innerHTML=opts.map(([v,j,e])=>`<option value="${v}">${t(j,e)}</option>`).join('');$('#sort').value=opts.some(x=>x[0]===sort)?sort:'rating';$('#categories').innerHTML=[['all','すべて','All titles'],['horror','ホラー・スリラー','Horror & thriller'],['films','ホラー以外','Beyond horror'],['series','シリーズ','Series']].map(([v,j,e])=>`<button aria-pressed="${category===v}" data-category="${v}" class="${category===v?'chosen':''}">${t(j,e)}</button>`).join('');renderCards();if(selected)open(selected)}
 const ghosts=n=>`<span class="ghost-rating" aria-label="${n} / 5">${Array.from({length:5},(_,i)=>`<span class="ghost-unit"><img src="assets/ghost.svg" alt=""><span style="width:${Math.max(0,Math.min(1,n-i))*100}%"><img src="assets/ghost.svg" alt=""></span></span>`).join('')}<small>${n}/5</small></span>`;
-function matchExtra(m){const scare=$('#scare-filter').value,rating=Number($('#rating-filter').value),tag=$('#mood-filter').value;return (!rating||(m.rating??-1)>=rating)&&(!scare||(isHorror(m)&&(scare==='low'?m.scare<=2:scare==='mid'?m.scare>2&&m.scare<4:m.scare>=4)))&&(!tag||(discovery[m.id]?.tags||[]).includes(tag));}
-function vod(m){const d=discovery[m.id]||{},fresh=d.checkedAt&&(Date.now()-Date.parse(d.checkedAt)<30*86400000);return `<section class="vod-section ${window.vodPilot(m.id)?'vod-crystal-section':''}"><h3 class="vod-heading">${t('どこで観られる？','Where to watch')}</h3><p class="fine">${t('日本の配信情報','Availability in Japan')}${d.checkedAt?' · '+t('確認日 ','Checked ')+esc(d.checkedAt):''}</p><div class="vod-links">${fresh?(d.services||[]).map(v=>window.renderVodService(v,m.id)).join(''):''}</div>${window.vodAvailabilityNote(d)?`<p class="vod-availability-note">${esc(window.vodAvailabilityNote(d))}</p>`:''}<div class="vod-search-row"><a class="vod-search" data-track="vod-search/${esc(m.id)}" href="https://www.justwatch.com/jp/検索?q=${encodeURIComponent(m.jp)}" target="_blank" rel="noopener">${t('最新の配信先を調べる','Check current availability')} ↗</a></div></section>`;}
+function matchExtra(m){
+  if(!HoramiVod.matches(discovery[m.id],$('#provider-filter').value,$('#access-filter').value)) return false;
+  const scare=$('#scare-filter').value,rating=Number($('#rating-filter').value),tag=$('#mood-filter').value;return (!rating||(m.rating??-1)>=rating)&&(!scare||(isHorror(m)&&(scare==='low'?m.scare<=2:scare==='mid'?m.scare>2&&m.scare<4:m.scare>=4)))&&(!tag||(discovery[m.id]?.tags||[]).includes(tag));}
+function vod(m){return HoramiVod.render(m,discovery[m.id]);}
 function renderCards(){
  renderDropHeading();
  if(movies.length){
    const address=new URL(location.href);
-   for(const [name,value] of [['category',category==='all'?'':category],['theme',$('#mood-filter').value],['scare',$('#scare-filter').value],['rating',Number($('#rating-filter').value)?$('#rating-filter').value:'']]){
+   for(const [name,value] of [['category',category==='all'?'':category],['provider',$('#provider-filter').value],['access',$('#access-filter').value],['theme',$('#mood-filter').value],['scare',$('#scare-filter').value],['rating',Number($('#rating-filter').value)?$('#rating-filter').value:'']]){
      if(value)address.searchParams.set(name,value);else address.searchParams.delete(name);
    }
    if(address.href!==location.href)history.replaceState(history.state,'',address);
@@ -214,6 +216,8 @@ $('#language').onclick=()=>{lang=lang==='ja'?'en':'ja';render()};$('#clear-searc
   $('#scare-filter').value = '';
   $('#rating-filter').value = '0';
   $('#mood-filter').value = '';
+  $('#provider-filter').value = '';
+  $('#access-filter').value = '';
   $('#sort').value = 'browse';
   category = 'all';
   limit = pageSize;
@@ -229,7 +233,7 @@ $('#search').oninput=()=>{limit=pageSize;renderCards()};$('#sort').onchange=()=>
     renderCards();
     return;
   }
-if(e.target.classList.contains('overlay')||e.target.closest('.close'))close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if(e.key==='Tab'&&selected){const nodes=[...$('#dialog').querySelectorAll('button,a[href]')],first=nodes[0],last=nodes.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});Promise.all([fetch('data/discovery.json').then(r=>r.json()).catch(()=>({})),fetch('data/reviews.json?v=quality407').then(r=>{if(!r.ok)throw Error();return r.json()}),
+if(e.target.classList.contains('overlay')||e.target.closest('.close'))close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if(e.key==='Tab'&&selected){const nodes=[...$('#dialog').querySelectorAll('button,a[href]')],first=nodes[0],last=nodes.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});Promise.all([fetch('data/discovery.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({})),fetch('data/reviews.json?v=quality407').then(r=>{if(!r.ok)throw Error();return r.json()}),
 fetch('data/poster-quality.json', {cache: 'no-cache'}).then(r => {
   if (!r.ok) throw Error();
   return r.json();
@@ -244,7 +248,7 @@ fetch('data/poster-quality.json', {cache: 'no-cache'}).then(r => {
 const filters=new URLSearchParams(location.search);
 if(filters.get("sort")==="date")$("#sort").value="date";
 if(['all','films','horror','series'].includes(filters.get('category')))category=filters.get('category');
-for(const [param,id] of [['theme','mood-filter'],['scare','scare-filter'],['rating','rating-filter']]){
+for(const [param,id] of [['provider','provider-filter'],['access','access-filter'],['theme','mood-filter'],['scare','scare-filter'],['rating','rating-filter']]){
  const el=$('#'+id),v=filters.get(param);if([...el.options].some(o=>o.value===v))el.value=v;
 }
 const restoreBrowse = restoredHome && isDiscoveryBrowse();
@@ -254,4 +258,4 @@ if (restoreBrowse) requestAnimationFrame(() => window.scrollTo({top: restoredHom
 const requested=new URLSearchParams(location.search).get('review');if(requested){const found=movies.find(m=>m.id===requested);if(found)open(found)}}).catch(()=>$('#error').textContent=t('レビューを読み込めませんでした。再読み込みしてください。','Could not load reviews. Please reload.'));render();
 
 
-for(const id of ['scare-filter','rating-filter','mood-filter'])$('#'+id).onchange=()=>{limit=pageSize;renderCards();window.track?.('filter/'+id+'/'+encodeURIComponent($('#'+id).value||'all'))};
+for(const id of ['scare-filter','rating-filter','mood-filter','provider-filter','access-filter'])$('#'+id).onchange=()=>{limit=pageSize;renderCards();window.track?.('filter/'+id+'/'+encodeURIComponent($('#'+id).value||'all'))};

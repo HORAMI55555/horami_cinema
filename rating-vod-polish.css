@@ -69,3 +69,11 @@
  .vod-crystal-link .vod-access{height:28px;font-size:8px;}
  .vod-generic-name{font-size:8px;}
 }
+
+.vod-section .vod-past {font:12px/1.8 system-ui;text-align:center;overflow-wrap:anywhere}
+.vod-past summary {cursor:pointer;padding:9px}
+.vod-section .vod-search-row {text-align:center}
+.vod-section .vod-search-row .vod-search {display:inline-flex;align-items:center;min-height:42px;font:500 13px/1.5 system-ui;padding:4px 8px}
+.vod-section .vod-crystal-link {grid-template-rows:auto auto auto;height:auto}
+.vod-section .vod-crystal-link .vod-access {height:auto;line-height:1.45;font-size:10px}
+#fine-filters .watch-options {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:10px 0 0}
