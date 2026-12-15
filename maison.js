@@ -78,7 +78,7 @@ window.Maison=(()=>{
  const disclaimer=()=>t('記念用チケットです。入場・予約・割引にはご利用いただけません。','Souvenir only. No admission, reservation or discount. No cash value.');
  const action=(what,label)=>`<button data-do="${what}">${label}</button>`;
  function details(x,album=false){
-  const m=movie(x),review=x.source==='news'?sources.review.get(m?.reviewId):m;
+  const m=movie(x),review=x.source==='news'?sources.review.get(S.alias(m?.reviewId)):m;
   const on=S.get(x.work,x.source);
   const dest=review?'reviews/'+encodeURIComponent(review.id)+t('','-en')+'.html':'';
   const route=({tonight:'gacha-review',destiny:'quiz-review'})[x.type];
@@ -136,8 +136,7 @@ window.Maison=(()=>{
   const b=e.target.closest('[data-do]');if(!b)return;
   const x=records.get(b.closest('[data-ticket]').dataset.ticket),a=b.dataset.do;
   if(a==='save'){
-   if(!S.save(x.work,x.type,x,x.source)) unavailable();
-   else b.textContent=S.label(S.get(x.work,x.source));
+   S.collect(x.work,x.type,x,x.source);
   }else{
    b.disabled=true;
    try{

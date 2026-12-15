@@ -48,7 +48,7 @@ const subject=m=>themes[answers[2]]?.some(tag=>tags[m.id]?.tags?.includes(tag));
 function choose(){
  let recent=[];
  try{recent=JSON.parse(sessionStorage.getItem('horami.quiz.recent')||'[]')}catch{}
- if(!Array.isArray(recent))recent=[];
+ recent=Array.isArray(recent)?recent.map(CinemaStore.alias):[];
  const pref=answers[4], pool=movies.filter(m=>hard(m)&&($('#include').checked||!CinemaStore.seen(m.id))&&
    (answers[2]==='any'||subject(m))&&(!detailed||answers[3]==='any'||era(m))&&
    (pref!=='story'||m.rating_category==='non_horror'));
@@ -119,6 +119,7 @@ panel.addEventListener('click',e=>{
  url();render(true);
 });
 $('#include').onchange=()=>{if(stage==='result'&&answers.length){choose();url();render(true)}};
+addEventListener('cinema-change',()=>{if(stage==='result'&&loaded)render()});
 $('#language').onclick=()=>{en=!en;url();render()};
 render();
 M.load().then(rows=>{

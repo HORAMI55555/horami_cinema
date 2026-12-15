@@ -66,3 +66,26 @@ body #dialog .modal h2 a:hover{text-decoration:underline;text-decoration-thickne
 body #dialog .modal #watch-save{min-height:44px;line-height:1.3;letter-spacing:.05em}
 body #dialog .modal #watch-save[aria-pressed=false]{background:linear-gradient(120deg,#19444b,#126564);color:white}
 #draw[hidden],.maison .include[hidden]{display:none!important}
+
+/* Shared ticket actions, including standalone review pages. */
+body .save-pair{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0}
+body .save-pair button,body dialog.ticket-sheet button,body dialog.ticket-sheet a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;margin:0;font:inherit;font-size:14px;line-height:1.35;letter-spacing:.02em;border:1px solid #468e8d70;border-radius:30px;color:#1d4a50;background:linear-gradient(170deg,#ffffffee,#e0f5f5eb);cursor:pointer;text-decoration:none}
+body .save-pair button[hidden]{display:none!important}
+body .save-pair [data-save][aria-pressed=false],body dialog.ticket-sheet a{background:linear-gradient(130deg,#174856,#116c69);color:white}
+body dialog.ticket-sheet{position:fixed;inset:0;margin:auto;width:min(335px,90vw);height:fit-content;max-height:88vh;overflow:auto;box-sizing:border-box;border:1px solid white;border-radius:25px;background:linear-gradient(125deg,#fff,#e1fbf9 65%,#eceafb);color:#17434b;text-align:center;padding:26px;box-shadow:0 18px 56px #132d383b}
+body dialog.ticket-sheet::backdrop{background:#09293369;backdrop-filter:blur(4px)}
+body dialog.ticket-sheet h2{margin:0;font:500 1.55rem Georgia,serif;letter-spacing:.1em}
+body dialog.ticket-sheet p{margin:10px 0 18px;font-size:14px}
+body dialog.ticket-sheet :is(button,a){display:flex;width:100%;margin-top:8px;box-sizing:border-box}
+body dialog.ticket-sheet button:last-child{background:transparent;border-color:transparent}
+body .ticket-notice{position:fixed;z-index:1000000;inset:auto 0 max(18px,env(safe-area-inset-bottom));margin:auto;display:flex;align-items:center;justify-content:center;width:fit-content;max-width:94vw;box-sizing:border-box;border-radius:26px;background:#123b43f5;color:white;padding:13px 18px;font:500 14px/1.5 system-ui,sans-serif;box-shadow:0 5px 24px #102a3840}
+body .ticket-notice button{padding:0 12px;min-height:44px;flex:none;margin:-8px -10px -8px 9px;border:0;background:none;color:#a4f6ee;font:inherit;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.review-page .past-review{margin:18px 0;background:#ffffff8a;padding:10px 15px;border:1px solid #fff;border-radius:16px;overflow-wrap:anywhere}
+.review-page .past-review summary{cursor:pointer;line-height:2;color:#24585f}
+.review-page .past-review p{white-space:pre-wrap}
+.review-page .review-index{align-items:center}
+@media(max-width:600px){
+ .review-page .review-index{gap:3px 7px;font-size:13px;justify-content:center}
+ .review-page .review-index a{padding:8px 4px}
+ body .save-pair button{padding-inline:12px;font-size:13px}
+}

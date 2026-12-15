@@ -5,7 +5,7 @@ document.documentElement.lang=query.get('lang')==='en'?'en':'ja';
 let horror=query.get('mode')!=='all',busy=false,pool=[],rows=[],last=null,recent=[],failed=false;
 const select=$('#draw-theme'),historyKey='horami_cinema.atelier.recent.v1';
 if(horror&&[...select.options].some(o=>o.value===query.get('theme')))select.value=query.get('theme');
-try{const a=JSON.parse(sessionStorage.getItem(historyKey));if(Array.isArray(a))recent=a.slice(-5)}catch{}
+try{const a=JSON.parse(sessionStorage.getItem(historyKey));if(Array.isArray(a))recent=a.map(CinemaStore.alias).slice(-5)}catch{}
 const repeat=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('');
 const capsule=(x,y,r,i)=>`<g transform="translate(${x} ${y}) rotate(${(i*41)%130-65}) scale(${r/25})">
  <circle r="25" fill="url(#gem${i%4})" stroke="url(#platinum)"/>

@@ -4,7 +4,7 @@ const M=Maison,{$,t,esc,lang,track,notice}=M,params=new URLSearchParams(location
 document.documentElement.lang=params.get('lang')==='en'?'en':'ja';
 const drawer=$('#drawer'),box=$('#inside');
 const S=CinemaStore;
-let tab='next',rows=[];
+let tab=location.hash==='#memories'?'mem':'next',rows=[];
 const btn=(id,str)=>`<button id="${id}">${str}</button>`;
 const routes=()=>({home:'Home',modal:t('作品詳細','Movie details'),page:t('レビュー','Review'),collection:t('特集','Features'),rank:t('ランキング','Rankings'),drop:'Cinema Drops',tonight:t('シネマガチャ','Cinema Draw'),destiny:t('映画診断','Movie quiz'),premiere:'Premiere',memory:t('鑑賞記録','Viewing log'),watchlist:t('旧リスト','Legacy list')});
 function options(id,values){
@@ -26,6 +26,11 @@ function labels(){
  options('#route',[['',t('すべての出会い','Any origin')],...Object.entries(routes())]);
  options('#sort',[['saved',t('保存日順','Recently saved')],['release',t('公開日順','Release date')],['watched',t('鑑賞日順','Last watched')]]);
 }
+function selectTab(value){
+ tab=value;
+ history.replaceState(null,'',location.pathname+location.search+(tab==='mem'?'#memories':''));
+ render();
+}
 function render(){
  const all=M.list(),mem=tab==='mem',q=$('#query').value.trim().normalize('NFKC').toLowerCase();
  $('#tabs').innerHTML=[['next','NEXT',t('これから観る映画','Your next films.')],['mem','MEMORIES',t('鑑賞の記録',"Films you've experienced.")]].map(([v,label,sub])=>
@@ -38,7 +43,7 @@ function render(){
   const genre=m?.rating_category||(m?.genre==='horror'?'horror':'non_horror');
   return !!x.watched===mem&&(!$('#genre').value||genre===$('#genre').value)&&(!$('#format').value||m?.format===$('#format').value)&&
    (!$('#release').value||(x.newsId&&!r.passed))&&(!$('#route').value||x.routes.includes($('#route').value))&&
-   [m?.jp,m?.en,m?.titleJa,m?.titleEn,x.work].some(a=>String(a||'').normalize('NFKC').toLowerCase().includes(q));
+   [m?.jp,m?.en,m?.titleJa,m?.titleEn,...(m?.searchAliases||[]),x.work].some(a=>String(a||'').normalize('NFKC').toLowerCase().includes(q));
  }).sort((a,b)=>(dates.get(b)||'').localeCompare(dates.get(a)||''));
  $('#counted').textContent=found.length+t(' 枚',found.length===1?' ticket':' tickets');
  $('#album').innerHTML=found.length?found.map(x=>`<section>${M.ticket(x)}<div class="row-controls"><button class="inspect" data-id="${esc(x.id)}">${t('詳細','Details')} ↗</button>
@@ -63,19 +68,25 @@ function detail(x,edit=false){
  if(edit)$('#day').focus();
  function move(d){
   if(!S.watch(x,d))return S.error();
-  tab=d?'mem':'next';drawer.close();render();
+  drawer.close();selectTab(d?'mem':'next');
+  S.notify(d?t('鑑賞日を保存しました','Viewing date saved'):t('NEXT に戻しました','Returned to NEXT'),()=>{
+   const current=S.get(x.work,x.source);
+   if(!current||current.watched!==d)return S.notify(t('記録が変更されています','Record already changed'));
+   if(!S.watch(current,x.watched))return S.error();
+   selectTab(x.watched?'mem':'next');S.notify(t('取り消しました','Undone'));
+  });
  }
  $('#stamp').onclick=()=>{if($('#day').reportValidity())move($('#day').value)};
  if($('#undo'))$('#undo').onclick=()=>move(null);
  $('#discard').onclick=()=>{
   if(confirm(t('このチケットを削除しますか？','Delete this ticket?'))){
-   if(S.remove(x))drawer.close();else S.error();
+   if(S.remove(x)){drawer.close();S.notify(t('削除しました','Ticket removed'))}else S.error();
   }
  };
 }
 $('#add').onclick=()=>{
  box.innerHTML=`<h2>Cinema Memories</h2><div class="log-form"><label>${t('作品を探す','Find a review')}<input id="find" type="search"></label><select id="works" size="6" aria-label="Titles"></select><label>${t('鑑賞日','Watched on')}<input required type="date" id="logdate" max="${M.day()}" value="${M.day()}"></label>${btn('log',t('鑑賞日を保存','Save viewing date'))}</div>`;
- const choices=()=>{const query=$('#find').value.toLowerCase();options('#works',rows.filter(m=>(m.jp+' '+m.en).toLowerCase().includes(query)).map(m=>[m.id,t(m.jp,m.en)+' · '+m.year]));$('#works').selectedIndex=0};
+ const choices=()=>{const query=$('#find').value.toLowerCase();options('#works',rows.filter(m=>(m.jp+' '+m.en+' '+(m.searchAliases||[]).join(' ')).toLowerCase().includes(query)).map(m=>[m.id,t(m.jp,m.en)+' · '+m.year]));$('#works').selectedIndex=0};
  $('#find').oninput=choices;choices();open();$('#find').focus();
  $('#log').onclick=()=>{
   const id=$('#works').value,date=$('#logdate');
@@ -83,7 +94,7 @@ $('#add').onclick=()=>{
   const x=S.get(id);
   if(!(x?S.watch(x,date.value):S.save(id,'memory',{watched:date.value})))return S.error();
   if(!x){track('ticket_issue/memory');track('ticket_watched/add')}
-  tab='mem';drawer.close();render();
+  drawer.close();selectTab('mem');S.notify(t('鑑賞を記録しました','Viewing logged'));
  };
 };
 $('#backup').onclick=()=>S.available()?M.download(new Blob([JSON.stringify(S.backup(),null,2)],{type:'application/json'}),'HORAMI-Tickets-'+M.day()+'.json'):S.error();
@@ -97,11 +108,16 @@ $('#file').onchange=async e=>{
  }catch{notice(t('バックアップを読み込めません。','Invalid backup.'))}
 };
 $('#refine').onclick=()=>{const el=$('#criteria');el.hidden=!el.hidden;$('#refine').setAttribute('aria-expanded',!el.hidden)};
-$('#tabs').onclick=e=>{const id=e.target.closest('[data-tab]')?.dataset.tab;if(id){tab=id;render();$('[data-tab="'+id+'"]').focus()}};
+$('#tabs').onclick=e=>{const id=e.target.closest('[data-tab]')?.dataset.tab;if(id){selectTab(id);$('[data-tab="'+id+'"]').focus()}};
 $('#query').oninput=render;$('#criteria').onchange=render;
-$('#album').onclick=e=>{const d=e.target.closest('button')?.dataset;if(d){const x=M.list().find(x=>x.id===(d.id||d.edit));if(x){detail(x,d.edit);track('ticket_detail/'+x.type)}}};
+$('#album').onclick=e=>{const d=e.target.closest('button')?.dataset;if(d){const x=M.list().find(x=>x.id===(d.id||d.edit));if(!x)return;
+ if(d.edit&&!x.watched){
+  S.mark(x.work,x.source,'memory',()=>selectTab('next'));
+  return;
+ }
+ detail(x,d.edit);track('ticket_detail/'+x.type)}};
 $('#language').onclick=()=>{
- document.documentElement.lang=t('en','ja');params.set('lang',lang());history.replaceState(null,'','?'+params);labels();render();
+ document.documentElement.lang=t('en','ja');params.set('lang',lang());history.replaceState(null,'','?'+params+(tab==='mem'?'#memories':''));labels();render();
 };
 addEventListener('cinema-change',()=>{if(drawer.open)drawer.close();render()});
 labels();track('ticket_collection/'+lang());

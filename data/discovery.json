@@ -283,7 +283,8 @@
   },
   "ig-18105924134091645": {
     "tags": [
-      "psychological"
+      "psychological",
+      "scifi"
     ],
     "services": [
       {
@@ -1072,69 +1073,12 @@
     "availabilityStatus": "verified",
     "checkedAt": "2026-12-14"
   },
-  "ig-18485136025010083": {
-    "tags": [
-      "survival"
-    ],
-    "services": []
-  },
   "ig-18010323329695455": {
     "tags": [
       "survival",
       "zombie"
     ],
     "services": []
-  },
-  "ig-18055419137488560": {
-    "tags": [
-      "supernatural"
-    ],
-    "region": "JP",
-    "checkedAt": "2026-12-14",
-    "services": [
-      {
-        "name": "Amazon Prime Video",
-        "url": "https://www.justwatch.com/jp/映画/mama",
-        "accessJa": "見放題・レンタル・購入",
-        "accessEn": "Subscription / rent / buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing",
-        "checkedAt": "2026-11-14"
-      },
-      {
-        "name": "U-NEXT",
-        "url": "https://www.video.unext.jp/title/SID0053730",
-        "accessJa": "見放題",
-        "accessEn": "Subscription",
-        "sourceUrl": "https://www.video.unext.jp/title/SID0053730",
-        "linkType": "availabilityListing",
-        "checkedAt": "2026-12-14",
-        "accessTypes": [
-          "subscription"
-        ],
-        "verificationMethod": "provider_page"
-      },
-      {
-        "name": "FOD",
-        "url": "https://www.justwatch.com/jp/映画/mama",
-        "accessJa": "レンタル",
-        "accessEn": "Rent",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing",
-        "checkedAt": "2026-11-14"
-      },
-      {
-        "name": "Apple TV Store",
-        "url": "https://www.justwatch.com/jp/映画/mama",
-        "accessJa": "レンタル・購入",
-        "accessEn": "Rent / buy",
-        "sourceUrl": "https://www.justwatch.com/jp/映画/mama",
-        "linkType": "availabilityListing",
-        "checkedAt": "2026-11-14"
-      }
-    ],
-    "availabilitySource": "https://www.justwatch.com/jp/映画/mama",
-    "availabilityStatus": "verified"
   },
   "euphoria-s3": {
     "region": "JP",
@@ -3449,12 +3393,6 @@
       "creature"
     ]
   },
-  "ig-17926084729913365": {
-    "tags": [
-      "scifi",
-      "psychological"
-    ]
-  },
   "ig-17904268769089378": {
     "tags": [
       "crime",
@@ -3647,29 +3585,6 @@
         "url": "https://www.video.unext.jp/title/SID0026184",
         "checkedAt": "2026-12-14",
         "sourceUrl": "https://www.video.unext.jp/title/SID0026184",
-        "accessJa": "見放題",
-        "accessEn": "Subscription",
-        "accessTypes": [
-          "subscription"
-        ],
-        "verificationMethod": "provider_page"
-      }
-    ],
-    "region": "JP",
-    "availabilityStatus": "verified",
-    "checkedAt": "2026-12-14"
-  },
-  "ig-18040296700269220": {
-    "tags": [
-      "possession",
-      "supernatural"
-    ],
-    "services": [
-      {
-        "name": "U-NEXT",
-        "url": "https://www.video.unext.jp/title/SID0033391",
-        "checkedAt": "2026-12-14",
-        "sourceUrl": "https://www.video.unext.jp/title/SID0033391",
         "accessJa": "見放題",
         "accessEn": "Subscription",
         "accessTypes": [
@@ -5558,29 +5473,6 @@
     "availabilityStatus": "verified",
     "checkedAt": "2026-12-14"
   },
-  "ig-17897968589619764": {
-    "tags": [
-      "disaster",
-      "survival"
-    ],
-    "services": [
-      {
-        "name": "U-NEXT",
-        "url": "https://www.video.unext.jp/title/SID0061074",
-        "checkedAt": "2026-12-14",
-        "sourceUrl": "https://www.video.unext.jp/title/SID0061074",
-        "accessJa": "見放題",
-        "accessEn": "Subscription",
-        "accessTypes": [
-          "subscription"
-        ],
-        "verificationMethod": "provider_page"
-      }
-    ],
-    "region": "JP",
-    "availabilityStatus": "verified",
-    "checkedAt": "2026-12-14"
-  },
   "ig-17943156394957836": {
     "tags": [
       "psychological"
@@ -6736,12 +6628,6 @@
     "availabilityStatus": "verified",
     "checkedAt": "2026-12-14"
   },
-  "ig-17868084704128937": {
-    "tags": [
-      "music",
-      "teen"
-    ]
-  },
   "ig-17912836390521183": {
     "tags": [
       "body",
@@ -6817,12 +6703,6 @@
     "region": "JP",
     "availabilityStatus": "verified",
     "checkedAt": "2026-12-14"
-  },
-  "ig-17972758384330479": {
-    "tags": [
-      "survival",
-      "darkcomedy"
-    ]
   },
   "ig-18169536154011817": {
     "tags": [
@@ -7074,13 +6954,6 @@
     "region": "JP",
     "availabilityStatus": "verified",
     "checkedAt": "2026-12-14"
-  },
-  "ig-17943403219371671": {
-    "tags": [
-      "darkcomedy",
-      "teen",
-      "crime"
-    ]
   },
   "ig-17879655745709992": {
     "tags": [
@@ -7623,41 +7496,6 @@
       "psychological",
       "mystery"
     ]
-  },
-  "ig-17887882387614175": {
-    "tags": [
-      "psychological",
-      "crime"
-    ],
-    "services": [
-      {
-        "name": "Hulu",
-        "url": "https://www.hulu.jp/orphan",
-        "checkedAt": "2026-12-14",
-        "sourceUrl": "https://www.hulu.jp/orphan",
-        "accessJa": "見放題",
-        "accessEn": "Subscription",
-        "accessTypes": [
-          "subscription"
-        ],
-        "verificationMethod": "provider_page"
-      },
-      {
-        "name": "U-NEXT",
-        "url": "https://www.video.unext.jp/title/SID0032934",
-        "checkedAt": "2026-12-14",
-        "sourceUrl": "https://www.video.unext.jp/title/SID0032934",
-        "accessJa": "見放題",
-        "accessEn": "Subscription",
-        "accessTypes": [
-          "subscription"
-        ],
-        "verificationMethod": "provider_page"
-      }
-    ],
-    "region": "JP",
-    "availabilityStatus": "verified",
-    "checkedAt": "2026-12-14"
   },
   "ig-18077239573207940": {
     "tags": [

@@ -132,7 +132,7 @@ function link(url,label,action,id){
 }
 function feature(n,r,full=false){
  const more=full&&n.sourceUrl&&!n.releases.some(e=>e.sourceUrl===n.sourceUrl)?link(n.sourceUrl,t('作品サイト','Title page'),'source',n.id):'';
- const review=n.reviewId?`<a href="reviews/${encodeURIComponent(n.reviewId)}${en?'-en':''}.html">${t('レビュー','Review')} ↗</a>`:'';
+ const review=n.reviewId?`<a href="reviews/${encodeURIComponent(S.alias(n.reviewId))}${en?'-en':''}.html">${t('レビュー','Review')} ↗</a>`:'';
  return `<article data-work="${esc(n.id)}" class="jewel"><div class="cover">${full?art(n)+illustrationLabel(n):cover(n)}</div>
  <div class="copy"><div class="over">${full?t('作品情報','Release details'):'✧　Crystal Spotlight'}</div>
  <h2 ${full?'id="work-title"':''}>${esc(title(n))}</h2>
@@ -237,7 +237,7 @@ $('#prem').addEventListener('click',e=>{
  if(d.lane){lane=d.lane;selected='';spot=0;track('category',lane);render();return}
  if(d.save){
   const before=S.get(d.save,'news');
-  if(!S.save(d.save,'premiere',{region:value('region')},'news'))return S.error();
+  if(!S.collect(d.save,'premiere',{region:value('region')},'news'))return;
   if(!before){track('save',d.save);window.track?.('ticket_issue/premiere')}
   const from=b.closest('dialog')?'#details':b.closest('#spot')?'#spot':'#listing';
   const pin=$(from+' [data-save="'+CSS.escape(d.save)+'"]');

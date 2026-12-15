@@ -1,7 +1,21 @@
 // One ledger. The three v1 keys are read only when creating it, never written.
 if(!window.CinemaStore)window.CinemaStore=(()=>{
  const storageKey='horami_cinema.tickets.v2',prefix='horami_cinema.';
- const alias=id=>id==='ig-17884609732637681'?'ig-18594718972050636':id;
+ // Also read by scripts/build.py to emit permanent compatibility pages.
+ const reviewAliases={
+  "ig-17884609732637681": "ig-18594718972050636",
+  "ig-17926084729913365": "ig-18105924134091645",
+  "ig-18485136025010083": "ig-18094115363601459",
+  "ig-18040296700269220": "ig-18469897498106583",
+  "ig-18055419137488560": "ig-18123804109656339",
+  "ig-17972758384330479": "ig-18051508132820471",
+  "ig-17897968589619764": "ig-18155264872333506",
+  "ig-17887882387614175": "ig-17912422550467111",
+  "ig-17868084704128937": "ig-18278897899011708",
+  "ig-17943403219371671": "ig-17899563746048674"
+};
+ const alias=id=>Object.hasOwn(reviewAliases,id)?reviewAliases[id]:id;
+ const deletedKey=id=>id.replace(/^\w+-(review|news)-/,'$1:').replace(/^review:(.+)$/,(_,v)=>'review:'+alias(v));
  const idOK=id=>typeof id==='string'&&/^[a-zA-Z0-9_-]{1,160}$/.test(id);
  const now=()=>new Date().toISOString();
  const dayOK=s=>typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&new Date(s).toISOString().slice(0,10)===s;
@@ -50,9 +64,8 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
    // External backups cannot introduce ID equivalences.
    s.links={...state.links};
    if(legacy)for(const [k,v] of Object.entries(data.links||{}))if(idOK(k)&&idOK(v))s.links[k]=alias(v);
-  }else{
-   s.deleted=s.deleted.map(id=>id.replace(/^\w+-(review|news)-/,'$1:').replace('ig-17884609732637681','ig-18594718972050636'));
   }
+  s.deleted=unique(s.deleted.map(deletedKey).map(id=>id.startsWith('news:')&&idOK(s.links[id.slice(5)])?identity(s,id.slice(5),'news'):id));
   for(const x of data.items){
    if(data.version===1&&!['memory','tonight','premiere','destiny'].includes(x.type))invalid();
    const item=merge(s,x.imported?{...x,saved:null,issued:null}:x);
@@ -65,7 +78,7 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  function bootstrap(){
   const old=read(prefix+'tickets.v1',{version:1,items:[]}),s=parse(old);
   // Removing a legacy stamp alone did not remove an independent watchlist save.
-  const removed=new Set((old.deleted||[]).filter(v=>!v.startsWith('memory-')).map(v=>v.replace(/^\w+-(review|news)-/,'$1:').replace('ig-17884609732637681','ig-18594718972050636')));
+  const removed=new Set((old.deleted||[]).filter(v=>!v.startsWith('memory-')).map(deletedKey));
   for(const [key,source,type] of [['watchlist','review','watchlist'],['premieres','news','premiere']]){
    const ids=read(prefix+key+'.v1',[]);
    if(!Array.isArray(ids))invalid();
@@ -84,7 +97,11 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
   localStorage.setItem(storageKey,JSON.stringify(s));return s;
  }
  function refresh(){
-  try{const d=read(storageKey,null);state=d?parse(d,true):bootstrap();ready=true}
+  try{
+   const d=read(storageKey,null);
+   state=d?parse(d,true):bootstrap();ready=true;
+   if(d&&JSON.stringify(d)!==JSON.stringify(state))localStorage.setItem(storageKey,JSON.stringify(state));
+  }
   catch{ready=false}
  }
  function announce(){dispatchEvent(new Event('cinema-change'))}
@@ -153,7 +170,104 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  addEventListener('pageshow',e=>{if(e.persisted){refresh();announce()}});
  const label=x=>document.documentElement.lang==='en'?(x?.watched?'Watched':x?'Saved':'Save ticket'):(x?.watched?'鑑賞済み':x?'保存済み':'チケットを保存');
  const error=()=>alert(document.documentElement.lang==='en'?'Storage unavailable. Check browser settings or space.':'保存できません。ブラウザの設定と空き容量をご確認ください。');
- return {alias,get,save,watch,remove,restore,link,label,error,all:()=>state.items,backup:()=>state,available:()=>ready,seen:id=>!!get(id)?.watched};
+ // UI actions share the same ledger and never toggle viewing state on save.
+ const tr=(ja,en)=>document.documentElement.lang==='en'?en:ja;
+ const today=()=>new Intl.DateTimeFormat('sv-SE',{year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+ const root=new URL('.',document.currentScript.src);
+ let toast,timer;
+ function clearNote(){clearTimeout(timer);toast?.remove()}
+ function notify(message,undo){
+  clearNote();
+  toast=document.createElement('div');toast.className='ticket-notice';
+  toast.setAttribute('role','status');
+  const host=document.querySelector('dialog[open]')||document.querySelector('#dialog .modal')||document.body;
+  host.append(toast);
+  toast.textContent=message;
+  if(undo){
+   const button=document.createElement('button');
+   button.type='button';button.textContent=tr('取り消す','Undo');
+   button.onclick=()=>{clearNote();undo()};
+   toast.append(button);
+  }
+  const dismiss=()=>{clearTimeout(timer);timer=setTimeout(clearNote,undo?9000:3200)};
+  toast.onfocusin=toast.onmouseenter=()=>clearTimeout(timer);
+  toast.onfocusout=toast.onmouseleave=dismiss;
+  dismiss();
+ }
+ addEventListener('cinema-change',clearNote);
+ addEventListener('pagehide',clearNote);
+ function mark(work,source='review',route='memory',onUndo){
+  refresh();
+  const prev=get(work,source);
+  if(prev?.watched)return manage(prev);
+  const date=today();
+  if(!(prev?watch(prev,date):save(work,route,{watched:date},source)))return error();
+  if(!prev){window.track?.('ticket_issue/memory');window.track?.('ticket_watched/add')}
+  const saved=get(work,source);
+  notify(tr('MEMORIES に記録しました','Added to MEMORIES'),()=>{
+   refresh();
+   const current=get(work,source);
+   if(JSON.stringify(current)!==JSON.stringify(saved))return notify(tr('記録が変更されています','Record already changed'));
+   if(!(prev?watch(current,null):remove(current)))return error();
+   if(onUndo)onUndo();
+   notify(tr('取り消しました','Undone'));
+  });
+ }
+ function manage(x){
+  if(!x)return;
+  clearNote();
+  const sheet=document.createElement('dialog');sheet.className='ticket-sheet';
+  const heading=document.createElement('h2');
+  heading.textContent=x.watched?'MEMORIES':'NEXT';
+  sheet.setAttribute('aria-label',heading.textContent);
+  const status=document.createElement('p');
+  status.textContent=x.watched?tr('鑑賞済み · ','Watched · ')+x.watched:tr('チケットを保存済みです','Ticket saved');
+  const link=document.createElement('a');
+  link.href=new URL('tickets.html?lang='+tr('ja','en')+(x.watched?'#memories':''),root);
+  link.textContent=tr('チケット一覧へ','My tickets')+' ↗';
+  sheet.append(heading,status,link);
+  function close(){sheet.close()}
+  function button(text,action){
+   const b=document.createElement('button');b.type='button';b.textContent=text;
+   b.onclick=()=>{close();action?.()};sheet.append(b);
+  }
+  if(!x.watched)button(tr('鑑賞済みにする','Mark watched'),()=>mark(x.work,x.source));
+  button(x.watched?tr('鑑賞記録ごと削除','Delete ticket and viewing record'):tr('保存を解除','Remove ticket'),()=>{
+   if(x.watched&&!confirm(tr('鑑賞記録も削除しますか？','Delete viewing record too?')))return;
+   if(!remove(x))return error();
+   window.track?.('watchlist_remove/ticket/'+x.work);
+   notify(tr('チケットを削除しました','Ticket removed'),()=>{
+    refresh();
+    if(get(x.work,x.source))return;
+    if(!restore({version:2,items:[x]},true))return error();
+    notify(tr('チケットを戻しました','Ticket restored'));
+   });
+  });
+  button(tr('閉じる','Close'));
+  sheet.onclose=()=>{removeEventListener('cinema-change',close);sheet.remove()};
+  addEventListener('cinema-change',close);
+  document.body.append(sheet);sheet.showModal();
+ }
+ function collect(work,route,meta={},source='review'){
+  refresh();
+  const prior=get(work,source);
+  if(!save(work,route,meta,source)){error();return false}
+  if(prior)manage(get(work,source));
+  else notify(tr('NEXT に保存しました','Saved to NEXT'));
+  return true;
+ }
+ function paintMarks(){
+  for(const b of document.querySelectorAll('[data-mark]')){
+   b.hidden=!!get(b.dataset.mark)?.watched;
+   b.textContent=tr('鑑賞済みにする','Mark watched');
+  }
+ }
+ addEventListener('cinema-change',paintMarks);
+ document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-mark]');
+  if(b)mark(b.dataset.mark,'review',b.closest('.review-page')?'page':'modal');
+ });
+ return {alias,collect,mark,notify,paintMarks,get,save,watch,remove,restore,link,label,error,all:()=>state.items,backup:()=>state,available:()=>ready,seen:id=>!!get(id)?.watched};
 })();
 
 // Static articles load this module relative to collection-save.js.
@@ -161,11 +275,11 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  const base=new URL('.',document.currentScript.src),S=CinemaStore;
  const menu=document.querySelector('#cinema-menu'),nav=document.querySelector('.review-index,.trapped-edition nav');
  const icon='<svg aria-hidden="true" width="25" height="25" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round"><g transform="rotate(-20 13 13)"><path d="M2 6h22v4a3 3 0 0 0 0 6v4H2v-4a3 3 0 0 0 0-6z"/><path stroke-dasharray="2 1.5" d="M17 6v14"/><path d="m10 10 1 2 2 1-2 1-1 2-1-2-2-1 2-1Z"/></g></svg>';
- const link=document.createElement('a');
+ const link=nav?.querySelector('.ticket-entry')||document.createElement('a');
  link.className='ticket-entry';link.dataset.track='ticket_album/'+(location.pathname.split('/').pop().split('.')[0]||'home');link.innerHTML=icon;
- if(menu)menu.after(link);else nav?.append(link);
+ if(menu)menu.after(link);else if(!link.isConnected)nav?.append(link);
  if(nav&&!document.querySelector('link[href*="unified.css"]')){
-  const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('unified.css?v=20',base);document.head.append(style);
+  const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('unified.css?v=cm21',base);document.head.append(style);
  }
  const first=document.querySelector('.review-page h2');
  if(first&&/^(あらすじ|Synopsis)$/.test(first.textContent)){
@@ -191,6 +305,7 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  });
  const buttons=document.querySelectorAll('.ticket-rank [data-save],.review-page [data-save],.trapped-edition [data-save]');
  function paint(){
+  S.paintMarks();
   const en=document.documentElement.lang==='en';
   link.title=en?'My Cinema Tickets':'マイチケット';link.setAttribute('aria-label',link.title);
   link.href=new URL('tickets.html?lang='+(en?'en':'ja'),base);
@@ -204,7 +319,7 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  for(const b of buttons)b.onclick=()=>{
   const id=b.dataset.save,place=b.closest('.review-page')?'page':b.closest('.ticket-rank')?'rank':'collection';
   const before=S.get(id);
-  if(!S.save(id,place))return S.error();
+  if(!S.collect(id,place))return;
   if(!before)window.track?.('watchlist_save/'+place+'/'+id);
  };
  paint();addEventListener('cinema-change',paint);
