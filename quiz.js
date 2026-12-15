@@ -1,10 +1,11 @@
 'use strict';
+(()=>{
 const params=new URLSearchParams(location.search);
 let en=params.get('lang')==='en', step=0, answers=[], picks=[], movies=[], tags={}, loaded=false;
 const say=(ja,english)=>en?english:ja;
 const questions=[
   ['今夜観たいのは？','What fits tonight?',[['film','映画を1本','A film'],['series','シリーズに浸りたい','A series'],['any','どちらでも','Either']]],
-  ['怖さはどのくらい？','How scary?',[['beyond','今日はホラー以外','Beyond horror tonight'],['soft','穏やかに（ホラー度なし〜2）','Gentle (unrated for scares or up to 2)'],['mid','ほどよく（2.5〜3.5）','A little tension (2.5–3.5)'],['high','思いきり（4〜5）','Full scares (4–5)'],['any','おまかせ','Surprise me']]],
+  ['怖さはどのくらい？','How scary?',[['beyond','今日はホラー以外','Beyond horror tonight'],['horror','ホラーならどれでも','Any horror'],['soft','軽めのホラー（0〜2）','Gentle horror (0–2)'],['mid','ほどよく（2.5〜3.5）','A little tension (2.5–3.5)'],['high','思いきり（4〜5）','Full scares (4–5)'],['any','おまかせ','Surprise me']]],
   ['惹かれるのは？','What draws you in?',[['puzzle','謎を追いたい','A mystery to unravel'],['survive','逃げ場のない緊張感','Survival under pressure'],['people','誰かの気持ちに浸りたい','Characters to care about'],['any','ジャンルはおまかせ','Any theme']]]
 ];
 let detailed = params.get('mode') === 'deep';
@@ -18,100 +19,109 @@ const deepQuestions = [
     ['classic','1999年まで','Before 2000'],['middle','2000〜2014年','2000–2014'],
     ['modern','2015年以降','2015 onward'],['any','年代はおまかせ','Any era']]],
   ['最後の決め手は？','What should tip the balance?',[
-    ['rating','ホラみのおすすめ度','Horami’s rating'],['latest','最近の公開作品','Recent releases'],
+    ['story','物語の評価（非ホラー）','Story rating (non-horror)'],['rating','ホラみのおすすめ度','Horami’s rating'],['latest','最近の公開作品','Recent releases'],
     ['surprise','意外な一本との出会い','A surprise discovery']]]
 ];
 const themes={ghost:['supernatural','possession','doll'],strange:['scifi','creature','zombie','vampire'],real:['documentary','truecrime'],laugh:['comedy','darkcomedy'],puzzle:['mystery','psychological','crime'],survive:['trapped','survival','disaster'],people:['romance','heartwarming','teen'],any:[]};
-const panel=document.querySelector('#panel');
-function node(tag,text,cls){const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el;}
-function button(text,onClick,cls){const b=node('button',text,cls);b.onclick=onClick;return b;}
-function matchesScare(m,level){
-  if(level==='beyond')return m.rating_category==='non_horror';
-  if(level==='soft')return m.rating_category==='non_horror'||m.scare<=2;
-  if(level==='mid')return m.rating_category==='horror'&&m.scare>=2.5&&m.scare<=3.5;
-  if(level==='high')return m.rating_category==='horror'&&m.scare>=4;
-  return true;
+const M=Maison,{$,esc,track}=M,panel=$('#reading');
+let stage=detailed?'ask':'start',issued=[];
+$('#oracle').innerHTML=`<div class="astrolabe"><div class="crystal">
+<svg viewBox="0 0 200 200"><defs><radialGradient id="mist"><stop stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient></defs>
+<circle cx="97" cy="97" r="84" fill="url(#mist)"/>
+<g stroke="#fff" fill="none" stroke-width=".8">
+${Array.from({length:13},(_,i)=>`<ellipse rx="62" ry="27" transform="translate(100 100) rotate(${i*180/13})"/>`).join('')}
+</g>
+<path fill="white" d="M100 44 Q101 98 141 100 Q101 102 100 156 Q99 102 59 100 Q99 98 100 44"/>
+</svg></div><div class="vault"></div></div>`;
+function hard(m){
+ const [fmt,level]=answers;
+ if(fmt!=='any'&&m.format!==fmt)return false;
+ if(level==='any')return true;
+ if(level==='beyond')return m.rating_category==='non_horror';
+ if(m.rating_category!=='horror')return false;
+ if(level==='horror')return true;
+ const v=m.scare;
+ return Number.isFinite(v)&&(level==='soft'?v<=2:level==='mid'?v>=2.5&&v<=3.5:v>=4&&v<=5);
 }
-function recommend(rows,metadata,[format,scare,theme]){
-  return deepPicks(rows,metadata,[format,scare,theme,'any','mix']);
+const era=m=>answers[3]&&answers[3]!=='any'&&m.year&&(answers[3]==='classic'?m.year<2000:answers[3]==='middle'?m.year>=2000&&m.year<=2014:m.year>=2015);
+const subject=m=>themes[answers[2]]?.some(tag=>tags[m.id]?.tags?.includes(tag));
+function choose(){
+ let recent=[];
+ try{recent=JSON.parse(sessionStorage.getItem('horami.quiz.recent')||'[]')}catch{}
+ if(!Array.isArray(recent))recent=[];
+ const pref=answers[4], pool=movies.filter(hard);
+ picks=pool.map(m=>{
+  const value=pref==='story'&&m.rating_category==='horror'?-1:pref==='latest'?Number(m.year)||0:pref==='surprise'?Math.random():pref==='story'&&m.rating_category==='non_horror'?m.story:m.rating;
+  return {m,value,fit:(subject(m)?2:0)+(era(m)?1:0),seen:Number(recent.includes(m.id)),tie:Math.random()};
+ }).sort((a,b)=>b.fit-a.fit||b.value-a.value||a.seen-b.seen||b.tie-a.tie).slice(0,3).map(x=>x.m);
+ try{sessionStorage.setItem('horami.quiz.recent',JSON.stringify([...recent,...picks.map(m=>m.id)].slice(-18)))}catch{}
+ issued=picks.map((m,i)=>M.issue('destiny',m.id,{first:!i,reason:{ja:reason(m,false),en:reason(m,true)}}));
+ if(picks.length)track('ticket_issue/destiny');
 }
-function eraFits(year, era) {
-  if (era === 'any') return true;
-  if (!year) return false;
-  return era === 'classic' ? year < 2000 : era === 'middle' ? year >= 2000 && year <= 2014 : year >= 2015;
+function reason(m,english){
+ const f=(a,b)=>english?b:a;
+ const parts=[m.format==='film'?f('映画','Film'):f('シリーズ','Series'),m.rating_category==='horror'?f('ホラー度 ','Scare ')+m.scare:f('非ホラー','Beyond horror')];
+ if(subject(m))parts.push((detailed?deepQuestions:questions)[2][2].find(o=>o[0]===answers[2])[english?2:1]);
+ if(era(m)||answers[4]==='latest')parts.push(m.year);
+ if(answers[4]==='story'&&m.rating_category==='non_horror')parts.push(f('ストーリー ','Story ')+m.story);
+ else if(!answers[4]||answers[4]==='rating')parts.push(f('おすすめ ','Rating ')+m.rating);
+ return parts.join(' · ');
 }
-function deepPicks(rows, metadata, [format, scare, theme, era, priority]) {
-  let recent=[];
-  try{recent=JSON.parse(sessionStorage.getItem('horami.quiz.recent')||'[]');if(!Array.isArray(recent))recent=[];}catch{}
-  const eligible=scare==='beyond'?rows.filter(m=>matchesScare(m,'beyond')):rows;
-  const scored = eligible.map(m => {
-    const tagMatch = theme === 'any' || (metadata[m.id]?.tags || []).some(tag=>themes[theme].includes(tag));
-    const match = Number(matchesScare(m,scare))*8 + Number(format==='any'||m.format===format)*4
-      + Number(eraFits(m.year,era))*2 + Number(tagMatch);
-    const preference = priority==='rating' ? m.rating??-1 : priority==='latest' ? m.year??0 : priority==='mix' ? (m.rating??2)+Math.random()*2 : 0;
-    return {m, match, seen:Number(recent.includes(m.id)), preference, tie:Math.random()};
-  });
-  const result=scored.sort((a,b)=>b.match-a.match || a.seen-b.seen || b.preference-a.preference || a.tie-b.tie).slice(0,3).map(x=>x.m);
-  try{sessionStorage.setItem('horami.quiz.recent',JSON.stringify([...recent,...result.map(m=>m.id)].slice(-18)));}catch{}
-  return result;
+function url(){
+ const u=new URL(location.href);u.searchParams.set('lang',en?'en':'ja');
+ detailed?u.searchParams.set('mode','deep'):u.searchParams.delete('mode');
+ picks.length?u.searchParams.set('picks',picks.map(m=>m.id).join(',')):u.searchParams.delete('picks');
+ history.replaceState(null,'',u);
 }
-function modeButton() {
-  return button(detailed ? say('3問のかんたん診断へ','Switch to the 3-question quiz') :
-    say('もっと詳しく診断する（5問）','Find a closer match · 5 questions'),()=>{
-    detailed=!detailed;
-    reset();
-  },'back');
-}
-function updateUrl(){const url=new URL(location.href);url.searchParams.set('lang',en?'en':'ja');if(detailed)url.searchParams.set('mode','deep');else url.searchParams.delete('mode');if(picks.length)url.searchParams.set('picks',picks.map(m=>m.id).join(','));else url.searchParams.delete('picks');history.replaceState(null,'',url);}
-function reset(){picks=[];answers=[];step=0;updateUrl();render(true);}
 function render(focus=false){
-  document.documentElement.lang=en?'en':'ja';
-  document.title=say('今夜の映画診断','Tonight’s Movie Quiz')+' | HORAMI CINEMA';
-  document.querySelector('#title').textContent=say('今夜の映画診断','Tonight’s Movie Quiz');
-  document.querySelector('#home').href='index.html?lang='+(en?'en':'ja');
-  for(const a of document.querySelectorAll('#cinema-menu a[href]')){if(a.origin===location.origin){const u=new URL(a.href);u.searchParams.set('lang',en?'en':'ja');a.href=u;}}
-  panel.replaceChildren();
-  if(!loaded){panel.textContent=say('作品を読み込み中…','Loading reviews…');return;}
-  if(!movies.length){panel.append(button(say('再読み込み','Reload reviews'),()=>location.reload()));return;}
-  if(picks.length){results();}else{
-    const active=detailed?deepQuestions:questions;
-    const [jp,eng,options]=active[step];
-    panel.append(node('div',(step+1)+' / '+active.length,'progress'),node('h2',say(jp,eng)));
-    const choices=node('div',undefined,'choices');
-    for(const [value,j,e] of options)choices.append(button(say(j,e),()=>{
-      if(!answers.length)window.track?.('quiz_start');
-      answers[step]=value;
-      if(step===active.length-1){picks=(detailed?deepPicks:recommend)(movies,tags,answers);if(detailed)window.track?.('quiz_deep_complete');updateUrl();window.track?.('quiz_complete');}
-      else step++;
-      render(true);
-    }));
-    panel.append(choices);if(step===0)panel.append(modeButton());if(step>0)panel.append(button(say('← 戻る','← Back'),()=>{step--;render(true);},'back'));
-  }
-  if(focus){const h=panel.querySelector('h2');h.tabIndex=-1;h.focus();}
+ document.documentElement.lang=en?'en':'ja';M.localize();
+ document.body.dataset.stage=stage;
+ if(!loaded){panel.textContent=say('読み込み中…','Loading…');return}
+ if(!movies.length){panel.innerHTML='<button id="reload">'+say('再読み込み','Reload')+'</button>';return}
+ let html='';
+ if(stage==='start'){
+  html=`<h2 class="prompt">${say('どちらの診断にしますか？','Choose your reading')}</h2><div class="paths">`+
+   ['Quick','Deep'].map((k,i)=>`<button data-path="${k}"><span class="numeral">${i?'V':'III'}</span><b>${k.toUpperCase()} READING</b><small>${i?say('5問で年代や好みまでじっくり','5 questions · era & preferences'):say('3問で今の気分から','3 questions · follow your mood')}</small><span class="next">→</span></button>`).join('')+'</div>';
+ }else if(stage==='ask'){
+  const qs=detailed?deepQuestions:questions,[j,e,options]=qs[step];
+  const opts=options.filter(([v])=>v!=='story'||['beyond','any'].includes(answers[1]));
+  html=`<div class="facets"><div class="maker">${detailed?'DEEP':'QUICK'} READING　·　0${step+1} / 0${qs.length}</div>
+   <div class="prism">${qs.map((q,i)=>`<i class="${i<=step?'lit':''}"></i>`).join('')}</div>
+   <h2>${say(j,e)}</h2><div class="answers">${opts.map(([v,ja,eng])=>`<button data-answer="${v}" aria-pressed="${answers[step]===v}">${say(ja,eng)}</button>`).join('')}</div>
+   <button id="back">←　${say('戻る','Back')}</button></div>`;
+ }else{
+  html=`<h2>${picks.length?'YOUR CRYSTAL MATCH':say('この条件に合う作品はありません','No exact matches')}</h2>`+
+  (picks.length<3?`<p>${say('作品形式と怖さの条件に合う候補は'+picks.length+'件です。',picks.length+' matches for your format and scare level.')}</p>`:'')+
+  `<div class="actions">${answers.length?'<button id="edit">'+say('条件を変更','Edit answers')+'</button>':''}<button id="reset">${say('再診断','Start over')}</button></div>
+  ${issued.length?`<section class="primary-pass">${M.details(issued[0])}</section>`:''}
+  ${issued.length>1?`<h2>${say('もう少し、迷いたい夜に','More possibilities')}</h2><div class="alternates">${issued.slice(1).map(x=>M.details(x)).join('')}</div>`:''}`;
+ }
+ panel.innerHTML=html;
+ if(focus){const h=panel.querySelector('h2');h.tabIndex=-1;h.focus({preventScroll:true});if(h.getBoundingClientRect().top<100||h.getBoundingClientRect().top>innerHeight*.65)panel.scrollIntoView({block:'start'})}
 }
-function results(){
-  prepareMovieStory(picks,en,"quiz");
-  panel.append(node('h2',say('今夜の候補はこちら','Your picks for tonight')));
-  if(detailed && answers.length){
-    panel.append(node('p',say('怖さ・作品タイプ・年代・題材の順に近い3本を選びました。','Three closest matches, prioritizing scare level, format, era, then subject.')));
-  }
-  if(answers.length&&picks.some(m=>!matchesScare(m,answers[1])||(answers[0]!=='any'&&m.format!==answers[0])))
-    panel.append(node('p',say('候補が少ないため、近い条件の作品も含めました。','A few near matches are included to round out your picks.')));
-  for(const m of picks){
-    const a=node('a',undefined,'pick');a.href='reviews/'+encodeURIComponent(m.id)+(en?'-en':'')+'.html';a.dataset.track='quiz-review/'+m.id;
-    const art=node('span');if(/^(?:\.\/)?posters\/|^https:\/\//.test(m.posterUrl||'')){const img=node('img');img.alt='';img.src=m.posterUrl;art.append(img);}
-    const copy=node('span');copy.append(node('strong',(en?m.en:m.jp)+' ↗'),node('small',say('おすすめ度 ','Rating ')+(m.rating==null?'—':m.rating+'/5')+' · '+(m.rating_category==='horror'?say('ホラー度 ','Scare ')+m.scare:say('ストーリー度 ','Story ')+m.story)+'/5'),node('small',en?m.hookEn:m.hook));a.append(art,copy);panel.append(a);
-  }
-  const actions=node('div',undefined,'actions'), status=node('p');status.setAttribute('role','status');
-  actions.append(node('p',say('この３本、友達ならどれを選ぶ？','Which of your three would a friend pick?')));
-  actions.append(button(say('ストーリーズでシェア ↗','Share story card ↗'),()=>{
-    window.track?.('quiz-share/story');openMovieStory(picks,en,'quiz');
-  }));
-  actions.append(button(say('もう一度診断','Try again'),reset));actions.append(modeButton());panel.append(actions,status);
-}
+panel.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.id==='reload')return location.reload();
+ if(b.dataset.path){
+  detailed=b.dataset.path==='Deep';stage='ask';track('quiz_start');track('quiz_mode/'+(detailed?'deep':'quick'));
+ }else if(b.dataset.answer){
+  answers[step]=b.dataset.answer;
+  if(step+1===(detailed?5:3)){
+   stage='result';choose();track('quiz_complete');if(detailed)track('quiz_deep_complete');
+  }else step++;
+ }else if(b.id==='back'&&step>0)step--;
+ else if(b.id==='edit'){step=0;picks=[];stage='ask'}
+ else if(['back','reset'].includes(b.id)){answers=[];picks=[];step=0;stage='start';detailed=false}
+ else return;
+ url();render(true);
+});
+$('#language').onclick=()=>{en=!en;url();render()};
 render();
-async function json(path){const r=await fetch(path);if(!r.ok)throw Error();return r.json();}
-Promise.all([json('data/reviews.json?v=quality407'),json('data/discovery.json').catch(()=>({}))]).then(([rows,metadata])=>{
-  movies=rows;tags=metadata;
-  const ids=(params.get('picks')||'').split(',');if(ids.length===3&&new Set(ids).size===3){const saved=ids.map(id=>movies.find(m=>m.id===id));if(saved.every(Boolean))picks=saved;}
-}).catch(()=>{}).finally(()=>{loaded=true;render();});
+M.load().then(rows=>{
+ movies=rows;tags=M.discovery;
+ const ids=(params.get('picks')||'').split(',');
+ if(ids.length<=3&&new Set(ids).size===ids.length&&ids.every(id=>M.sources.review.has(id))){
+  picks=ids.map(id=>M.sources.review.get(id));issued=picks.map((m,i)=>M.issue('destiny',m.id,{first:!i}));stage='result';
+ }
+}).catch(()=>{}).finally(()=>{loaded=true;render()});
+})();

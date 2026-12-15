@@ -54,6 +54,7 @@ function years(){
  return [...new Set([today('JP').slice(0,4),cursor.slice(0,4),...rows.flatMap(n=>n.releases.map(r=>r.date?.slice(0,4)).filter(Boolean))])].sort();
 }
 function labels(){
+ $('#ticket-link').href='tickets.html?lang='+t('ja','en');
  document.documentElement.lang=en?'en':'ja';
  document.title=t('新作映画・ドラマ公開カレンダー','New Films & Series Calendar')+' | CRYSTAL PREMIERE · HORAMI CINEMA';
  document.querySelectorAll('[data-ja]').forEach(e=>e.textContent=e.dataset[en?'en':'ja']);
@@ -242,6 +243,7 @@ $('#prem').addEventListener('click',e=>{
    on?saved.delete(d.save):saved.add(d.save);
    alert(t('ブラウザに保存できませんでした。','Browser storage is unavailable.'));return;
   }
+  if(on)window.Maison?.premiere(d.save,value('region'));
   track(on?'save':'remove',d.save);
   const from=b.closest('dialog')?'#details':b.closest('#spot')?'#spot':'#listing';
   redrawSaved();
@@ -297,6 +299,14 @@ function tick(){
 }
 fetch('data/news.json',{cache:'no-cache'}).then(r=>r.json()).then(data=>{
  rows=data.filter(n=>n.published).map(adaptNews);
- tick();setInterval(tick,60000);
+ tick();
+ const linked=rows.find(n=>n.id===params.get('work'));
+ if(linked){
+  lane=group(linked);render();
+  dialogItem=linked;opener=$('#saved');
+  $('#detail-body').innerHTML=feature(dialogItem,null,true);
+  $('#details').showModal();
+ }
+ setInterval(tick,60000);
 }).catch(()=>{$('#notice').textContent=t('新作情報を読み込めませんでした。再読み込みしてください。','Please reload to try again.')});
 })();

@@ -1,3 +1,10 @@
+// Shared by the static review pages and the interactive collections.
+if (!window.HoramiPosters && !document.querySelector('script[src$="poster-cdn.js"]')) {
+  const posters = document.createElement('script');
+  posters.src = new URL('poster-cdn.js', document.currentScript.src).href;
+  document.head.append(posters);
+}
+
 (()=>{
   const key='horami_cinema.watchlist.v1',en=document.documentElement.lang==='en';
   const buttons=document.querySelectorAll('[data-save]');
@@ -20,10 +27,3 @@
   if(!footer){footer=document.createElement('footer');footer.className='quiet-footer';document.body.append(footer);}
   footer.append(' · ',link.cloneNode(true));
 })();
-
-// Shared by the static review pages and the interactive collections.
-if (!window.HoramiPosters && !document.querySelector('script[src$="poster-cdn.js"]')) {
-  const posters = document.createElement('script');
-  posters.src = new URL('poster-cdn.js', document.currentScript.src).href;
-  document.head.append(posters);
-}

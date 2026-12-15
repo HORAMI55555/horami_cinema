@@ -1,10 +1,45 @@
-*{box-sizing:border-box}body{margin:0;min-height:100vh;color:#163e45;background:#dbf6f3 url('assets/crystal-ribbons.png') center top/cover fixed;font:1rem/1.6 Georgia,'Hiragino Mincho ProN',serif}
-main{width:min(92%,760px);margin:auto}a{color:inherit}h1{text-align:center;font-size:clamp(2rem,6vw,3.1rem);font-weight:500;margin:1em 0 .65em}
-section{background:rgba(247,255,254,.91);border:1px solid white;box-shadow:0 12px 45px #26757d22;padding:clamp(20px,5vw,42px);border-radius:22px;margin-bottom:2rem}h2{line-height:1.35;margin:.25em 0 .8em}main button,main .action{font:inherit;color:inherit;background:#fff;border:1px solid #98c5c7;border-radius:24px;padding:.55rem 1rem;cursor:pointer}button:hover,.action:hover{background:#e2f7f4}button:focus-visible,a:focus-visible{outline:3px solid #007578;outline-offset:3px}.choices{display:grid;gap:.6em}.back{margin-top:1em}.pick{display:grid;grid-template-columns:80px 1fr;gap:1rem;align-items:center;border-top:1px solid #c7dcdb;padding:12px 0;text-decoration:none}.pick img{width:80px;height:80px;object-fit:cover;border-radius:12px}.pick strong,.pick small{display:block}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.action{text-decoration:none}.progress{color:#36676a;font-size:.9em}
-body{color:#23575f}h1,h2{color:#205760;font-weight:500}
-#panel{background:linear-gradient(125deg,#f3fffc99,#cdecf19c 62%,#e8def295);backdrop-filter:blur(7px);box-shadow:inset 0 1px 3px white,0 12px 35px #4f859522}
-main button,main .action{color:#205760;border:1px solid #ffffffdc;background:linear-gradient(145deg,#ffffffe0,#def7f2ac 62%,#e6e3f5ad);box-shadow:inset 0 1px 3px white,0 2px 8px #58869223}
-.choices button{border-radius:14px;text-align:start;padding:.65em 1.15em}
-.progress{letter-spacing:.15em;color:#386975}
-
-body{padding:10px 2% 0}.site-header .brand{color:var(--ink)}
+.m-quiz .maison-sky{background:radial-gradient(ellipse at center 39%,#fffff9 3%,#f8ffff70 31%,transparent 61%),radial-gradient(ellipse at 12% 45%,#c4bef1,transparent 52%),linear-gradient(156deg,#8edbdc,#daffff 51%,#c9b7ec 74%,#96dcde)}
+.m-quiz .maison-sky:after{background:radial-gradient(ellipse at 50% 10%,transparent 55%,#fff9 56%,#fafaff6b 57%,transparent 59%),radial-gradient(ellipse at 50% 8%,transparent 62%,#f3dcf59c 63%,#fff9 63.5%,transparent 68%);transform:none}
+#oracle{display:grid;place-items:center;margin:28px 0 16px}
+.astrolabe{position:relative;width:min(54vw,26vh,271px);aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 1px #ffffffa6,0 0 0 7px #fff3,0 0 0 8px #ffffff87,0 0 80px white}
+.astrolabe:before,.astrolabe:after{content:'✦';display:grid;align-items:center;text-align:left;position:absolute;inset:22% -15%;border:1px solid #ffffffdc;border-radius:100%;transform:rotate(-19deg);color:white;font:30px Georgia;text-shadow:0 0 12px #307fa4}
+.astrolabe:after{transform:rotate(25deg);text-align:right;font-size:22px;z-index:1;border-top-color:transparent}
+.crystal{position:absolute;inset:7%;border-radius:50%;background:radial-gradient(ellipse 38% 17% at 32% 12%,white,transparent 78%),radial-gradient(circle at 53% 41%,#ffffffc7 12%,transparent 55%),radial-gradient(ellipse at 45% 46%,transparent 44%,#fff6 55%,#acb0e8 63%,#f5fdff 68%,#69c6d9 73%),conic-gradient(from 55deg,#9ae2e7,#d7b7f8,#b5f5fa,#fbf9de,#d4ccff,#78cad7,#9ae2e7);box-shadow:inset 7px 8px 10px #fff9,inset -9px -12px 13px #7562bf3d,0 16px 25px #635da53d,0 0 0 2px #fff}
+.crystal svg{width:100%;animation:orbit 32s linear infinite;filter:drop-shadow(0 0 5px white)}
+.vault{position:absolute;bottom:1%;left:23%;right:23%;height:8%;border-radius:50%;background:linear-gradient(90deg,#577381,#fff,#96afc6,#fff 45%,#748fa6,#fff7da,#8ea8ac);border:1px solid white;box-shadow:0 3px 0 #8397b0,0 5px 0 #fff,0 14px 12px #47517e42}
+@keyframes orbit{to{transform:rotate(360deg)}}
+#reading,#drawn{scroll-margin-top:95px}
+.m-quiz .prompt{font-size:17px;margin:21px auto 14px}
+.paths,.alternates{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:780px;margin:auto}
+.salon .paths button{display:grid;border-radius:22px;gap:6px;padding:19px 12px;box-shadow:var(--float);background:linear-gradient(135deg,#ffffffeb,#c3f2f0a8 75%,#ffffffec)}
+.salon .paths button+button{background:linear-gradient(135deg,#ffffffed,#dcd7f5b8 75%,#ffffffdf)}
+.paths .numeral{font:italic 26px Georgia;color:#477977}
+.paths b{font:500 clamp(15px,3.7vw,24px) var(--type);letter-spacing:.055em}
+.paths small{font-size:13px}
+.paths .next{font-size:18px}
+.m-quiz[data-stage="ask"] .astrolabe{width:min(29vw,15vh,155px)}
+.m-quiz[data-stage="result"] #oracle{display:none}
+.facets{max-width:725px;margin:25px auto 12px;padding:23px;border:var(--hair);background:var(--glaze);box-shadow:var(--float);border-radius:26px;animation:readIn .4s ease-out}
+.prism,.answers{display:flex;justify-content:center;gap:11px;flex-wrap:wrap}
+.prism{margin:16px auto}
+.prism i{height:6px;width:13%;transform:skew(-35deg);background:#aecbda66}
+.prism .lit{background:linear-gradient(120deg,#1d7c86,#78e4da,#686fa1)}
+.answers button{min-width:44%}
+.salon #back{background:none;border:0;box-shadow:none;margin-top:10px}
+.alternates{max-width:1100px}
+@keyframes readIn{from{opacity:.3;transform:translateY(8px)}}
+@media(max-width:760px){
+ .paths{gap:9px}
+ .paths b{letter-spacing:0}
+ .paths small{font-size:11px}
+ .salon .paths button{padding:15px 4px}
+ .facets{padding:18px 10px}
+ .answers{gap:8px}
+ .answers button{flex:1 1 130px;font-size:13px}
+ .alternates{grid-template-columns:100%}
+}
+.crystal:before,.crystal:after{content:'';position:absolute;inset:22% 4%;border-radius:50%;transform:rotate(-33deg);box-shadow:inset 0 4px 7px #fff,inset 0 9px 11px #85bedb9e,0 2px 4px #faf1c4}
+.crystal:after{transform:rotate(41deg);inset:14% 9%;box-shadow:inset 0 -5px 9px #e5bcf8ac,0 3px 4px #fff9}
+.crystal svg{filter:drop-shadow(0 0 3px #767ebb)}
+.m-quiz .astrolabe{background:radial-gradient(circle at 26% 9%,white 1%,transparent 4%),radial-gradient(circle at 79% 89%,white 1%,transparent 5%);box-shadow:0 0 0 1px white,0 0 0 7px #faf8ff44,0 0 0 8px #fff9,0 0 0 17px #ffffff25,0 0 64px 17px #fefbff}
+.m-quiz .crystal{outline:1px solid #fffc;outline-offset:3px}

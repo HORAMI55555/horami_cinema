@@ -94,6 +94,11 @@ async function openMovieStory(movies,en,kind){
   if(document.querySelector('#story-sheet'))return;
   const t=(ja,english)=>en?english:ja;
   const entry=prepareMovieStory(movies,en,kind);
+  return showStoryImage(entry,en,kind);
+}
+async function showStoryImage(entry,en,kind){
+  if(document.querySelector('#story-sheet'))return;
+  const t=(ja,english)=>en?english:ja;
   if(entry.file && navigator.canShare?.({files:[entry.file]})){
     try{await navigator.share({files:[entry.file]});window.track?.('story-handoff/'+kind);return;}
     catch(error){if(error.name==='AbortError')return;}

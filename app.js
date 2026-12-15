@@ -125,6 +125,7 @@ $('#reset-filters').onclick=()=>{
   limit=pageSize;renderCards();$('#filters-toggle').focus();
 };
 function paintWatchFilter() {
+  $('#my-tickets').href = 'tickets.html?lang='+lang;
   const button = $('#watch-filter');
   const premieres = $('#premiere-watch');
   if (premieres) {
