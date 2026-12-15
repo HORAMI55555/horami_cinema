@@ -6,7 +6,8 @@ const get=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fal
 const save=(key,val)=>{try{localStorage.setItem(key,JSON.stringify(val));return true}catch{return false}};
 const key='horami_cinema.premieres.v1',viewKey=key+'.view';
 const params=new URLSearchParams(location.search);
-let opener;
+let opener,lane='horror';
+const group=n=>['horror','thriller'].includes(n.genre)?n.genre:'beyond';
 let en=params.get('lang')==='en',rows=[],spot=0,calendar=params.get('saved')!=='1'&&get(viewKey,'grid')==='calendar',only=params.get('saved')==='1',selected='',dialogItem;
 const saved=new Set(get(key,[])),t=(ja,english)=>en?english:ja;
 const title=n=>t(n.titleJa,n.titleEn);
@@ -39,7 +40,7 @@ function date(r){
  if(!r.date||r.status==='postponed')return t('日程未定','TBA');
  return en?new Intl.DateTimeFormat('en-GB',{year:'numeric',month:r.date.length>=7?'short':undefined,day:r.date.length===10?'numeric':undefined,timeZone:'UTC'}).format(new Date(r.date)):r.date.replaceAll('-','.');
 }
-const stamp=r=>esc(date(r)+' · '+reg(r)+' · '+mode(r));
+const stamp=r=>esc(reg(r)+' · '+date(r)+' · '+mode(r));
 const pickers=['year','month','region','genre','kind','sort'];
 const value=id=>$('#'+id).value;
 const pad=n=>String(n).padStart(2,'0');
@@ -68,7 +69,7 @@ function labels(){
  options('year',[['','すべての年','All years'],...years().map(y=>[y,y+'年',y])]);
  options('month',[['','全月','All months'],...Array.from({length:12},(_,i)=>[pad(i+1),i+1+'月','Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ')[i]])]);
  options('region',[['','全地域','All regions'],['JP','日本公開','Japan'],['abroad','海外公開','Outside Japan']]);
- options('genre',[['','すべての作品','All titles'],['horror','ホラー・スリラー','Horror & thriller'],['general','その他の映画','Other films'],['series','ドラマ・シリーズ','Series']]);
+ options('genre',[['','映画・シリーズ','All titles'],['film','映画','Films'],['series','ドラマ・シリーズ','Series']]);
  options('kind',[['','劇場・配信','All formats'],['cinema','劇場公開','Cinema'],['streaming','配信作品','Streaming']]);
  options('sort',[['asc','公開日が早い順','Earliest first'],['desc','公開日が遅い順','Latest first']]);
  $('#gallery').textContent=t('ギャラリー','Gallery');
@@ -100,12 +101,26 @@ function illustration(n){
 }
 let artNumber=0;
 function art(n){
- return `<span class="art">${n.imageUrl?`<img loading="lazy" src="${esc(n.imageUrl)}" alt="${esc(title(n))}">`:illustration(n)}</span>`;
+ const thumb=n.imageType==='trailer';
+ const image='<img loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="'+esc(n.imageUrl)+'" alt="'+esc(title(n))+'">';
+ if(thumb&&n.trailerUrl.startsWith('https://'))return `<span class="art frame">${illustration(n)}<a class="clip" href="${esc(n.trailerUrl)}" target="_blank" rel="noopener noreferrer" data-track="premiere/trailer/${esc(n.id)}/${en?'en':'ja'}" aria-label="${esc(title(n))} · YouTube">${image}<small>▶ YouTube · ${t('予告編','Trailer')}</small></a></span>`;
+ return `<span class="art">${n.imageUrl?image:illustration(n)}</span>`;
+}
+function cover(n){
+ const label=esc(title(n));
+ const alt=illustrationLabel(n);
+ return (n.imageType==='trailer'?art(n):`<button class="open" data-open="${esc(n.id)}" aria-label="${label}">${art(n)}</button>`)+alt;
+}
+function illustrationLabel(n){
+ return !n.imageUrl?`<small class="credit">${t('HORAMI オリジナル表紙','HORAMI original cover')}</small>`:'';
 }
 document.addEventListener('error',e=>{
  if(!e.target.matches?.('.art img'))return;
  const n=rows.find(w=>w.id===e.target.closest('[data-work]').dataset.work);
- if(n)e.target.parentElement.innerHTML=illustration(n);
+ const box=e.target.closest('.art');
+ box.classList.remove('frame');
+ box.innerHTML=illustration(n);
+ box.insertAdjacentHTML('afterend',illustrationLabel({...n,imageUrl:''}));
 },true);
 function bookmark(n,icon=false){
  const has=saved.has(n.id),label=has?t('保存済み','Saved'):t('観たい','Save');
@@ -117,7 +132,7 @@ function link(url,label,action,id){
 function feature(n,r,full=false){
  const more=full&&n.sourceUrl&&!n.releases.some(e=>e.sourceUrl===n.sourceUrl)?link(n.sourceUrl,t('作品サイト','Title page'),'source',n.id):'';
  const review=n.reviewId?`<a href="reviews/${encodeURIComponent(n.reviewId)}${en?'-en':''}.html">${t('レビュー','Review')} ↗</a>`:'';
- return `<article data-work="${esc(n.id)}" class="jewel">${full?art(n):`<button class="open" data-open="${esc(n.id)}" aria-label="${esc(title(n))}">${art(n)}</button>`}
+ return `<article data-work="${esc(n.id)}" class="jewel"><div class="cover">${full?art(n)+illustrationLabel(n):cover(n)}</div>
  <div class="copy"><div class="over">${full?t('作品情報','Release details'):'✧　Crystal Spotlight'}</div>
  <h2 ${full?'id="work-title"':''}>${esc(title(n))}</h2>
  ${(full?n.releases:[r]).map(e=>`<div class="info">${stamp(e)} <b>${countdown(e)}</b> ${full?link(e.sourceUrl,e.status==='reported'?t('報道','Report'):t('公式情報','Official site'),'source',n.id):''}</div>`).join('')}
@@ -125,15 +140,15 @@ function feature(n,r,full=false){
  <div class="act">${bookmark(n)}${link(n.trailerUrl,t('予告編','Trailer'),'trailer',n.id)}${full?'':link(r.sourceUrl,r.status==='reported'?t('報道','Report'):t('公式情報','Official site'),'source',n.id)}${more}${review}</div>
  ${full?'<small>'+t('情報確認日 ','Checked ')+esc(n.updatedAt)+'</small>':''}</div></article>`;
 }
-function showSpot(){
- const picks=rows.filter(n=>n.featured&&n.releases.some(r=>!past(r))).slice(0,3);
+function showSpot(items){
+ const picks=items.slice().sort((a,b)=>Number(b.n.featured)-Number(a.n.featured)).slice(0,3);
  const n=picks[spot%picks.length];
  $('#spot').hidden=!n;
  if(!n){$('#spot').replaceChildren();return;}
- $('#spot').innerHTML=feature(n,n.releases.find(r=>!past(r)))+(picks.length>1?'<div class="dots">'+picks.map((w,i)=>`<button data-dot="${i}" aria-pressed="${w===n}" aria-label="${esc(title(w))}">0${i+1}</button>`).join('')+'</div>':'');
+ $('#spot').innerHTML=feature(n.n,n.events[0])+(picks.length>1?'<div class="dots">'+picks.map((w,i)=>`<button data-dot="${i}" aria-pressed="${w===n}" aria-label="${esc(title(w.n))}">0${i+1}</button>`).join('')+'</div>':'');
 }
 function grid(list){
- return '<div class="shelf">'+list.map(({n,events})=>`<article class="tile" data-work="${esc(n.id)}"><button class="open" data-open="${esc(n.id)}">${art(n)}
+ return '<div class="shelf">'+list.map(({n,events})=>`<article class="tile" data-work="${esc(n.id)}">${cover(n)}<button class="open caption" data-open="${esc(n.id)}">
  <strong>${esc(title(n))}</strong>${events.map(r=>`<span class="when">${stamp(r)}</span><span class="clock">${countdown(r)}</span>`).join('')}</button>${bookmark(n,true)}</article>`).join('')+'</div>';
 }
 function cal(list){
@@ -154,18 +169,29 @@ function render(){
  const q=value('query').normalize('NFKC').trim().toLowerCase();
  const filtered=[];
  for(const n of rows){
-  const horror=['horror','thriller'].includes(n.genre);
-  if(only&&!saved.has(n.id)||q&&!(n.titleJa+' '+n.titleEn).normalize('NFKC').toLowerCase().includes(q))continue;
-  if(genre==='series'&&n.format!=='series'||genre==='horror'&&!horror||genre==='general'&&(horror||n.format==='series'))continue;
-  const events=n.releases.filter(r=>(!region||(region==='JP'?r.region==='JP':!['JP','ZZ'].includes(r.region)))&&(!kind||kind===r.type)&&(!year||r.date?.startsWith(year))&&(!month||r.date?.slice(5,7)===month));
+  if(only?!saved.has(n.id):group(n)!==lane)continue;
+  if(q&&!(n.titleJa+' '+n.titleEn).normalize('NFKC').toLowerCase().includes(q))continue;
+  if(genre&&genre!==n.format)continue;
+  const events=n.releases.filter(r=>(!region||(region==='JP'?r.region==='JP':!['JP','ZZ'].includes(r.region)))&&(!kind||kind===r.type)&&
+    (!timed(r)||(!year||r.date.startsWith(year))&&(!month||r.date.slice(5,7)===month)));
   if(events.length)filtered.push({n,events});
  }
  const subset=pred=>filtered.map(({n,events})=>({n,events:events.filter(pred).sort((a,b)=>(a.date||'z').localeCompare(b.date||'z'))})).filter(x=>x.events.length).sort((a,b)=>(value('sort')==='desc'?-1:1)*(a.events[0].date||'z').localeCompare(b.events[0].date||'z'));
  const section=(heading,items)=>items.length?'<h2>'+heading+'</h2>'+grid(items):'';
  const active=calendar?subset(r=>timed(r)&&(selected?r.date===selected:r.date.startsWith(cursor))):subset(r=>timed(r)&&!past(r));
- const pending=subset(r=>!selected&&!timed(r)&&(!calendar||r.date&&r.date.length>=7&&cursor.startsWith(r.date.slice(0,7)))),recent=subset(r=>past(r)&&days(r)>=-30),older=subset(r=>past(r)&&days(r)<-30);
+ const pending=subset(r=>!timed(r)),recent=calendar?[]:subset(r=>past(r)&&days(r)>=-30),older=calendar?[]:subset(r=>past(r)&&days(r)<-30);
+ const seen=new Map();
+ for(const section of [active,recent,older,pending]){
+  for(let i=0;i<section.length;){
+   const item=section[i],existing=seen.get(item.n.id);
+   if(existing){existing.events.push(...item.events);section.splice(i,1)}
+   else{seen.set(item.n.id,item);i++}
+  }
+ }
+ showSpot(active.filter(x=>!past(x.events[0])));
+ document.querySelectorAll('[data-lane]').forEach(b=>b.setAttribute('aria-pressed',!only&&b.dataset.lane===lane));
  $('#season').textContent=(calendar?cursor.slice(0,4):year)||[...new Set(rows.flatMap(n=>n.releases.map(r=>r.date?.slice(0,4)).filter(Boolean)))].sort().join(' · ');
- $('#saved').textContent='♡ '+t('保存済み','Saved')+' '+saved.size;
+ $('#saved').textContent='♡ '+t('全ジャンル保存済み','All saved')+' '+saved.size;
  $('#saved').setAttribute('aria-pressed',only);
  $('#gallery').setAttribute('aria-pressed',!calendar);
  $('#calendar').setAttribute('aria-pressed',calendar);
@@ -174,16 +200,16 @@ function render(){
  $('#total').textContent=t(count+'作品',count+(count===1?' title':' titles'));
  $('#listing').innerHTML=(calendar?cal(filtered):'')+section(calendar?selected||cursor:'Release Gallery',active)+
  (!filtered.length||calendar&&!active.length&&!pending.length?'<p class="no-match">'+t('該当する公開予定はありません。','No matching releases.')+'</p>':'')+
- section(t('日程未確定 · 続報待ち','Date to Be Announced'),pending)+
+ section(t('続報待ち · 全期間','To be confirmed · All dates'),pending)+
  (calendar?'':section('Just Released',recent)+(older.length?'<details '+(only||q||year||month?'open':'')+'><summary>'+t('公開済みアーカイブ','Release archive')+' ('+older.length+')</summary>'+grid(older)+'</details>':''));
 }
 function refresh(){
- labels();showSpot();render();
+ labels();render();
 }
 function focusAgain(selector){$(selector)?.focus({preventScroll:true})}
 function redrawSaved(){
  const scroll=$('#details').scrollTop;
- showSpot();render();
+ render();
  if($('#details').open){
   $('#detail-body').innerHTML=feature(dialogItem,null,true);
   $('#details').scrollTop=scroll;
@@ -203,11 +229,12 @@ for(const id of pickers)$('#'+id).onchange=()=>{
  selected='';
  if(id==='year'&&calendar&&!value('month')&&value('year'))cursor=value('year')+'-'+(value('year')===today('JP').slice(0,4)?monthNow().slice(5):'01');
  if(['year','month'].includes(id))synchronizeMonth();
- track(id,value(id)||'all');render();
+ spot=0;track(id,value(id)||'all');render();
 };
 $('#prem').addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  const d=b.dataset;
+ if(d.lane){lane=d.lane;only=false;selected='';spot=0;track('category',lane);render();return}
  if(d.save){
   const on=!saved.has(d.save);
   on?saved.add(d.save):saved.delete(d.save);
@@ -227,7 +254,7 @@ $('#prem').addEventListener('click',e=>{
   $('#detail-body').innerHTML=feature(dialogItem,null,true);
   $('#details').showModal();$('#details').scrollTop=0;track('open',d.open);return;
  }
- if(d.dot!==undefined){spot=+d.dot;showSpot();focusAgain('[data-dot="'+spot+'"]');track('spot',spot+1);return}
+ if(d.dot!==undefined){spot=+d.dot;render();focusAgain('[data-dot="'+spot+'"]');track('spot',spot+1);return}
  if(d.step){
   const [y,m]=cursor.split('-').map(Number);
   cursor=new Date(Date.UTC(y,m-1+Number(d.step),1)).toISOString().slice(0,7);
@@ -237,13 +264,15 @@ $('#prem').addEventListener('click',e=>{
  else switch(b.id){
   case 'exit':$('#details').close();return;
   case 'extra':$('#fine').hidden=!$('#fine').hidden;b.setAttribute('aria-expanded',!$('#fine').hidden);break;
-  case 'saved':only=!only;selected='';if(only&&calendar){calendar=false;$('#year').value=$('#month').value=''}break;
+  case 'saved':only=!only;selected='';spot=0;
+   if(only){calendar=false;pickers.forEach(id=>$('#'+id).selectedIndex=0);$('#query').value=''}
+   track('saved',only?'all':'off');break;
   case 'calendar':case 'gallery':
    calendar=b.id==='calendar';selected='';
    if(calendar&&value('year')&&!value('month')&&value('year')!==cursor.slice(0,4))cursor=value('year')+'-01';
    synchronizeMonth();
    save(viewKey,b.id);track('view',b.id);break;
-  case 'reset':
+  case 'reset':lane='horror';spot=0;calendar=false;save(viewKey,'gallery');
    pickers.forEach(id=>$('#'+id).selectedIndex=0);
    $('#query').value='';only=false;selected='';cursor=monthNow();break;
   default:return;

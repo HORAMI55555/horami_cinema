@@ -1,6 +1,7 @@
 'use strict';
 function adaptNews(item){
  const n={...item};
+ n.imageType ||= n.imageUrl?'legacy':'editorial';
  n.format ||= n.category==='series'?'series':'film';
  n.genre ||= n.category==='horror'?'horror':'general';
  n.releaseType ||= 'cinema';

@@ -23,7 +23,7 @@
     "imageSource": "https://tohotowa.co.jp/news/2026/09/othermommy_01",
     "imageBasis": "Existing HORAMI artwork • retained in place",
     "reviewId": null,
-    "trailerUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=9-XrMlmNNY8",
     "releases": [
       {
         "region": "JP",
@@ -34,7 +34,10 @@
         "status": "released",
         "checkedAt": "2026-12-15"
       }
-    ]
+    ],
+    "trailerTitle": "映画『アザー・マミー』60秒予告映像＜11月20日（金）全国公開！＞",
+    "trailerChannel": "ユニバーサル・ピクチャーズ公式",
+    "imageType": "legacy"
   },
   {
     "id": "kyoto-o-2026",
@@ -71,7 +74,8 @@
         "status": "announced",
         "checkedAt": "2026-12-15"
       }
-    ]
+    ],
+    "imageType": "legacy"
   },
   {
     "id": "noroi-sumaho-2026",
@@ -97,7 +101,7 @@
     "imageSource": "https://movies.shochiku.co.jp/noroi-sumaho/",
     "imageBasis": "Existing HORAMI artwork • retained in place",
     "reviewId": null,
-    "trailerUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=CxuJF4y1j2w",
     "releases": [
       {
         "region": "JP",
@@ -108,7 +112,10 @@
         "status": "released",
         "checkedAt": "2026-12-15"
       }
-    ]
+    ],
+    "trailerTitle": "映画『呪いのスマホ』予告／𝟣𝟣.𝟣𝟥 (金)公開",
+    "trailerChannel": "松竹チャンネル/SHOCHIKUch",
+    "imageType": "legacy"
   },
   {
     "id": "the-body-2026",
@@ -135,7 +142,7 @@
     "imageSource": "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news",
     "imageBasis": "Existing HORAMI artwork • retained in place",
     "reviewId": null,
-    "trailerUrl": "",
+    "trailerUrl": "https://www.youtube.com/watch?v=wl7uj7n7DoY",
     "releases": [
       {
         "region": "US",
@@ -146,7 +153,10 @@
         "status": "released",
         "checkedAt": "2026-12-15"
       }
-    ]
+    ],
+    "trailerTitle": "The Body | Official Trailer | Netflix",
+    "trailerChannel": "Netflix",
+    "imageType": "keyArt"
   },
   {
     "id": "werwulf-2026",
@@ -183,7 +193,8 @@
         "status": "announced",
         "checkedAt": "2026-12-15"
       }
-    ]
+    ],
+    "imageType": "legacy"
   },
   {
     "id": "avengers-doomsday",
@@ -214,13 +225,14 @@
       }
     ],
     "updatedAt": "2026-12-15",
-    "featured": false,
+    "featured": true,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=U3i67MLyVG4",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/U3i67MLyVG4/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=U3i67MLyVG4",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "angry-birds-3",
@@ -244,7 +256,7 @@
         "region": "US",
         "date": "2026-12-23",
         "precision": "day",
-        "sourceUrl": "https://www.paramountpictures.com/",
+        "sourceUrl": "https://www.youtube.com/watch?v=a9DB_aUMzME",
         "type": "cinema",
         "status": "announced",
         "checkedAt": "2026-12-15"
@@ -253,11 +265,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+    "imageUrl": "https://i.ytimg.com/vi/a9DB_aUMzME/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=a9DB_aUMzME",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "The Angry Birds Movie 3 | Official Trailer (2026 Movie)",
+    "trailerChannel": "Paramount Pictures",
+    "imageType": "trailer"
   },
   {
     "id": "harry-potter-hbo",
@@ -288,13 +303,16 @@
       }
     ],
     "updatedAt": "2026-12-15",
-    "featured": false,
+    "featured": true,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
+    "imageUrl": "https://i.ytimg.com/vi/5wUzpKCAD6k/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "Harry Potter and the Philosopher’s Stone | Official Final Trailer | HBO Max",
+    "trailerChannel": "HBO Max",
+    "imageType": "trailer"
   },
   {
     "id": "sukiyaki",
@@ -318,7 +336,7 @@
         "region": "JP",
         "date": "2026-12-25",
         "precision": "day",
-        "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+        "sourceUrl": "https://www.youtube.com/watch?v=4FNDtxCaA8U",
         "type": "cinema",
         "status": "announced",
         "checkedAt": "2026-12-15"
@@ -327,11 +345,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=4FNDtxCaA8U",
+    "imageUrl": "https://i.ytimg.com/vi/4FNDtxCaA8U/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=4FNDtxCaA8U",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "【予告】映画「SUKIYAKI 上を向いて歩こう」＜12月25日(金)公開＞",
+    "trailerChannel": "東宝MOVIEチャンネル",
+    "imageType": "trailer"
   },
   {
     "id": "wanted-man",
@@ -371,13 +392,14 @@
       }
     ],
     "updatedAt": "2026-12-15",
-    "featured": false,
+    "featured": true,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=70C764ig6I8",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/70C764ig6I8/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=70C764ig6I8",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "poser",
@@ -411,10 +433,11 @@
     "featured": false,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=AKnmFr9_ExA",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/AKnmFr9_ExA/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=AKnmFr9_ExA",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "kujo",
@@ -448,10 +471,11 @@
     "featured": false,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=cTisUYp6xaI",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/cTisUYp6xaI/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=cTisUYp6xaI",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "river",
@@ -485,10 +509,11 @@
     "featured": true,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=ox8lEnsxDag",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/ox8lEnsxDag/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=ox8lEnsxDag",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "children-blood",
@@ -522,10 +547,11 @@
     "featured": false,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=a20LtkPALYM",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/a20LtkPALYM/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=a20LtkPALYM",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "tora",
@@ -549,7 +575,7 @@
         "region": "JP",
         "date": "2027-01-15",
         "precision": "day",
-        "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+        "sourceUrl": "https://www.youtube.com/watch?v=Pp1G7EW5UXU",
         "type": "cinema",
         "status": "announced",
         "checkedAt": "2026-12-15"
@@ -558,11 +584,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=Pp1G7EW5UXU",
+    "imageUrl": "https://i.ytimg.com/vi/Pp1G7EW5UXU/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=Pp1G7EW5UXU",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "劇場版「虎に翼」予告①【2027年1月15日(金)公開】",
+    "trailerChannel": "東宝MOVIEチャンネル",
+    "imageType": "trailer"
   },
   {
     "id": "blue-eye-2",
@@ -605,10 +634,11 @@
     "featured": false,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=VcBVT6Stxkg",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/VcBVT6Stxkg/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=VcBVT6Stxkg",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "neuromancer",
@@ -618,7 +648,7 @@
     "categories": [
       "series"
     ],
-    "genre": "thriller",
+    "genre": "scifi",
     "format": "series",
     "bodyJa": "ハッカーのケイスと相棒モリイが企業スパイの世界へ。ウィリアム・ギブスン原作。",
     "bodyEn": "Case and Molly enter a web of digital espionage in this William Gibson adaptation.",
@@ -642,10 +672,11 @@
     "featured": false,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=g79GPZSQHBk",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/g79GPZSQHBk/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=g79GPZSQHBk",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "palace-secrets",
@@ -687,11 +718,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=m9RuywPHFCw",
+    "imageUrl": "https://i.ytimg.com/vi/m9RuywPHFCw/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=m9RuywPHFCw",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "The Palace of Secrets | Official Teaser | Netflix",
+    "trailerChannel": "Netflix",
+    "imageType": "trailer"
   },
   {
     "id": "kaiji-revenge",
@@ -715,7 +749,7 @@
         "region": "JP",
         "date": "2027-01-29",
         "precision": "day",
-        "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+        "sourceUrl": "https://www.youtube.com/watch?v=TjGn29ydxCY",
         "type": "cinema",
         "status": "announced",
         "checkedAt": "2026-12-15"
@@ -724,11 +758,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=TjGn29ydxCY",
+    "imageUrl": "https://i.ytimg.com/vi/TjGn29ydxCY/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=TjGn29ydxCY",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "映画『カイジ 人生リベンジゲーム』予告1｜2027年1月29日(金)公開",
+    "trailerChannel": "東宝MOVIEチャンネル",
+    "imageType": "trailer"
   },
   {
     "id": "rescue",
@@ -752,7 +789,7 @@
         "region": "US",
         "date": "2027-01-29",
         "precision": "day",
-        "sourceUrl": "https://www.paramountpictures.com/",
+        "sourceUrl": "https://www.youtube.com/watch?v=nzNYomSd5Ls",
         "type": "cinema",
         "status": "announced",
         "checkedAt": "2026-12-15"
@@ -761,11 +798,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=nzNYomSd5Ls",
+    "imageUrl": "https://i.ytimg.com/vi/nzNYomSd5Ls/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=nzNYomSd5Ls",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "The Rescue | Official Trailer (2027 Movie) - Brandon Sklenar, Josh Lucas, Hassie Harrison",
+    "trailerChannel": "Paramount Pictures",
+    "imageType": "trailer"
   },
   {
     "id": "remain",
@@ -796,13 +836,14 @@
       }
     ],
     "updatedAt": "2026-12-15",
-    "featured": false,
+    "featured": true,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=dFfK_eZErA0",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/dFfK_eZErA0/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=dFfK_eZErA0",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "satsujin",
@@ -833,13 +874,14 @@
       }
     ],
     "updatedAt": "2026-12-15",
-    "featured": false,
+    "featured": true,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=SNHoT_adVPI",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/SNHoT_adVPI/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=SNHoT_adVPI",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "exorcist-martyrs",
@@ -873,10 +915,11 @@
     "featured": false,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=WFFhIZ95LJw",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/WFFhIZ95LJw/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=WFFhIZ95LJw",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "sonic4",
@@ -910,10 +953,11 @@
     "featured": false,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=lbnbHkpQRPw",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/lbnbHkpQRPw/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=lbnbHkpQRPw",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "madaminu",
@@ -950,7 +994,8 @@
     "imageUrl": "",
     "imageSource": "HORAMI CINEMA",
     "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "reviewId": null,
+    "imageType": "editorial"
   },
   {
     "id": "ghosts",
@@ -987,7 +1032,8 @@
     "imageUrl": "",
     "imageSource": "HORAMI CINEMA",
     "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "reviewId": null,
+    "imageType": "editorial"
   },
   {
     "id": "100ai",
@@ -1020,11 +1066,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=VgEeYsPJgWM",
+    "imageUrl": "https://i.ytimg.com/vi/VgEeYsPJgWM/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=VgEeYsPJgWM",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "映画『100回のさよならと、101回の愛してる。』特報　【2027.6.4(金)公開】",
+    "trailerChannel": "松竹チャンネル/SHOCHIKUch",
+    "imageType": "trailer"
   },
   {
     "id": "dragon2",
@@ -1038,7 +1087,7 @@
     "format": "film",
     "bodyJa": "ヒックとトゥースの絆を描く実写シリーズの続編。",
     "bodyEn": "Hiccup and Toothless return in the next live-action chapter.",
-    "sourceUrl": "https://www.universalpictures.com/movies/",
+    "sourceUrl": "https://www.universalpictures.com/movies/how-to-train-your-dragon-2/",
     "releaseType": "cinema",
     "releaseDate": "2027-06-11",
     "releaseJa": "2027-06-11 · US",
@@ -1048,7 +1097,7 @@
         "region": "US",
         "date": "2027-06-11",
         "precision": "day",
-        "sourceUrl": "https://www.universalpictures.com/movies/",
+        "sourceUrl": "https://www.universalpictures.com/movies/how-to-train-your-dragon-2/",
         "type": "cinema",
         "status": "announced",
         "checkedAt": "2026-12-15"
@@ -1057,11 +1106,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=M34P44nuRRc",
+    "imageUrl": "https://i.ytimg.com/vi/M34P44nuRRc/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=M34P44nuRRc",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "How To Train Your Dragon 2 | Official Trailer",
+    "trailerChannel": "Universal Pictures",
+    "imageType": "trailer"
   },
   {
     "id": "quiet-3",
@@ -1098,7 +1150,8 @@
     "imageUrl": "",
     "imageSource": "HORAMI CINEMA",
     "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "reviewId": null,
+    "imageType": "editorial"
   },
   {
     "id": "communion",
@@ -1135,23 +1188,24 @@
     "imageUrl": "",
     "imageSource": "HORAMI CINEMA",
     "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "reviewId": null,
+    "imageType": "editorial"
   },
   {
     "id": "blair-new",
-    "titleJa": "The Blair Witch Project",
-    "titleEn": "The Blair Witch Project",
+    "titleJa": "ブレア・ウィッチ 新作（正式題未定）",
+    "titleEn": "Untitled Blair Witch Movie",
     "category": "horror",
     "categories": [
       "horror"
     ],
     "genre": "horror",
     "format": "film",
-    "bodyJa": "森の魔女の伝説を描く新作。米国日程はVariety報道。",
-    "bodyEn": "A new take on the legend in the woods. US timing reported by Variety.",
-    "sourceUrl": "https://au.variety.com/2026/film/news/blair-witch-project-reboot-2027-release-date-37921",
+    "bodyJa": "森に伝わる魔女の伝説が再び。ライオンズゲートが新作の米国公開日を発表。",
+    "bodyEn": "The legend returns. Lionsgate has dated a new film in the Blair Witch series.",
+    "sourceUrl": "https://www.lionsgatepublicity.com/theatrical/untitled-blair-witch-movie",
     "releaseType": "cinema",
-    "releaseDate": null,
+    "releaseDate": "2027-09-24",
     "releaseJa": "2027-09-24 · US",
     "releaseEn": "2027-09-24 · US",
     "releases": [
@@ -1159,9 +1213,9 @@
         "region": "US",
         "date": "2027-09-24",
         "precision": "day",
-        "sourceUrl": "https://au.variety.com/2026/film/news/blair-witch-project-reboot-2027-release-date-37921",
+        "sourceUrl": "https://www.lionsgatepublicity.com/theatrical/untitled-blair-witch-movie",
         "type": "cinema",
-        "status": "reported",
+        "status": "announced",
         "checkedAt": "2026-12-15"
       }
     ],
@@ -1172,17 +1226,18 @@
     "imageUrl": "",
     "imageSource": "HORAMI CINEMA",
     "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "reviewId": null,
+    "imageType": "editorial"
   },
   {
     "id": "mummy-book",
     "titleJa": "The Mummy: Book of the Dead",
     "titleEn": "The Mummy: Book of the Dead",
-    "category": "horror",
+    "category": "general",
     "categories": [
-      "horror"
+      "general"
     ],
-    "genre": "horror",
+    "genre": "adventure",
     "format": "film",
     "bodyJa": "古代の呪いをめぐる『ハムナプトラ』シリーズの新章。",
     "bodyEn": "A new chapter in The Mummy’s saga of ancient curses.",
@@ -1209,7 +1264,8 @@
     "imageUrl": "",
     "imageSource": "HORAMI CINEMA",
     "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "reviewId": null,
+    "imageType": "editorial"
   },
   {
     "id": "gollum",
@@ -1249,13 +1305,14 @@
       }
     ],
     "updatedAt": "2026-12-15",
-    "featured": false,
+    "featured": true,
     "published": true,
     "trailerUrl": "https://www.youtube.com/watch?v=xzusELQ8lJU",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageUrl": "https://i.ytimg.com/vi/xzusELQ8lJU/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=xzusELQ8lJU",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "imageType": "trailer"
   },
   {
     "id": "blackmere",
@@ -1292,7 +1349,8 @@
     "imageUrl": "",
     "imageSource": "HORAMI CINEMA",
     "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "reviewId": null,
+    "imageType": "editorial"
   },
   {
     "id": "not-alone",
@@ -1334,11 +1392,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=XP4GCk7IcuY",
+    "imageUrl": "https://i.ytimg.com/vi/XP4GCk7IcuY/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=XP4GCk7IcuY",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "Not Alone | Official Trailer",
+    "trailerChannel": "Illumination",
+    "imageType": "trailer"
   },
   {
     "id": "wed3",
@@ -1348,7 +1409,7 @@
     "categories": [
       "series"
     ],
-    "genre": "horror",
+    "genre": "fantasy",
     "format": "series",
     "bodyJa": "ジェナ・オルテガがウェンズデー役に戻る。シーズン3は撮影終了を発表。",
     "bodyEn": "Jenna Ortega returns as Wednesday. Netflix has announced that season three has wrapped.",
@@ -1375,7 +1436,8 @@
     "imageUrl": "",
     "imageSource": "HORAMI CINEMA",
     "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "reviewId": null,
+    "imageType": "editorial"
   },
   {
     "id": "goen",
@@ -1412,7 +1474,8 @@
     "imageUrl": "",
     "imageSource": "HORAMI CINEMA",
     "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "reviewId": null,
+    "imageType": "editorial"
   },
   {
     "id": "quiztopia",
@@ -1454,11 +1517,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=PwhKysOKphA",
+    "imageUrl": "https://i.ytimg.com/vi/PwhKysOKphA/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=PwhKysOKphA",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "「国民クイズ」メイン予告編 - Netflix",
+    "trailerChannel": "Netflix Japan",
+    "imageType": "trailer"
   },
   {
     "id": "hide-see",
@@ -1491,11 +1557,14 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "trailerUrl": "",
-    "imageUrl": "",
-    "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "trailerUrl": "https://www.youtube.com/watch?v=GLlb-HqVsQY",
+    "imageUrl": "https://i.ytimg.com/vi/GLlb-HqVsQY/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=GLlb-HqVsQY",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "Hide and See! | Official Trailer | Netflix",
+    "trailerChannel": "Netflix",
+    "imageType": "trailer"
   },
   {
     "id": "ramsey",
@@ -1528,10 +1597,289 @@
     "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=3cSNBmJxHhg",
+    "imageUrl": "https://i.ytimg.com/vi/3cSNBmJxHhg/mqdefault.jpg",
+    "imageSource": "https://www.youtube.com/watch?v=3cSNBmJxHhg",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed.",
+    "reviewId": null,
+    "trailerTitle": "The Murder of JonBenét Ramsey | Official Trailer | Netflix",
+    "trailerChannel": "Netflix",
+    "imageType": "trailer"
+  },
+  {
+    "id": "zombie-premiere",
+    "titleJa": "今、私たちの学校は… シーズン2",
+    "titleEn": "All of Us Are Dead · Season 2",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "format": "series",
+    "genre": "horror",
+    "bodyJa": "ヒョサン高校での惨劇を生き延びた若者たち。Netflixがシーズン2の制作を発表。",
+    "bodyEn": "Netflix returns to the survivors of the Hyosan High outbreak for a second season.",
+    "sourceUrl": "https://about.netflix.com/en/news/all-of-us-are-dead-season-2-now-in-production?pubDate=20250723",
+    "releaseDate": null,
+    "releaseJa": "未定 · KR",
+    "releaseEn": "TBA · KR",
+    "releases": [
+      {
+        "region": "KR",
+        "date": null,
+        "precision": "unknown",
+        "sourceUrl": "https://about.netflix.com/en/news/all-of-us-are-dead-season-2-now-in-production?pubDate=20250723",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "releaseType": "streaming",
+    "published": true,
+    "featured": false,
     "trailerUrl": "",
     "imageUrl": "",
+    "reviewId": null,
+    "updatedAt": "2026-12-15",
+    "imageType": "editorial",
     "imageSource": "HORAMI CINEMA",
-    "imageBasis": "Original editorial SVG",
-    "reviewId": null
+    "imageBasis": "Original editorial SVG"
+  },
+  {
+    "id": "dead-premiere",
+    "titleJa": "Dead-End Job",
+    "titleEn": "Dead-End Job",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "format": "series",
+    "genre": "horror",
+    "bodyJa": "怪しいアルバイトをめぐる韓国発のミステリーホラー。",
+    "bodyEn": "A mysterious part-time job leads into the supernatural in this Korean Netflix series.",
+    "sourceUrl": "https://about.netflix.com/en/news/dead-end-job-sets-october-30-premiere-drops-teaser-trailer-and-poster",
+    "releaseDate": "2026-10-30",
+    "releaseJa": "2026-10-30 · KR",
+    "releaseEn": "2026-10-30 · KR",
+    "releases": [
+      {
+        "region": "KR",
+        "date": "2026-10-30",
+        "precision": "day",
+        "sourceUrl": "https://about.netflix.com/en/news/dead-end-job-sets-october-30-premiere-drops-teaser-trailer-and-poster",
+        "type": "streaming",
+        "status": "released",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "releaseType": "streaming",
+    "published": true,
+    "featured": false,
+    "trailerUrl": "https://www.youtube.com/watch?v=Sn2ZCxOxsN0",
+    "imageUrl": "https://i.ytimg.com/vi/Sn2ZCxOxsN0/mqdefault.jpg",
+    "reviewId": null,
+    "updatedAt": "2026-12-15",
+    "trailerTitle": "Dead-End Job | Official Trailer | Netflix [ENG SUB]",
+    "trailerChannel": "Netflix K-Content",
+    "imageType": "trailer",
+    "imageSource": "https://www.youtube.com/watch?v=Sn2ZCxOxsN0",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed."
+  },
+  {
+    "id": "slay-premiere",
+    "titleJa": "Slayground",
+    "titleEn": "Slayground",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "format": "film",
+    "genre": "horror",
+    "bodyJa": "お化け屋敷で目覚めると、同僚たちは全員死んでいた。記憶のない男が真相を追う。",
+    "bodyEn": "A scare actor wakes among his dead co-workers and must piece together a night he cannot remember.",
+    "sourceUrl": "https://a24films.com/films/slayground",
+    "releaseDate": "2027-01-29",
+    "releaseJa": "2027-01-29 · US",
+    "releaseEn": "2027-01-29 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-29",
+        "precision": "day",
+        "sourceUrl": "https://a24films.com/films/slayground",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "releaseType": "cinema",
+    "published": true,
+    "featured": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=J1rximt1bEQ",
+    "imageUrl": "https://i.ytimg.com/vi/J1rximt1bEQ/mqdefault.jpg",
+    "reviewId": null,
+    "updatedAt": "2026-12-15",
+    "trailerTitle": "Slayground | Official Trailer HD | A24",
+    "trailerChannel": "A24",
+    "imageType": "trailer",
+    "imageSource": "https://www.youtube.com/watch?v=J1rximt1bEQ",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed."
+  },
+  {
+    "id": "visit-premiere",
+    "titleJa": "Visitation",
+    "titleEn": "Visitation",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "format": "film",
+    "genre": "horror",
+    "bodyJa": "人里離れた修道院。少女を守ろうとする修道女のまなざしが次第に変わっていく。",
+    "bodyEn": "At an isolated convent, a nun’s concern for a teenage girl begins to look like obsession.",
+    "sourceUrl": "https://www.lionsgatepublicity.com/theatrical/visitation",
+    "releaseDate": "2027-01-29",
+    "releaseJa": "2027-01-29 · US",
+    "releaseEn": "2027-01-29 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-29",
+        "precision": "day",
+        "sourceUrl": "https://www.lionsgatepublicity.com/theatrical/visitation",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "releaseType": "cinema",
+    "published": true,
+    "featured": false,
+    "trailerUrl": "https://www.youtube.com/watch?v=sWg6HI-6DF0",
+    "imageUrl": "https://i.ytimg.com/vi/sWg6HI-6DF0/mqdefault.jpg",
+    "reviewId": null,
+    "updatedAt": "2026-12-15",
+    "trailerTitle": "Visitation (2027) Official Trailer - Olivia Cooke, Alfie Allen, Hannah Brady.",
+    "trailerChannel": "Lionsgate Movies",
+    "imageType": "trailer",
+    "imageSource": "https://www.youtube.com/watch?v=sWg6HI-6DF0",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed."
+  },
+  {
+    "id": "pendulum-premiere",
+    "titleJa": "Pendulum",
+    "titleEn": "Pendulum",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "format": "film",
+    "genre": "horror",
+    "bodyJa": "関係を修復したい夫婦が訪れたニューメキシコのリトリート。癒やしを求めた旅は悪夢へ。",
+    "bodyEn": "A couple seeks a fresh start at a New Mexico retreat. Healing comes at a terrifying price.",
+    "sourceUrl": "https://www.youtube.com/watch?v=y0DMifPj7e4",
+    "releaseDate": "2027-01-01",
+    "releaseJa": "2027-01-01 · US",
+    "releaseEn": "2027-01-01 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-01",
+        "precision": "day",
+        "sourceUrl": "https://www.youtube.com/watch?v=y0DMifPj7e4",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "releaseType": "cinema",
+    "published": true,
+    "featured": false,
+    "trailerUrl": "https://www.youtube.com/watch?v=y0DMifPj7e4",
+    "imageUrl": "https://i.ytimg.com/vi/y0DMifPj7e4/mqdefault.jpg",
+    "reviewId": null,
+    "updatedAt": "2026-12-15",
+    "trailerTitle": "Pendulum | Official Teaser (HD) | Vertical",
+    "trailerChannel": "Vertical",
+    "imageType": "trailer",
+    "imageSource": "https://www.youtube.com/watch?v=y0DMifPj7e4",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed."
+  },
+  {
+    "id": "ahs-premiere",
+    "titleJa": "アメリカン・ホラー・ストーリー シーズン13",
+    "titleEn": "American Horror Story · 13",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "format": "series",
+    "genre": "horror",
+    "bodyJa": "FXのホラーアンソロジー第13章。英国ではDisney+で幕を開けた。",
+    "bodyEn": "The thirteenth instalment of the FX horror anthology premiered on Disney+ in the UK.",
+    "sourceUrl": "https://press.disney.co.uk/news/fxs-american-horror-story-13-reveals-key-art-and-details-ahead-of-september-25-premiere-on-disney-plus",
+    "releaseDate": "2026-09-25",
+    "releaseJa": "2026-09-25 · GB",
+    "releaseEn": "2026-09-25 · GB",
+    "releases": [
+      {
+        "region": "GB",
+        "date": "2026-09-25",
+        "precision": "day",
+        "sourceUrl": "https://press.disney.co.uk/news/fxs-american-horror-story-13-reveals-key-art-and-details-ahead-of-september-25-premiere-on-disney-plus",
+        "type": "streaming",
+        "status": "released",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "releaseType": "streaming",
+    "published": true,
+    "featured": false,
+    "trailerUrl": "https://www.youtube.com/watch?v=gQf4Vya5PbI",
+    "imageUrl": "https://i.ytimg.com/vi/gQf4Vya5PbI/mqdefault.jpg",
+    "reviewId": null,
+    "updatedAt": "2026-12-15",
+    "trailerTitle": "American Horror Story: 13 | Official Trailer | FX",
+    "trailerChannel": "FX Networks",
+    "imageType": "trailer",
+    "imageSource": "https://www.youtube.com/watch?v=gQf4Vya5PbI",
+    "imageBasis": "YouTube • unmodified video preview linking to source. No separate poster rights claimed."
+  },
+  {
+    "id": "tobira-premiere",
+    "titleJa": "とびらをあけたら",
+    "titleEn": "Tobira wo Aketara",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "format": "film",
+    "genre": "horror",
+    "bodyJa": "オオカミに噛まれた日から、見慣れた世界が変わり始める。",
+    "bodyEn": "After a wolf bite, the familiar world begins to change.",
+    "sourceUrl": "https://tobira.keyholderpictures.com/",
+    "releaseDate": "2027-01-08",
+    "releaseJa": "2027-01-08 · JP",
+    "releaseEn": "2027-01-08 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027-01-08",
+        "precision": "day",
+        "sourceUrl": "https://tobira.keyholderpictures.com/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "releaseType": "cinema",
+    "published": true,
+    "featured": false,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "reviewId": null,
+    "updatedAt": "2026-12-15",
+    "imageType": "editorial",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG"
   }
 ]

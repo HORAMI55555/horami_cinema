@@ -1,7 +1,7 @@
 'use strict';
 const $=s=>document.querySelector(s),form=$('#news-fields'),storeKey='horami-news-drafts-v1';
 let rows=[],id='';
-const names=['titleJa','titleEn','category','updatedAt','releaseJa','releaseEn','bodyJa','bodyEn','sourceUrl','imageUrl','genre','reviewId','imageSource','imageBasis','trailerUrl','featured','published'];
+const names=['imageType','titleJa','titleEn','category','updatedAt','releaseJa','releaseEn','bodyJa','bodyEn','sourceUrl','imageUrl','genre','reviewId','imageSource','imageBasis','trailerUrl','featured','published'];
 function message(s){$('#status').textContent=s}
 const regions={JP:'日本',US:'米国',GB:'英国',KR:'韓国',CA:'カナダ',AU:'オーストラリア',FR:'フランス',DE:'ドイツ',IN:'インド',TW:'台湾',IT:'イタリア',ES:'スペイン',ZZ:'地域未定'};
 function addRegion(r={}){
@@ -30,6 +30,14 @@ function capture(){
  const n=rows.find(x=>x.id===id);if(!n)return;
  const previousCategory=n.category;
  for(const k of names)n[k]=['published','featured'].includes(k)?form.elements[k].value==='true':form.elements[k].value.trim();
+ if(n.category!=='series')n.category=['horror','thriller'].includes(n.genre)?'horror':'general';
+ if(n.imageType==='editorial')n.imageUrl='';
+ if(n.imageType==='trailer'){
+  const code=n.trailerUrl.match(/^https:\/\/(?:www\.)?(?:youtube\.com\/watch\?v=|youtu\.be\/)([a-zA-Z0-9_-]{11})/);
+  n.imageUrl=code?'https://i.ytimg.com/vi/'+code[1]+'/mqdefault.jpg':'';
+  n.imageSource=n.trailerUrl;
+  n.imageBasis='YouTube • unmodified video preview linking to source. No separate poster rights claimed.';
+ }
  if(previousCategory!==n.category)n.categories=[n.category];
  n.format=n.category==='series'?'series':'film';
  n.releases=Array.from($('#regions').children,group=>{
@@ -50,7 +58,7 @@ function draw(){
  for(const n of rows)select.add(new Option((n.published?'公開：':'下書き：')+(n.titleJa||n.titleEn||'新しい記事'),n.id));
  select.value=id;
  const n=rows.find(x=>x.id===id);
- for(const key of names){form.elements[key].disabled=!n;form.elements[key].value=n?String(n[key]??''):''}
+ for(const key of names){form.elements[key].disabled=!n;form.elements[key].value=n?String(key==='category'&&n.category==='horror'?'general':n[key]??''):''}
  $('#regions').replaceChildren();n?.releases.forEach(addRegion);
  for(const k of ['delete','save','add-region'])$('#'+k).disabled=!n;
 }
@@ -71,6 +79,8 @@ function validate(data,strict=false){
   if(n.published&&strict){
    const fail=msg=>{throw Error((n.titleJa||n.id)+'：'+msg)};
    if(!['titleJa','titleEn','bodyJa','bodyEn','updatedAt','sourceUrl'].every(k=>n[k]?.trim()))fail('日英タイトル・紹介文・確認日・出典は必須です');
+   if(n.imageType!=='editorial'&&!n.imageUrl)fail('画像またはYouTube予告編URLを確認してください');
+   if(n.imageType!=='trailer'&&n.imageBasis?.startsWith('YouTube •'))fail('画像の出典と利用根拠を更新してください');
    if(n.imageUrl&&(!n.imageSource||!n.imageBasis||n.imageBasis==='Original editorial SVG'||!/^(assets[/]|https:[/][/])/.test(n.imageUrl)))fail('画像の参照先・提供元・利用根拠を確認してください');
    if(n.reviewId&&(!/^[a-zA-Z0-9_-]+$/.test(n.reviewId)||reviews.size&&!reviews.has(n.reviewId)))fail('レビューIDを確認してください');
    for(const url of [n.sourceUrl,n.trailerUrl].filter(Boolean))if(!/^https:[/][/][^ ]+$/.test(url))fail('https のURLが必要です');
