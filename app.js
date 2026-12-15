@@ -126,6 +126,12 @@ $('#reset-filters').onclick=()=>{
 };
 function paintWatchFilter() {
   const button = $('#watch-filter');
+  const premieres = $('#premiere-watch');
+  if (premieres) {
+    premieres.hidden = !watchOnly;
+    premieres.href = 'coming-soon.html?saved=1&lang='+lang;
+    premieres.textContent = t('保存した新作を見る →','View saved premieres →');
+  }
   button.setAttribute('aria-pressed', String(watchOnly));
   button.textContent = (watchOnly ? '✓ ' : '') + t('観たいリスト','My watchlist') + ' (' + watchlist.size + ')';
 }

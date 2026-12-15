@@ -11,12 +11,29 @@
     "bodyEn": "It looks like her mother. But it isn’t. A sinister presence enters young Bella’s home in this supernatural horror starring Jessica Chastain as both the mother and the entity wearing her face. Produced by James Wan and directed by Rob Savage, it turns the comfort of home into something deeply unsettling.",
     "sourceUrl": "https://tohotowa.co.jp/news/2026/09/othermommy_01",
     "imageUrl": "assets/other-mommy.jpg",
-    "featured": true,
+    "featured": false,
     "published": true,
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-15",
     "releaseType": "cinema",
     "categories": [
       "horror"
+    ],
+    "format": "film",
+    "genre": "horror",
+    "imageSource": "https://tohotowa.co.jp/news/2026/09/othermommy_01",
+    "imageBasis": "Existing HORAMI artwork • retained in place",
+    "reviewId": null,
+    "trailerUrl": "",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2026-11-20",
+        "precision": "day",
+        "sourceUrl": "https://tohotowa.co.jp/news/2026/09/othermommy_01",
+        "type": "cinema",
+        "status": "released",
+        "checkedAt": "2026-12-15"
+      }
     ]
   },
   {
@@ -31,12 +48,29 @@
     "bodyEn": "An eerie online village legend reaches the screen. Directed by Ryota Kondo and starring Kentaro Maeda and Shiori Kubo, this is one for fans of unsettling rural horror.",
     "sourceUrl": "https://www.hakuhodody-map.jp/news/post_9768",
     "imageUrl": "assets/kyoto-o.jpg",
-    "featured": false,
+    "featured": true,
     "published": true,
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-15",
     "releaseType": "cinema",
     "categories": [
       "horror"
+    ],
+    "format": "film",
+    "genre": "horror",
+    "imageSource": "https://www.hakuhodody-map.jp/news/post_9768",
+    "imageBasis": "Existing HORAMI artwork • retained in place",
+    "reviewId": null,
+    "trailerUrl": "https://www.youtube.com/watch?v=khJGxyLBb_A",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2026-12-25",
+        "precision": "day",
+        "sourceUrl": "https://www.hakuhodody-map.jp/news/post_9768",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
     ]
   },
   {
@@ -53,10 +87,27 @@
     "imageUrl": "assets/noroi-sumaho.webp",
     "featured": false,
     "published": true,
-    "updatedAt": "2026-11-14",
+    "updatedAt": "2026-12-15",
     "releaseType": "cinema",
     "categories": [
       "horror"
+    ],
+    "format": "film",
+    "genre": "horror",
+    "imageSource": "https://movies.shochiku.co.jp/noroi-sumaho/",
+    "imageBasis": "Existing HORAMI artwork • retained in place",
+    "reviewId": null,
+    "trailerUrl": "",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2026-11-13",
+        "precision": "day",
+        "sourceUrl": "https://movies.shochiku.co.jp/noroi-sumaho/",
+        "type": "cinema",
+        "status": "released",
+        "checkedAt": "2026-12-15"
+      }
     ]
   },
   {
@@ -78,7 +129,24 @@
     "imageUrl": "assets/the-body.jpg",
     "featured": false,
     "published": true,
-    "updatedAt": "2026-11-14"
+    "updatedAt": "2026-12-15",
+    "format": "series",
+    "genre": "horror",
+    "imageSource": "https://www.netflix.com/tudum/articles/the-body-plot-release-date-news",
+    "imageBasis": "Existing HORAMI artwork • retained in place",
+    "reviewId": null,
+    "trailerUrl": "",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2026-11-11",
+        "precision": "day",
+        "sourceUrl": "https://media.netflix.com/en/only-on-netflix/81983578",
+        "type": "streaming",
+        "status": "released",
+        "checkedAt": "2026-12-15"
+      }
+    ]
   },
   {
     "id": "werwulf-2026",
@@ -96,8 +164,1374 @@
     "bodyEn": "Robert Eggers returns with a new horror starring Aaron Taylor-Johnson, Willem Dafoe and Lily-Rose Depp. A dark Christmas release exploring devotion, damnation and the evil within.",
     "sourceUrl": "https://www.focusfeatures.com/werwulf",
     "imageUrl": "assets/werwulf.jpg",
+    "featured": true,
+    "published": true,
+    "updatedAt": "2026-12-15",
+    "format": "film",
+    "genre": "horror",
+    "imageSource": "https://www.focusfeatures.com/werwulf",
+    "imageBasis": "Existing HORAMI artwork • retained in place",
+    "reviewId": null,
+    "trailerUrl": "https://www.youtube.com/watch?v=CL1EFACsWag",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2026-12-25",
+        "precision": "day",
+        "sourceUrl": "https://www.focusfeatures.com/werwulf",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ]
+  },
+  {
+    "id": "avengers-doomsday",
+    "titleJa": "アベンジャーズ／ドゥームズデイ",
+    "titleEn": "Avengers: Doomsday",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "action",
+    "format": "film",
+    "bodyJa": "ドクター・ドゥームの脅威を前に、ヒーローたちが再び集う。",
+    "bodyEn": "The Avengers reunite to face Doctor Doom.",
+    "sourceUrl": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+    "releaseType": "cinema",
+    "releaseDate": "2026-12-18",
+    "releaseJa": "2026-12-18 · JP",
+    "releaseEn": "2026-12-18 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2026-12-18",
+        "precision": "day",
+        "sourceUrl": "https://marvel.disney.co.jp/movie/avengers-doomsday",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
     "featured": false,
     "published": true,
-    "updatedAt": "2026-11-14"
+    "trailerUrl": "https://www.youtube.com/watch?v=U3i67MLyVG4",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "angry-birds-3",
+    "titleJa": "The Angry Birds Movie 3",
+    "titleEn": "The Angry Birds Movie 3",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "animation",
+    "format": "film",
+    "bodyJa": "飛べない鳥たちがスクリーンに戻る、人気ゲーム原作の第3弾。",
+    "bodyEn": "The flightless flock returns for a third animated adventure.",
+    "sourceUrl": "https://www.paramountpictures.com/",
+    "releaseType": "cinema",
+    "releaseDate": "2026-12-23",
+    "releaseJa": "2026-12-23 · US",
+    "releaseEn": "2026-12-23 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2026-12-23",
+        "precision": "day",
+        "sourceUrl": "https://www.paramountpictures.com/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "harry-potter-hbo",
+    "titleJa": "ハリー・ポッターと賢者の石",
+    "titleEn": "Harry Potter and the Philosopher’s Stone",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "fantasy",
+    "format": "series",
+    "bodyJa": "ホグワーツでの最初の一年を、HBOが連続ドラマで描く。初回は2話配信。",
+    "bodyEn": "HBO revisits Harry’s first year at Hogwarts with a two-episode premiere.",
+    "sourceUrl": "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas",
+    "releaseType": "streaming",
+    "releaseDate": "2026-12-25",
+    "releaseJa": "2026-12-25 · US",
+    "releaseEn": "2026-12-25 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2026-12-25",
+        "precision": "day",
+        "sourceUrl": "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-philosophers-stone-debut-around-world-christmas",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "sukiyaki",
+    "titleJa": "SUKIYAKI 上を向いて歩こう",
+    "titleEn": "Sukiyaki",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "drama",
+    "format": "film",
+    "bodyJa": "世界に届いた日本の歌。その誕生の物語をスクリーンで。",
+    "bodyEn": "The story behind the Japanese song that travelled the world.",
+    "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+    "releaseType": "cinema",
+    "releaseDate": "2026-12-25",
+    "releaseJa": "2026-12-25 · JP",
+    "releaseEn": "2026-12-25 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2026-12-25",
+        "precision": "day",
+        "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "wanted-man",
+    "titleJa": "The Wanted Man",
+    "titleEn": "The Wanted Man",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "thriller",
+    "format": "series",
+    "bodyJa": "ヒュー・ローリー主演。ジョージ・ケイが手がける全8話の犯罪ドラマ。",
+    "bodyEn": "A crime drama in eight parts from George Kay, starring Hugh Laurie.",
+    "sourceUrl": "https://www.apple.com/tv-pr/news/2026/12/apple-tv-debuts-trailer-for-new-crime-drama-the-wanted-man/",
+    "releaseType": "streaming",
+    "releaseDate": "2027-01-06",
+    "releaseJa": "2027-01-06 · US",
+    "releaseEn": "2027-01-06 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-06",
+        "precision": "day",
+        "sourceUrl": "https://www.apple.com/tv-pr/news/2026/12/apple-tv-debuts-trailer-for-new-crime-drama-the-wanted-man/",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      },
+      {
+        "region": "JP",
+        "date": "2027-01-06",
+        "precision": "day",
+        "sourceUrl": "https://www.apple.com/tv-pr/news/2026/12/apple-tv-debuts-trailer-for-new-crime-drama-the-wanted-man/",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=70C764ig6I8",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "poser",
+    "titleJa": "Poser",
+    "titleEn": "Poser",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "thriller",
+    "format": "series",
+    "bodyJa": "憧れが競争心に変わるとき。エミーとポピーの関係を追う全8話。",
+    "bodyEn": "Envy runs through Emmy and Poppy’s relationship in this eight-part Netflix thriller.",
+    "sourceUrl": "https://www.netflix.com/tudum/articles/poser-tv-show-plot-release-date-news",
+    "releaseType": "streaming",
+    "releaseDate": "2027-01-07",
+    "releaseJa": "2027-01-07 · US",
+    "releaseEn": "2027-01-07 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-07",
+        "precision": "day",
+        "sourceUrl": "https://www.netflix.com/tudum/articles/poser-tv-show-plot-release-date-news",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=AKnmFr9_ExA",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "kujo",
+    "titleJa": "映画 九条の大罪",
+    "titleEn": "Kujo no Taizai",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "thriller",
+    "format": "film",
+    "bodyJa": "弁護士・九条が踏み込む、法と倫理の境界。真鍋昌平の漫画を映画化。",
+    "bodyEn": "A lawyer tests the limits of the law in this adaptation of Shohei Manabe’s manga.",
+    "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-01-08",
+    "releaseJa": "2027-01-08 · JP",
+    "releaseEn": "2027-01-08 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027-01-08",
+        "precision": "day",
+        "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=cTisUYp6xaI",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "river",
+    "titleJa": "River",
+    "titleEn": "River",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "horror",
+    "format": "film",
+    "bodyJa": "日が沈み、船は動かない。電波も届かない川岸で、誰かがこちらを見つめている。",
+    "bodyEn": "A stranded boat, no phone signal and a figure watching from the bank. A slasher set on the water.",
+    "sourceUrl": "https://www.universalpictures.com/movies/river/synopsis/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-01-15",
+    "releaseJa": "2027-01-15 · US",
+    "releaseEn": "2027-01-15 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-15",
+        "precision": "day",
+        "sourceUrl": "https://www.universalpictures.com/movies/river/synopsis/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": true,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=ox8lEnsxDag",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "children-blood",
+    "titleJa": "Children of Blood and Bone",
+    "titleEn": "Children of Blood and Bone",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "fantasy",
+    "format": "film",
+    "bodyJa": "奪われた魔法を取り戻す旅へ。トミ・アデイェミの小説が原作。",
+    "bodyEn": "A quest to restore lost magic, adapted from Tomi Adeyemi’s novel.",
+    "sourceUrl": "https://www.paramountpictures.com/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-01-15",
+    "releaseJa": "2027-01-15 · US",
+    "releaseEn": "2027-01-15 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-15",
+        "precision": "day",
+        "sourceUrl": "https://www.paramountpictures.com/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=a20LtkPALYM",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "tora",
+    "titleJa": "劇場版「虎に翼」",
+    "titleEn": "Tora ni Tsubasa",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "drama",
+    "format": "film",
+    "bodyJa": "法の世界を切り開いた寅子の物語が、テレビから映画館へ。",
+    "bodyEn": "Torako’s journey through the legal profession moves from television to the big screen.",
+    "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-01-15",
+    "releaseJa": "2027-01-15 · JP",
+    "releaseEn": "2027-01-15 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027-01-15",
+        "precision": "day",
+        "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "blue-eye-2",
+    "titleJa": "ブルーアイ・サムライ シーズン2",
+    "titleEn": "Blue Eye Samurai · Season 2",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "animation",
+    "format": "series",
+    "bodyJa": "ミズの復讐の旅はロンドンへ。江戸城にも新たな緊張が走る。",
+    "bodyEn": "Mizu heads to London while a new power takes hold at Edo Castle.",
+    "sourceUrl": "https://media.netflix.com/en/only-on-netflix/81144203",
+    "releaseType": "streaming",
+    "releaseDate": "2027-01-19",
+    "releaseJa": "2027-01-19 · US",
+    "releaseEn": "2027-01-19 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-19",
+        "precision": "day",
+        "sourceUrl": "https://media.netflix.com/en/only-on-netflix/81144203",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      },
+      {
+        "region": "JP",
+        "date": "2027-01-19",
+        "precision": "day",
+        "sourceUrl": "https://www.youtube.com/watch?v=VcBVT6Stxkg",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=VcBVT6Stxkg",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "neuromancer",
+    "titleJa": "ニューロマンサー",
+    "titleEn": "Neuromancer",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "thriller",
+    "format": "series",
+    "bodyJa": "ハッカーのケイスと相棒モリイが企業スパイの世界へ。ウィリアム・ギブスン原作。",
+    "bodyEn": "Case and Molly enter a web of digital espionage in this William Gibson adaptation.",
+    "sourceUrl": "https://www.apple.com/tv-pr/originals/neuromancer/",
+    "releaseType": "streaming",
+    "releaseDate": "2027-01-22",
+    "releaseJa": "2027-01-22 · US",
+    "releaseEn": "2027-01-22 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-22",
+        "precision": "day",
+        "sourceUrl": "https://www.apple.com/tv-pr/originals/neuromancer/",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=g79GPZSQHBk",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "palace-secrets",
+    "titleJa": "The Palace of Secrets",
+    "titleEn": "The Palace of Secrets",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "thriller",
+    "format": "series",
+    "bodyJa": "カルラ・カンプラとカルロス・クエバスが共演。スペインの小説をNetflixがシリーズ化。",
+    "bodyEn": "Carla Campra and Carlos Cuevas star in this Netflix adaptation of Estefanía Ruiz’s novel.",
+    "sourceUrl": "https://about.netflix.com/en/news/the-place-of-secrets-release-on-netflix-on-22-january",
+    "releaseType": "streaming",
+    "releaseDate": "2027-01-22",
+    "releaseJa": "2027-01-22 · US",
+    "releaseEn": "2027-01-22 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-22",
+        "precision": "day",
+        "sourceUrl": "https://about.netflix.com/en/news/the-place-of-secrets-release-on-netflix-on-22-january",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      },
+      {
+        "region": "JP",
+        "date": "2027-01-22",
+        "precision": "day",
+        "sourceUrl": "https://about.netflix.com/en/news/the-place-of-secrets-release-on-netflix-on-22-january",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "kaiji-revenge",
+    "titleJa": "カイジ 人生リベンジゲーム",
+    "titleEn": "Kaiji: Jinsei Revenge Game",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "thriller",
+    "format": "film",
+    "bodyJa": "一手で運命が変わる。福本伸行の賭博漫画を原作とする新たな勝負。",
+    "bodyEn": "The stakes rise again in the world of Nobuyuki Fukumoto’s gambling manga.",
+    "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-01-29",
+    "releaseJa": "2027-01-29 · JP",
+    "releaseEn": "2027-01-29 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027-01-29",
+        "precision": "day",
+        "sourceUrl": "https://www.toho.co.jp/movie/lineup/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "rescue",
+    "titleJa": "The Rescue",
+    "titleEn": "The Rescue",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "action",
+    "format": "film",
+    "bodyJa": "パラマウントが新年に送り出す救出劇。",
+    "bodyEn": "A rescue mission on Paramount’s January slate.",
+    "sourceUrl": "https://www.paramountpictures.com/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-01-29",
+    "releaseJa": "2027-01-29 · US",
+    "releaseEn": "2027-01-29 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-01-29",
+        "precision": "day",
+        "sourceUrl": "https://www.paramountpictures.com/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "remain",
+    "titleJa": "リメイン",
+    "titleEn": "Remain",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "thriller",
+    "format": "film",
+    "bodyJa": "恋の行方と謎の真相が絡み合う、M・ナイト・シャマランとニコラス・スパークスの共作。",
+    "bodyEn": "A romance wrapped in mystery from M. Night Shyamalan and Nicholas Sparks.",
+    "sourceUrl": "https://www.warnerbros.co.jp/news/1es6q58xv/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-02-11",
+    "releaseJa": "2027-02-11 · JP",
+    "releaseEn": "2027-02-11 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027-02-11",
+        "precision": "day",
+        "sourceUrl": "https://www.warnerbros.co.jp/news/1es6q58xv/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=dFfK_eZErA0",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "satsujin",
+    "titleJa": "殺人の門",
+    "titleEn": "Satsujin no Mon",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "thriller",
+    "format": "film",
+    "bodyJa": "山﨑賢人と松下洸平が、東野圭吾原作の危うい友情を演じる。",
+    "bodyEn": "Kento Yamazaki and Kohei Matsushita play out a dangerous friendship from Keigo Higashino’s novel.",
+    "sourceUrl": "https://movies.kadokawa.co.jp/satsujin_no_mon/news/260420/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-02-19",
+    "releaseJa": "2027-02-19 · JP",
+    "releaseEn": "2027-02-19 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027-02-19",
+        "precision": "day",
+        "sourceUrl": "https://movies.kadokawa.co.jp/satsujin_no_mon/news/260420/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=SNHoT_adVPI",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "exorcist-martyrs",
+    "titleJa": "The Exorcist: Martyrs",
+    "titleEn": "The Exorcist: Martyrs",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "horror",
+    "format": "film",
+    "bodyJa": "マイク・フラナガン監督が『エクソシスト』の世界へ。主演はスカーレット・ヨハンソン。",
+    "bodyEn": "Mike Flanagan enters the world of The Exorcist with Scarlett Johansson in the lead.",
+    "sourceUrl": "https://www.universalpictures.com/movies/the-exorcist-martyrs/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-03-12",
+    "releaseJa": "2027-03-12 · US",
+    "releaseEn": "2027-03-12 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-03-12",
+        "precision": "day",
+        "sourceUrl": "https://www.universalpictures.com/movies/the-exorcist-martyrs/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=WFFhIZ95LJw",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "sonic4",
+    "titleJa": "Sonic the Hedgehog 4",
+    "titleEn": "Sonic the Hedgehog 4",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "action",
+    "format": "film",
+    "bodyJa": "ゲームから飛び出した青いハリネズミの映画シリーズ第4弾。",
+    "bodyEn": "The blue speedster races back to cinemas for a fourth adventure.",
+    "sourceUrl": "https://www.paramountpictures.com/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-03-19",
+    "releaseJa": "2027-03-19 · US",
+    "releaseEn": "2027-03-19 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-03-19",
+        "precision": "day",
+        "sourceUrl": "https://www.paramountpictures.com/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=lbnbHkpQRPw",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "madaminu",
+    "titleJa": "まだ見ぬ君へ",
+    "titleEn": "Mada Minu Kimi e",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "drama",
+    "format": "film",
+    "bodyJa": "松村北斗が主人公の陽介を演じる、松竹の春の新作。",
+    "bodyEn": "Hokuto Matsumura plays Yosuke in this spring release from Shochiku.",
+    "sourceUrl": "https://movies.shochiku.co.jp/madaminukimie/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-04-02",
+    "releaseJa": "2027-04-02 · JP",
+    "releaseEn": "2027-04-02 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027-04-02",
+        "precision": "day",
+        "sourceUrl": "https://movies.shochiku.co.jp/madaminukimie/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "ghosts",
+    "titleJa": "Anything But Ghosts",
+    "titleEn": "Anything But Ghosts",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "horror",
+    "format": "film",
+    "bodyJa": "有名になりたいゴーストハンターたち。軽い気持ちで始めた調査が手に負えなくなる。",
+    "bodyEn": "A group of would-be ghost hunters chasing fame stumble into real terror.",
+    "sourceUrl": "https://www.focusfeatures.com/anything-but-ghosts",
+    "releaseType": "cinema",
+    "releaseDate": "2027-05-07",
+    "releaseJa": "2027-05-07 · US",
+    "releaseEn": "2027-05-07 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-05-07",
+        "precision": "day",
+        "sourceUrl": "https://www.focusfeatures.com/anything-but-ghosts",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "100ai",
+    "titleJa": "100回のさよならと、101回の愛してる。",
+    "titleEn": "100 Goodbyes and 101 I Love Yous",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "drama",
+    "format": "film",
+    "bodyJa": "福原遥と本田響矢が共演。実話から生まれたラブストーリー。",
+    "bodyEn": "Haruka Fukuhara and Kyoya Honda star in a romance inspired by a true story.",
+    "sourceUrl": "https://movies.shochiku.co.jp/100ai-movie/news/20261208/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-06-04",
+    "releaseJa": "2027-06-04 · JP",
+    "releaseEn": "2027-06-04 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027-06-04",
+        "precision": "day",
+        "sourceUrl": "https://movies.shochiku.co.jp/100ai-movie/news/20261208/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "dragon2",
+    "titleJa": "How to Train Your Dragon 2",
+    "titleEn": "How to Train Your Dragon 2",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "fantasy",
+    "format": "film",
+    "bodyJa": "ヒックとトゥースの絆を描く実写シリーズの続編。",
+    "bodyEn": "Hiccup and Toothless return in the next live-action chapter.",
+    "sourceUrl": "https://www.universalpictures.com/movies/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-06-11",
+    "releaseJa": "2027-06-11 · US",
+    "releaseEn": "2027-06-11 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-06-11",
+        "precision": "day",
+        "sourceUrl": "https://www.universalpictures.com/movies/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "quiet-3",
+    "titleJa": "A Quiet Place Part III",
+    "titleEn": "A Quiet Place Part III",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "horror",
+    "format": "film",
+    "bodyJa": "音を立てることが命取りになる世界へ。パラマウントの発表に合わせ、米国公開月のみ掲載。",
+    "bodyEn": "Return to a world where a single sound can be fatal. Paramount’s slate lists July.",
+    "sourceUrl": "https://ir.paramount.com/static-files/fda26dd2-80e6-4b0e-bf0a-6b6ffa958197#page=7",
+    "releaseType": "cinema",
+    "releaseDate": null,
+    "releaseJa": "2027-07 · US",
+    "releaseEn": "2027-07 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-07",
+        "precision": "month",
+        "sourceUrl": "https://ir.paramount.com/static-files/fda26dd2-80e6-4b0e-bf0a-6b6ffa958197#page=7",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "communion",
+    "titleJa": "The Conjuring: First Communion",
+    "titleEn": "The Conjuring: First Communion",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "horror",
+    "format": "film",
+    "bodyJa": "若きウォーレン夫妻に焦点を当てた前日譚。米国日程はVariety報道。",
+    "bodyEn": "A prequel about the young Warrens. US timing reported by Variety.",
+    "sourceUrl": "https://au.variety.com/2026/film/news/conjuring-prequel-movie-2027-release-38569/",
+    "releaseType": "cinema",
+    "releaseDate": null,
+    "releaseJa": "2027-09-10 · US",
+    "releaseEn": "2027-09-10 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-09-10",
+        "precision": "day",
+        "sourceUrl": "https://au.variety.com/2026/film/news/conjuring-prequel-movie-2027-release-38569/",
+        "type": "cinema",
+        "status": "reported",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "blair-new",
+    "titleJa": "The Blair Witch Project",
+    "titleEn": "The Blair Witch Project",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "horror",
+    "format": "film",
+    "bodyJa": "森の魔女の伝説を描く新作。米国日程はVariety報道。",
+    "bodyEn": "A new take on the legend in the woods. US timing reported by Variety.",
+    "sourceUrl": "https://au.variety.com/2026/film/news/blair-witch-project-reboot-2027-release-date-37921",
+    "releaseType": "cinema",
+    "releaseDate": null,
+    "releaseJa": "2027-09-24 · US",
+    "releaseEn": "2027-09-24 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-09-24",
+        "precision": "day",
+        "sourceUrl": "https://au.variety.com/2026/film/news/blair-witch-project-reboot-2027-release-date-37921",
+        "type": "cinema",
+        "status": "reported",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "mummy-book",
+    "titleJa": "The Mummy: Book of the Dead",
+    "titleEn": "The Mummy: Book of the Dead",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "horror",
+    "format": "film",
+    "bodyJa": "古代の呪いをめぐる『ハムナプトラ』シリーズの新章。",
+    "bodyEn": "A new chapter in The Mummy’s saga of ancient curses.",
+    "sourceUrl": "https://www.universalpictures.com/movies/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-10-15",
+    "releaseJa": "2027-10-15 · US",
+    "releaseEn": "2027-10-15 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027-10-15",
+        "precision": "day",
+        "sourceUrl": "https://www.universalpictures.com/movies/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "gollum",
+    "titleJa": "ロード・オブ・ザ・リング 失われたゴラム",
+    "titleEn": "The Lord of the Rings: The Hunt for Gollum",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "fantasy",
+    "format": "film",
+    "bodyJa": "中つ国で繰り広げられるゴラムの追跡劇。日米同時公開予定。",
+    "bodyEn": "The search for Gollum takes audiences back to Middle-earth.",
+    "sourceUrl": "https://www.warnerbros.co.jp/news/1zfv-o9hl/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-12-17",
+    "releaseJa": "2027-12-17 · JP",
+    "releaseEn": "2027-12-17 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027-12-17",
+        "precision": "day",
+        "sourceUrl": "https://www.warnerbros.co.jp/news/1zfv-o9hl/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      },
+      {
+        "region": "US",
+        "date": "2027-12-17",
+        "precision": "day",
+        "sourceUrl": "https://www.warnerbros.co.jp/news/1zfv-o9hl/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "https://www.youtube.com/watch?v=xzusELQ8lJU",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "blackmere",
+    "titleJa": "Charlie Brooker’s Blackmere",
+    "titleEn": "Charlie Brooker’s Blackmere",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "thriller",
+    "format": "series",
+    "bodyJa": "『ブラック・ミラー』のチャーリー・ブルッカーが手がける犯罪捜査ドラマ。",
+    "bodyEn": "Black Mirror creator Charlie Brooker turns to detective fiction.",
+    "sourceUrl": "https://www.netflix.com/tudum/articles/charlie-brooker-crime-thriller",
+    "releaseType": "streaming",
+    "releaseDate": null,
+    "releaseJa": "2027 · US",
+    "releaseEn": "2027 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2027",
+        "precision": "year",
+        "sourceUrl": "https://www.netflix.com/tudum/articles/charlie-brooker-crime-thriller",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "not-alone",
+    "titleJa": "ノット・アローン",
+    "titleEn": "Not Alone",
+    "category": "general",
+    "categories": [
+      "general"
+    ],
+    "genre": "animation",
+    "format": "film",
+    "bodyJa": "イルミネーションが贈るオリジナル長編アニメーション。",
+    "bodyEn": "An original animated feature from Illumination.",
+    "sourceUrl": "https://tohotowa.co.jp/",
+    "releaseType": "cinema",
+    "releaseDate": null,
+    "releaseJa": "2027 · JP",
+    "releaseEn": "2027 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027",
+        "precision": "year",
+        "sourceUrl": "https://tohotowa.co.jp/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      },
+      {
+        "region": "US",
+        "date": "2027-04",
+        "precision": "month",
+        "sourceUrl": "https://www.universalpictures.com/movies/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "wed3",
+    "titleJa": "ウェンズデー シーズン3",
+    "titleEn": "Wednesday · Season 3",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "horror",
+    "format": "series",
+    "bodyJa": "ジェナ・オルテガがウェンズデー役に戻る。シーズン3は撮影終了を発表。",
+    "bodyEn": "Jenna Ortega returns as Wednesday. Netflix has announced that season three has wrapped.",
+    "sourceUrl": "https://www.netflix.com/tudum/articles/wednesday-season-3-release-date",
+    "releaseType": "streaming",
+    "releaseDate": null,
+    "releaseJa": "日程未定 · US",
+    "releaseEn": "TBA · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": null,
+        "precision": "unknown",
+        "sourceUrl": "https://www.netflix.com/tudum/articles/wednesday-season-3-release-date",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "goen",
+    "titleJa": "ご縁がありますように",
+    "titleEn": "Goen ga Arimasu You ni",
+    "category": "horror",
+    "categories": [
+      "horror"
+    ],
+    "genre": "horror",
+    "format": "film",
+    "bodyJa": "幸せを願う婚活の記録が恐怖に変わる。渋谷の「未体験ゾーンの映画たち2027」で上映予定。",
+    "bodyEn": "The search for a partner turns terrifying in a mockumentary screening at Human Trust Cinema Shibuya.",
+    "sourceUrl": "https://www.at-e.co.jp/index.php/2026/12/14/goen/",
+    "releaseType": "cinema",
+    "releaseDate": "2027-01-29",
+    "releaseJa": "2027-01-29 · JP",
+    "releaseEn": "2027-01-29 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2027-01-29",
+        "precision": "day",
+        "sourceUrl": "https://www.at-e.co.jp/index.php/2026/12/14/goen/",
+        "type": "cinema",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "quiztopia",
+    "titleJa": "国民クイズ",
+    "titleEn": "Quiztopia",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "thriller",
+    "format": "series",
+    "bodyJa": "望みを何でもかなえるクイズ番組に支配された日本。山田孝之主演の全8話。",
+    "bodyEn": "A quiz show promises the winner anything they desire in this eight-part dystopia.",
+    "sourceUrl": "https://about.netflix.com/ja/news/netflix-unveils-trailer-and-key-art-for-quiztopia",
+    "releaseType": "streaming",
+    "releaseDate": "2026-12-17",
+    "releaseJa": "2026-12-17 · JP",
+    "releaseEn": "2026-12-17 · JP",
+    "releases": [
+      {
+        "region": "JP",
+        "date": "2026-12-17",
+        "precision": "day",
+        "sourceUrl": "https://about.netflix.com/ja/news/netflix-unveils-trailer-and-key-art-for-quiztopia",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      },
+      {
+        "region": "US",
+        "date": "2026-12-17",
+        "precision": "day",
+        "sourceUrl": "https://about.netflix.com/ja/news/netflix-unveils-trailer-and-key-art-for-quiztopia",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "hide-see",
+    "titleJa": "Hide and See!",
+    "titleEn": "Hide and See!",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "thriller",
+    "format": "series",
+    "bodyJa": "若い女性の死に揺れる小さな町。故郷に戻った記者が、その秘密に迫る。",
+    "bodyEn": "A journalist returns home after a mysterious death shakes the small town of Yenibelde.",
+    "sourceUrl": "https://media.netflix.com/en/only-on-netflix/82061810",
+    "releaseType": "streaming",
+    "releaseDate": "2026-12-17",
+    "releaseJa": "2026-12-17 · US",
+    "releaseEn": "2026-12-17 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2026-12-17",
+        "precision": "day",
+        "sourceUrl": "https://www.netflix.com/tudum/articles/new-on-netflix?pubDate=20250505",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
+  },
+  {
+    "id": "ramsey",
+    "titleJa": "The Murder of JonBenét Ramsey",
+    "titleEn": "The Murder of JonBenét Ramsey",
+    "category": "series",
+    "categories": [
+      "series"
+    ],
+    "genre": "thriller",
+    "format": "series",
+    "bodyJa": "1996年に起きた未解決事件と、報道の渦中に置かれた一家を描くドラマ。",
+    "bodyEn": "A family faces grief and scrutiny in this dramatisation of an unsolved 1996 case.",
+    "sourceUrl": "https://media.netflix.com/en/only-on-netflix/82925778",
+    "releaseType": "streaming",
+    "releaseDate": "2026-12-10",
+    "releaseJa": "2026-12-10 · US",
+    "releaseEn": "2026-12-10 · US",
+    "releases": [
+      {
+        "region": "US",
+        "date": "2026-12-10",
+        "precision": "day",
+        "sourceUrl": "https://www.netflix.com/tudum/articles/new-on-netflix?pubDate=20250505",
+        "type": "streaming",
+        "status": "announced",
+        "checkedAt": "2026-12-15"
+      }
+    ],
+    "updatedAt": "2026-12-15",
+    "featured": false,
+    "published": true,
+    "trailerUrl": "",
+    "imageUrl": "",
+    "imageSource": "HORAMI CINEMA",
+    "imageBasis": "Original editorial SVG",
+    "reviewId": null
   }
 ]
