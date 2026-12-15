@@ -3,17 +3,8 @@ const pageSize = 24;
 let movies=[],lang=((new URLSearchParams(location.search).get('lang') || document.documentElement.lang)==='en'?'en':'ja'),category='all',limit=pageSize,selected=null,discovery={},lastFocus=null;
 const $=s=>document.querySelector(s),t=(ja,en)=>lang==='ja'?ja:en;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const watchKey = 'horami_cinema.watchlist.v1';
-function readWatchlist() {
-  try {
-    const ids = JSON.parse(localStorage.getItem(watchKey) || '[]');
-    return new Set(Array.isArray(ids) ? ids.filter(id => typeof id === 'string') : []);
-  } catch {
-    return new Set();
-  }
-}
-let watchlist = readWatchlist();
-let watchOnly = false;
+const S=window.CinemaStore;
+
 let catalogConfig, catalogThemes = [], activeDrop, previousHeading;
 let discoveryOrder = [];
 let discoveryFirstCount = 0;
@@ -66,7 +57,7 @@ function initializeDiscovery(reviews, posterQuality) {
 }
 
 function isDiscoveryBrowse() {
-  return !activeDrop && !norm($('#search').value) && !watchOnly &&
+  return !activeDrop && !norm($('#search').value) &&
     category === 'all' && $('#sort').value === 'browse' &&
     !$('#provider-filter').value && !$('#access-filter').value && !$('#mood-filter').value && !$('#scare-filter').value && !Number($('#rating-filter').value);
 }
@@ -98,12 +89,9 @@ function renderDropHeading() {
   if (!viewedDrops.has(key)) {window.track?.('drop_view/'+key);viewedDrops.add(key);}
 }
 
-function paintWatchButton() {
-  const button = $('#watch-save');
-  if (!button || !selected) return;
-  const saved = watchlist.has(selected.id);
-  button.setAttribute('aria-pressed', String(saved));
-  button.textContent = saved ? t('✓ 観たいリストに追加済み','✓ On my watchlist') : t('＋ 観たいリストに追加','＋ Add to my watchlist');
+function paintWatchButton(){
+ const b=$('#watch-save');if(!b||!selected)return;
+ const x=S.get(selected.id);b.textContent=S.label(x);b.setAttribute('aria-pressed',!!x);
 }
 
 const detailFilters = {'provider-filter':'','access-filter':'','scare-filter':'','rating-filter':'0','mood-filter':'',sort:'browse'};
@@ -124,44 +112,20 @@ $('#reset-filters').onclick=()=>{
   for(const [id,initial] of Object.entries(detailFilters)) $('#'+id).value=initial;
   limit=pageSize;renderCards();$('#filters-toggle').focus();
 };
-function paintWatchFilter() {
-  $('#my-tickets').href = 'tickets.html?lang='+lang;
-  const button = $('#watch-filter');
-  const premieres = $('#premiere-watch');
-  if (premieres) {
-    premieres.hidden = !watchOnly;
-    premieres.href = 'coming-soon.html?saved=1&lang='+lang;
-    premieres.textContent = t('保存した新作を見る →','View saved premieres →');
-  }
-  button.setAttribute('aria-pressed', String(watchOnly));
-  button.textContent = (watchOnly ? '✓ ' : '') + t('観たいリスト','My watchlist') + ' (' + watchlist.size + ')';
+function toggleSaved(id,place,notice){
+ const before=S.get(id), route=place==='card'?(activeDrop?'drop':'home'):'modal';
+ if(!S.save(id,route))return S.error();
+ if(!before){
+  if(activeDrop)window.track?.('drop_watchlist_save/'+activeDrop.id+'/'+id);
+  window.track?.('watchlist_save/'+place+'/'+id);
+ }
+ if(notice&&place==='card')notice.textContent=S.label(S.get(id));
 }
-
-function toggleSaved(id,place,notice) {
-
-    if (watchlist.has(id)) watchlist.delete(id);
-    else watchlist.add(id);
-    try {
-      localStorage.setItem(watchKey, JSON.stringify([...watchlist]));
-      if(activeDrop && watchlist.has(id)) window.track?.("drop_watchlist_save/"+activeDrop.id+"/"+id);
-      window.track?.((watchlist.has(id) ? "watchlist_save/" : "watchlist_remove/") + place + "/" + id);
-    } catch {
-      notice.textContent = t('このタブを開いている間だけ保存できます。','Saved for this tab only.');
-    }
-}
-$('#watch-filter').onclick = () => {
-  watchOnly = !watchOnly;
-  limit = pageSize;
-  renderCards();
-};
-
-window.addEventListener('storage', event => {
-  if (event.key === watchKey || event.key === null) {
-    watchlist = readWatchlist();
-    paintWatchButton();
-    renderCards();
-  }
+addEventListener('cinema-change',()=>{
+ paintWatchButton();
+ document.querySelectorAll('[data-save-card]').forEach(b=>{const x=S.get(b.dataset.saveCard);b.setAttribute('aria-pressed',!!x);b.title=S.label(x);b.setAttribute('aria-label',b.parentNode.querySelector('.film-name').textContent+' · '+b.title)});
 });
+
 function norm(text) {
   return text.normalize('NFKC').toLowerCase()
     .replace(/[ァ-ヶ]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0x60))
@@ -204,21 +168,19 @@ function renderCards(){
    }
    if(address.href!==location.href)history.replaceState(history.state,'',address);
  }
- syncFilterPanel();paintWatchFilter();$('#error').textContent='';document.querySelectorAll('[data-mood]').forEach(b=>{b.classList.toggle('chosen',b.dataset.mood===$('#mood-filter').value);b.setAttribute('aria-pressed',String(b.dataset.mood===$('#mood-filter').value))});const sort=$('#sort').value,q=norm($('#search').value);const browse = isDiscoveryBrowse();
-let list = browse ? discoveryOrder : movies.filter(m=>(!activeDrop || activeDrop.ids.has(m.id))&&(!watchOnly||watchlist.has(m.id))&&matchExtra(m)&&(!q||norm(m.jp+' '+m.en+' '+(m.cast||'')+' '+(m.castEn||'')).includes(q))&&(category==='all'||(category==='horror'&&isHorror(m))||(category==='films'&&!isHorror(m))||(category==='series'&&m.format==='series'))&&(!sort.startsWith('scare-')||isHorror(m))&&(!sort.startsWith('story-')||m.rating_category==='non_horror'));if (!browse) list.sort((a,b)=>sort==='rating'?(b.rating??-1)-(a.rating??-1):sort==='year'?(b.year??0)-(a.year??0)||a.en.localeCompare(b.en):sort==='story-high'?b.story-a.story:sort==='story-low'?a.story-b.story:sort==='scare-high'?b.scare-a.scare:sort==='scare-low'?a.scare-b.scare:(b.postedAt??0)-(a.postedAt??0));$('#empty-results p').textContent = watchOnly && !watchlist.size
-  ? t('作品を開いて「観たいリストに追加」を押すと、ここに並びます。','Open a title and add it to your watchlist to see it here.')
-  : t('条件に合う作品が見つかりませんでした。','No titles match your search and filters.');
+ syncFilterPanel();$('#error').textContent='';document.querySelectorAll('[data-mood]').forEach(b=>{b.classList.toggle('chosen',b.dataset.mood===$('#mood-filter').value);b.setAttribute('aria-pressed',String(b.dataset.mood===$('#mood-filter').value))});const sort=$('#sort').value,q=norm($('#search').value);const browse = isDiscoveryBrowse();
+let list = browse ? discoveryOrder : movies.filter(m=>(!activeDrop || activeDrop.ids.has(m.id))&&matchExtra(m)&&(!q||norm(m.jp+' '+m.en+' '+(m.cast||'')+' '+(m.castEn||'')).includes(q))&&(category==='all'||(category==='horror'&&isHorror(m))||(category==='films'&&!isHorror(m))||(category==='series'&&m.format==='series'))&&(!sort.startsWith('scare-')||isHorror(m))&&(!sort.startsWith('story-')||m.rating_category==='non_horror'));if (!browse) list.sort((a,b)=>sort==='rating'?(b.rating??-1)-(a.rating??-1):sort==='year'?(b.year??0)-(a.year??0)||a.en.localeCompare(b.en):sort==='story-high'?b.story-a.story:sort==='story-low'?a.story-b.story:sort==='scare-high'?b.scare-a.scare:sort==='scare-low'?a.scare-b.scare:(b.postedAt??0)-(a.postedAt??0));$('#empty-results p').textContent = t('条件に合う作品が見つかりませんでした。','No titles match your search and filters.');
 $('#empty-results').hidden = !movies.length || list.length > 0;$('#total').textContent=list.length===movies.length ? movies.length+t('件のレビュー',' reviews') : list.length+t('作品 ／ ',' of ')+movies.length+t('件',' titles');
 const visibleLimit = browse ? discoveryFirstCount + (limit - pageSize) : limit;
-$('#count').textContent=list.length+t('作品',' titles');$('#cards').innerHTML=list.slice(0,visibleLimit).map(m=>`<article><button type="button" class="bookmark" data-save-card="${esc(m.id)}" aria-pressed="${watchlist.has(m.id)}" aria-label="${esc(t(m.jp,m.en)+t('の観たいリスト登録を切り替える',': toggle watchlist'))}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="cover ${esc(m.style)}" data-id="${esc(m.id)}" aria-label="${esc(t(m.jp,m.en))}">${safeUrl(m.posterUrl)?`<img class="poster-image" ${window.HoramiPosters?.attr(m.id,false)||`src="${esc(safeUrl(m.posterUrl))}" width="${(window.posterDimensions?.(m.id)||[1,1])[0]}" height="${(window.posterDimensions?.(m.id)||[1,1])[1]}"`} loading="lazy" alt="${esc(t(m.jp,m.en))}" referrerpolicy="no-referrer">`:`<strong>${esc(t(m.jp,m.en))}</strong>`}</button><div class="film-caption">
+$('#count').textContent=list.length+t('作品',' titles');$('#cards').innerHTML=list.slice(0,visibleLimit).map(m=>`<article><button type="button" class="bookmark" data-save-card="${esc(m.id)}" aria-pressed="${!!S.get(m.id)}" aria-label="${esc(t(m.jp,m.en)+' · '+S.label(S.get(m.id)))}"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg></button><button class="cover ${esc(m.style)}" data-id="${esc(m.id)}" aria-label="${esc(t(m.jp,m.en))}">${safeUrl(m.posterUrl)?`<img class="poster-image" ${window.HoramiPosters?.attr(m.id,false)||`src="${esc(safeUrl(m.posterUrl))}" width="${(window.posterDimensions?.(m.id)||[1,1])[0]}" height="${(window.posterDimensions?.(m.id)||[1,1])[1]}"`} loading="lazy" alt="${esc(t(m.jp,m.en))}" referrerpolicy="no-referrer">`:`<strong>${esc(t(m.jp,m.en))}</strong>`}</button><div class="film-caption">
 <button class="film-name" data-id="${esc(m.id)}">${esc(t(m.jp,m.en))}</button>
 <div class="film-meta">${m.year||t('公開年未確認','Year unconfirmed')} · ${m.format==='series'?t('シリーズ','Series'):isHorror(m)?t('ホラー・スリラー','Horror & thriller'):t('映画','Film')}</div>
 <div class="film-scores"><span><span class="sr-only">${t('おすすめ度','Recommended')}</span><b aria-hidden="true">★</b> ${m.rating==null?'—':m.rating.toFixed(1)}</span>
 ${!isHorror(m)?`<span><span class="sr-only">${t('ストーリー度','Story')}</span><svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M10 5Q6 2 1 4v12q5-2 9 1 4-3 9-1V4q-5-2-9 1v12"/></svg> ${m.story.toFixed(1)}</span>`:`<span><span class="sr-only">${t('ホラー度','Scare')}</span><img src="assets/ghost.svg" alt=""> ${m.scare.toFixed(1)}</span>`}</div></div></article>`).join('');window.decorateCinema?.(list.slice(0,visibleLimit), browse);$('#more').hidden=list.length<=visibleLimit;$('#more').textContent=t('もっと見る','Show more');}
-function open(m){const changed=selected?.id!==m.id;if(!selected)lastFocus=document.activeElement;selected=m;const part=(j,e,ja,en)=>{const v=t(ja,en);return v?`<h3>${t(j,e)}</h3><p class="review-text">${esc(v)}</p>`:''};if(changed){window.track?.('review/'+m.id+'/'+lang+'/'+category);window.track?.('review_view/modal/'+m.id+'/'+lang);}$('#dialog').innerHTML=`<div class="overlay"><section class="modal" role="dialog" aria-modal="true" aria-label="${esc(t(m.jp,m.en))}"><button class="close" aria-label="${t('閉じる','Close')}">×</button><div class="modal-banner jewel-display"><span class="jewel-caption" aria-hidden="true">THE HORAMI COLLECTION</span><div class="jewel-poster-frame"><img ${window.HoramiPosters?.attr(m.id,true)||`src="${esc(safeUrl(m.posterUrl))}"`} referrerpolicy="no-referrer" alt="${esc(t(m.jp,m.en))}"></div><span class="jewel-base" aria-hidden="true"></span><span class="jewel-glint glint-left" aria-hidden="true">✧</span><span class="jewel-glint glint-right" aria-hidden="true">✦</span></div><span class="eyebrow">${m.format==='series'?'SERIES':'FILM'} ${m.year||''}</span><h2><a href="reviews/${encodeURIComponent(m.id)}${t('','-en')}.html" data-track="review-page/${esc(m.id)}">${esc(t(m.jp,m.en))} <small aria-hidden="true">↗</small></a></h2><div class="modal-ratings"><span><b>${t('おすすめ度','Recommended')}</b>${stars(m.rating)}</span>${isHorror(m)?`<span><b>${t('ホラー度','Scare')}</b>${ghosts(m.scare)}</span>`:`<span><b>${t('ストーリー度','Story')}</b>${stars(m.story)}</span>`}</div><button type="button" class="secondary" id="watch-save"></button><span role="status" id="watch-notice"></span><p class="modal-hook">${esc(t(m.hook,m.hookEn))}</p>${part('あらすじ','Synopsis',m.synopsis,m.synopsisEn)}${part('ホラみちゃんの本音','My thoughts',m.review,m.reviewEn||'English translation has not been added to this archived review yet.')}${window.relatedEdition?.(m.id)||''}${vod(m)}${part('主な出演者','Cast',m.cast,m.castEn)}${part('知るともっと面白い、豆知識。','A little movie trivia.',m.trivia,m.triviaEn)}${/^https:\/\//.test(m.sourceUrl||'')?`<p><a href="${esc(m.sourceUrl)}" target="_blank" rel="noreferrer">${t('出典','Source')} ↗</a></p>`:''}${/^https:\/\/www\.instagram\.com\/p\//.test(m.instagramUrl||'')?`<a class="primary" href="${esc(m.instagramUrl)}" target="_blank" rel="noreferrer">${t('Instagramで投稿を見る','Open Instagram post')} ↗</a>`:''}<p class="fine">${t('この映画、どう感じた？ 没入型ホラーリールと新着レビューは','What stayed with you? Find immersive horror reels and fresh reviews on')} <a href="https://www.instagram.com/dontlookback25/" target="_blank" rel="noopener">Instagram ↗</a></p></section></div>`;paintWatchButton();document.body.classList.add('dialog-open');$('#dialog .close').focus();}
-function close(){if(!selected)return;const id=selected.id;selected=null;$('#dialog').innerHTML='';document.body.classList.remove('dialog-open');(lastFocus?.isConnected ? lastFocus : (id && document.querySelector('[data-id="'+CSS.escape(id)+'"]')) || $('#watch-filter')).focus()}
+function open(m){const changed=selected?.id!==m.id;if(!selected)lastFocus=document.activeElement;selected=m;const part=(j,e,ja,en)=>{const v=t(ja,en);return v?`<h3>${t(j,e)}</h3><p class="review-text">${esc(v)}</p>`:''};if(changed){window.track?.('review/'+m.id+'/'+lang+'/'+category);window.track?.('review_view/modal/'+m.id+'/'+lang);}$('#dialog').innerHTML=`<div class="overlay"><section class="modal" role="dialog" aria-modal="true" aria-label="${esc(t(m.jp,m.en))}"><button class="close" aria-label="${t('閉じる','Close')}">×</button><div class="film-hero"><img ${window.HoramiPosters?.attr(m.id,true)||`src="${esc(safeUrl(m.posterUrl))}"`} referrerpolicy="no-referrer" alt="${esc(t(m.jp,m.en))}"></div><span class="eyebrow">${m.format==='series'?t('シリーズ','SERIES'):t('映画','FILM')} · ${m.year||''}</span><h2><a href="reviews/${encodeURIComponent(m.id)}${t('','-en')}.html" data-track="review-page/${esc(m.id)}">${esc(t(m.jp,m.en))} <small aria-hidden="true">↗</small></a></h2><div class="modal-ratings"><span><b>${t('おすすめ度','Recommended')}</b>${stars(m.rating)}</span>${isHorror(m)?`<span><b>${t('ホラー度','Scare')}</b>${ghosts(m.scare)}</span>`:`<span><b>${t('ストーリー度','Story')}</b>${stars(m.story)}</span>`}</div><button type="button" class="secondary" id="watch-save"></button><span role="status" id="watch-notice"></span><p class="modal-hook">${esc(t(m.hook,m.hookEn))}</p>${part('ホラみちゃんの本音','My thoughts',m.review,m.reviewEn||'English translation has not been added to this archived review yet.')}${window.relatedEdition?.(m.id)||''}${part('あらすじ','Synopsis',m.synopsis,m.synopsisEn)}${part('主な出演者','Cast',m.cast,m.castEn)}${part('知るともっと面白い、豆知識。','A little movie trivia.',m.trivia,m.triviaEn)}${vod(m)}${/^https:\/\//.test(m.sourceUrl||'')?`<p><a href="${esc(m.sourceUrl)}" target="_blank" rel="noreferrer">${t('出典','Source')} ↗</a></p>`:''}${/^https:\/\/www\.instagram\.com\/p\//.test(m.instagramUrl||'')?`<a class="primary" href="${esc(m.instagramUrl)}" target="_blank" rel="noreferrer">${t('Instagramで投稿を見る','Open Instagram post')} ↗</a>`:''}<p class="fine">${t('この映画、どう感じた？ 没入型ホラーリールと新着レビューは','What stayed with you? Find immersive horror reels and fresh reviews on')} <a href="https://www.instagram.com/dontlookback25/" target="_blank" rel="noopener">Instagram ↗</a></p></section></div>`;paintWatchButton();document.body.classList.add('dialog-open');$('#dialog .close').focus();}
+function close(){if(!selected)return;const id=selected.id;selected=null;$('#dialog').innerHTML='';document.body.classList.remove('dialog-open');(lastFocus?.isConnected ? lastFocus : (id && document.querySelector('[data-id="'+CSS.escape(id)+'"]')) || $('#search')).focus()}
 $('#language').onclick=()=>{lang=lang==='ja'?'en':'ja';render()};$('#clear-search').onclick = () => {
-  watchOnly = false;
+
   $('#search').value = '';
   $('#scare-filter').value = '';
   $('#rating-filter').value = '0';
@@ -232,12 +194,11 @@ $('#language').onclick=()=>{lang=lang==='ja'?'en':'ja';render()};$('#clear-searc
   $('#search').focus();
 };
 $('#search').oninput=()=>{limit=pageSize;renderCards()};$('#sort').onchange=()=>{limit=pageSize;renderCards();window.track?.('sort/'+$('#sort').value)};$('#more').onclick=()=>{limit+=pageSize;renderCards()};$('#categories').onclick=e=>{if(e.target.dataset.category){if(category===e.target.dataset.category)return;category=e.target.dataset.category;window.track?.('category/'+category);limit=pageSize;render()}};$('#cards').onclick=e=>{const save=e.target.closest('[data-save-card]');
- if(save){const id=save.dataset.saveCard;toggleSaved(id,'card',$('#card-notice'));renderCards();(document.querySelector('[data-save-card="'+CSS.escape(id)+'"]')||$('#watch-filter')).focus({preventScroll:true});return}
+ if(save){const id=save.dataset.saveCard;toggleSaved(id,'card',$('#card-notice'));(document.querySelector('[data-save-card="'+CSS.escape(id)+'"]')||$('#search')).focus({preventScroll:true});return}
  const b=e.target.closest('[data-id]');if(b){if(activeDrop)window.track?.('drop_movie_click/'+activeDrop.id+'/'+b.dataset.id);window.track?.('movie_card/'+b.dataset.id+'/'+lang);open(movies.find(x=>x.id===b.dataset.id))}};$('#dialog').onclick=e=>{
   if (selected && e.target.closest('#watch-save')) {
     toggleSaved(selected.id,'modal',$('#watch-notice'));
     paintWatchButton();
-    renderCards();
     return;
   }
 if(e.target.classList.contains('overlay')||e.target.closest('.close'))close()};document.addEventListener('keydown',e=>{if(e.key==='Escape')close();if(e.key==='Tab'&&selected){const nodes=[...$('#dialog').querySelectorAll('button,a[href]')],first=nodes[0],last=nodes.at(-1);if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus()}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus()}}});Promise.all([fetch('data/discovery.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({})),fetch('data/reviews.json?v=quality407').then(r=>{if(!r.ok)throw Error();return r.json()}),
@@ -262,7 +223,6 @@ const restoreBrowse = restoredHome && isDiscoveryBrowse();
 if (restoreBrowse) limit = restoredHome.limit;
 render();
 if (restoreBrowse) requestAnimationFrame(() => window.scrollTo({top: restoredHome.scrollY, behavior: 'instant'}));
-const requested=new URLSearchParams(location.search).get('review');if(requested){const found=movies.find(m=>m.id===requested);if(found)open(found)}}).catch(()=>$('#error').textContent=t('レビューを読み込めませんでした。再読み込みしてください。','Could not load reviews. Please reload.'));render();
-
+const requested=S.alias(new URLSearchParams(location.search).get('review'));if(requested){const found=movies.find(m=>m.id===requested);if(found)open(found)}}).catch(()=>$('#error').textContent=t('レビューを読み込めませんでした。再読み込みしてください。','Could not load reviews. Please reload.'));render();
 
 for(const id of ['scare-filter','rating-filter','mood-filter','provider-filter','access-filter'])$('#'+id).onchange=()=>{limit=pageSize;renderCards();window.track?.('filter/'+id+'/'+encodeURIComponent($('#'+id).value||'all'))};

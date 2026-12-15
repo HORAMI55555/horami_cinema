@@ -3,60 +3,74 @@
 const M=Maison,{$,t,esc,lang,track,notice}=M,params=new URLSearchParams(location.search);
 document.documentElement.lang=params.get('lang')==='en'?'en':'ja';
 const drawer=$('#drawer'),box=$('#inside');
-let tab='all',rows=[],current;
+const S=CinemaStore;
+let tab='next',rows=[];
 const btn=(id,str)=>`<button id="${id}">${str}</button>`;
-const options=(s,values)=>{const sel=$(s),v=sel.value;sel.replaceChildren(...values.map(([id,text])=>new Option(text,id)));if(v)sel.value=v};
+const routes=()=>({home:'Home',modal:t('作品詳細','Movie details'),page:t('レビュー','Review'),collection:t('特集','Features'),rank:t('ランキング','Rankings'),drop:'Cinema Drops',tonight:t('シネマガチャ','Cinema Draw'),destiny:t('映画診断','Movie quiz'),premiere:'Premiere',memory:t('鑑賞記録','Viewing log'),watchlist:t('旧リスト','Legacy list')});
+function options(id,values){
+ const sel=$(id),v=sel.value;sel.replaceChildren(...values.map(([key,text])=>new Option(text,key)));
+ if(v&&values.some(([k])=>k===v))sel.value=v;
+ sel.setAttribute('aria-label',values[0]?.[1]||'Titles');
+}
 function labels(){
  M.localize();
- $('#tabs').innerHTML=Object.entries({all:'ALL',...M.labels}).map(([id,text])=>`<button data-tab="${id}">${text}</button>`).join('');
- $('#query').placeholder=t('作品名で検索','Search by title');
- $('#query').setAttribute('aria-label',$('#query').placeholder);
- $('#sort').setAttribute('aria-label',t('並び順','Sort'));
- $('#seen').setAttribute('aria-label',t('鑑賞状態','Viewing status'));
+ $('#query').placeholder=t('作品名で検索','Search by title');$('#query').setAttribute('aria-label',$('#query').placeholder);
+ $('#refine').textContent=t('絞り込み','Filters');
+ $('#add').textContent=t('＋ 鑑賞を記録','＋ Log a film');
  $('#close').setAttribute('aria-label',t('閉じる','Close'));
- options('#sort',[['saved',t('保存が新しい順','Recently saved')],['date',t('公開が新しい順','Latest release')],['early',t('公開が早い順','Earliest release')]]);
- options('#seen',[['all',t('すべて','Any status')],['yes',t('鑑賞済み','Watched')],['no',t('未鑑賞','Not watched')]]);
- $('#backup').textContent=t('バックアップ','Back up JSON');$('#restore').textContent=t('復元','Restore');
- $('#add').textContent=t('＋ 鑑賞記録','＋ Log a film');
- $('#device').textContent=t('このブラウザだけに保存されます。端末間の移行にはバックアップをご利用ください。','Stored in this browser only. Use a backup to move your tickets to another device.');
+ $('#device').textContent=t('このブラウザだけに保存されます。端末を変える前にバックアップしてください。復元時は既存の記録と統合し、削除した作品は除きます。','Stored in this browser only. Back up before moving devices. Restores merge records and skip deleted titles.');
+ $('#backup').textContent=t('バックアップ','Back up');$('#restore').textContent=t('復元','Restore');
+ options('#genre',[['',t('全ジャンル','Any genre')],['horror',t('ホラー','Horror')],['non_horror',t('ホラー以外','Beyond horror')]]);
+ options('#format',[['',t('すべての形式','Any format')],['film',t('映画','Film')],['series',t('シリーズ','Series')]]);
+ options('#release',[['',t('すべての公開状況','Any release')],['soon',t('公開予定のみ','Upcoming only')]]);
+ options('#route',[['',t('すべての出会い','Any origin')],...Object.entries(routes())]);
+ options('#sort',[['saved',t('保存日順','Recently saved')],['release',t('公開日順','Release date')],['watched',t('鑑賞日順','Last watched')]]);
 }
 function render(){
- const all=M.list(),dates=new Map(all.map(x=>[x,M.release(x).date])),q=$('#query').value.trim().normalize('NFKC').toLowerCase(),sort=$('#sort').value;
+ const all=M.list(),mem=tab==='mem',q=$('#query').value.trim().normalize('NFKC').toLowerCase();
+ $('#tabs').innerHTML=[['next','NEXT',t('これから観る映画','Your next films.')],['mem','MEMORIES',t('鑑賞の記録',"Films you've experienced.")]].map(([v,label,sub])=>
+  `<button data-tab="${v}" aria-pressed="${tab===v}">${label} <sup>${all.filter(x=>!!x.watched===(v==='mem')).length}</sup><small>${sub}</small></button>`).join('');
+ $('#verse').textContent=mem?t('観終わっても、心に残る物語たち。','Stories that stay with you.'):t('まだ出会っていない、物語たち。','Stories waiting to find you.');
+ const sort=$('#sort').value,dates=new Map();
  const found=all.filter(x=>{
-  const m=M.movie(x),v=$('#seen').value;
-  return (tab==='all'||x.type===tab)&&(v==='all'||!!M.memory(x)===(v==='yes'))&&[m?.jp,m?.en,m?.titleJa,m?.titleEn].some(a=>String(a||'').normalize('NFKC').toLowerCase().includes(q));
- }).sort((a,b)=>{
-  const x=dates.get(a),y=dates.get(b);
-  return sort==='saved'?b.saved.localeCompare(a.saved):!x||!y?Number(!x)-Number(!y):x.localeCompare(y)*(sort==='date'?-1:1);
- });
- document.querySelectorAll('[data-tab]').forEach(b=>b.setAttribute('aria-pressed',tab===b.dataset.tab));
- $('#counted').textContent=found.length+' / '+all.length+t(' 枚',' tickets');
- $('#album').innerHTML=found.length?found.map(x=>`<section>${M.ticket(x)}<button class="inspect" data-id="${esc(x.id)}">${t('チケット詳細','Ticket details')}　↗</button></section>`).join('')+`<p class="note">${M.disclaimer()}</p>`:`
- <div class="unused"><div class="pass"><div class="pass-inner"><div class="maker">HORAMI CINEMA</div><h2>${all.length?t('該当するチケットはありません','No matches'):t('最初の一枚を、あなたに。','Your first story awaits.')}</h2><i>Collect the stories that stay with you.</i></div><div class="stub"><span>✦</span><strong>ADMIT ONE</strong><div></div></div></div>
+  const m=M.movie(x),r=M.release(x);
+  dates.set(x,sort==='release'?r.date:x[sort]);
+  const genre=m?.rating_category||(m?.genre==='horror'?'horror':'non_horror');
+  return !!x.watched===mem&&(!$('#genre').value||genre===$('#genre').value)&&(!$('#format').value||m?.format===$('#format').value)&&
+   (!$('#release').value||(x.newsId&&!r.passed))&&(!$('#route').value||x.routes.includes($('#route').value))&&
+   [m?.jp,m?.en,m?.titleJa,m?.titleEn,x.work].some(a=>String(a||'').normalize('NFKC').toLowerCase().includes(q));
+ }).sort((a,b)=>(dates.get(b)||'').localeCompare(dates.get(a)||''));
+ $('#counted').textContent=found.length+t(' 枚',found.length===1?' ticket':' tickets');
+ $('#album').innerHTML=found.length?found.map(x=>`<section>${M.ticket(x)}<div class="row-controls"><button class="inspect" data-id="${esc(x.id)}">${t('詳細','Details')} ↗</button>
+ <button data-edit="${esc(x.id)}">${mem?t('鑑賞日を変更','Edit date'):t('鑑賞済みにする','Mark watched')}</button></div></section>`).join('')+`<p class="note">${M.disclaimer()}</p>`:`
+ <div class="unused"><div class="pass"><div class="pass-inner"><div class="maker">HORAMI CINEMA</div><h2>${all.some(x=>!!x.watched===mem)?t('該当するチケットはありません','No matches'):t('最初の一枚を、あなたに。','Your first story awaits.')}</h2><i>Collect the stories that stay with you.</i></div><div class="stub"><span>✦</span><strong>ADMIT ONE</strong><div></div></div></div>
  <p class="note">${M.disclaimer()}</p>
- <div class="actions">${[['gacha',t('映画ガチャ','Atelier')],['quiz',t('映画診断','Oracle')],['coming-soon','Premiere'],['index',t('レビュー一覧','Reviews')]].map(([s,text])=>`<a data-track="ticket_go/${s}" href="${s}.html?lang=${lang()}">${text} ↗</a>`).join('')}</div></div>`;
+ <div class="actions">${[['gacha',t('シネマガチャ','Cinema Draw')],['quiz',t('映画診断','Oracle')],['coming-soon','Premiere'],['index',t('レビュー一覧','Reviews')]].map(([s,text])=>`<a data-track="ticket_go/${s}" href="${s}.html?lang=${lang()}">${text} ↗</a>`).join('')}</div></div>`;
 }
 function open(){
  box.insertAdjacentHTML('beforeend','<p role="status" class="message"></p>');
  if(!drawer.open)drawer.showModal();drawer.scrollTop=0;
 }
-function detail(x){
+function detail(x,edit=false){
  if(!x)return;
- current=x;
- const past=M.memory(x);
- box.innerHTML=M.details(x,true)+`<p class="note">${x.imported?t('取り込み日','Imported'):t('保存日','Saved')} · ${M.day(new Date(x.saved))}</p>
- <div class="actions"><label>${t('鑑賞日','Watched on')} <input type="date" id="day" max="${M.day()}" value="${past?.watched||M.day()}"></label>
- ${btn('stamp',past?t('日付を更新','Update date'):t('鑑賞済みにする','Mark watched'))}
- ${past&&x.type!=='memory'?btn('undo',t('鑑賞記録を解除','Remove watched status')):''}
- ${btn('discard',x.type==='memory'?t('鑑賞記録を削除','Delete memory'):t('チケットを削除','Delete ticket'))}</div>`;
+ box.innerHTML=M.details(x,true)+`<p class="note">${t('保存日','Saved')} · ${x.saved?M.day(new Date(x.saved)):'—'} · ${x.routes.map(k=>routes()[k]).join(' / ')}</p>
+ ${x.reason?'<p>'+esc(x.reason[lang()])+'</p>':''}
+ <div class="actions"><label>${t('鑑賞日','Watched on')} <input required type="date" id="day" max="${M.day()}" value="${x.watched||M.day()}"></label>
+ ${btn('stamp',x.watched?t('日付を更新','Update date'):t('鑑賞済みにする','Mark watched'))}
+ ${x.watched?btn('undo',t('NEXTに戻す','Return to NEXT')):''}
+ ${btn('discard',t('チケットを削除','Delete ticket'))}</div>`;
  open();
- $('#stamp').onclick=()=>{
-  const date=$('#day');if(!date.value||!date.reportValidity())return;
-  if(M.watched(x,date.value)){render();detail(M.list().find(y=>y.id===x.id));notice(t('鑑賞日を保存しました','Viewing date saved'))}
- };
- if($('#undo'))$('#undo').onclick=()=>{if(M.watched(x,null)){render();detail(x)}};
+ if(edit)$('#day').focus();
+ function move(d){
+  if(!S.watch(x,d))return S.error();
+  tab=d?'mem':'next';drawer.close();render();
+ }
+ $('#stamp').onclick=()=>{if($('#day').reportValidity())move($('#day').value)};
+ if($('#undo'))$('#undo').onclick=()=>move(null);
  $('#discard').onclick=()=>{
-  if(confirm(t('このチケットを削除しますか？','Delete this ticket?'))&&M.change(s=>{s.deleted.push(x.id);s.items=s.items.filter(y=>y.id!==x.id)})){drawer.close();render()}
+  if(confirm(t('このチケットを削除しますか？','Delete this ticket?'))){
+   if(S.remove(x))drawer.close();else S.error();
+  }
  };
 }
 $('#add').onclick=()=>{
@@ -65,49 +79,31 @@ $('#add').onclick=()=>{
  $('#find').oninput=choices;choices();open();$('#find').focus();
  $('#log').onclick=()=>{
   const id=$('#works').value,date=$('#logdate');
-  if(id&&date.reportValidity()&&M.watched(M.issue('memory',id),date.value)){drawer.close();render()}
+  if(!id||!date.reportValidity())return;
+  const x=S.get(id);
+  if(!(x?S.watch(x,date.value):S.save(id,'memory',{watched:date.value})))return S.error();
+  if(!x){track('ticket_issue/memory');track('ticket_watched/add')}
+  tab='mem';drawer.close();render();
  };
 };
-$('#backup').onclick=()=>M.download(new Blob([JSON.stringify(M.backup(),null,2)],{type:'application/json'}),'HORAMI-Tickets-'+M.day()+'.json');
+$('#backup').onclick=()=>S.available()?M.download(new Blob([JSON.stringify(S.backup(),null,2)],{type:'application/json'}),'HORAMI-Tickets-'+M.day()+'.json'):S.error();
 $('#restore').onclick=()=>$('#file').click();
 $('#file').onchange=async e=>{
  const f=e.target.files[0];if(!f)return;e.target.value='';
  try{
   if(f.size>6000000)throw Error();
-  const data=JSON.parse(await f.text());
-  if(data.version!==1||!Array.isArray(data.items))throw Error();
-  const incoming=data.items.map(x=>{
-   if(!Object.hasOwn(M.labels,x.type)||!['review','news'].includes(x.source)||!M.movie(x)||x.id!==x.type+'-'+x.source+'-'+x.work||
-    (x.type!=='memory'&&(x.type==='premiere')!==(x.source==='news'))||
-    ![x.saved,x.issued].every(s=>typeof s==='string'&&new Date(s).toISOString()===s))throw Error();
-   if(x.type==='memory'&&(!/^\d{4}-\d\d-\d\d$/.test(x.watched)||new Date(x.watched).toISOString().slice(0,10)!==x.watched))throw Error();
-   if(x.reason&&![x.reason.ja,x.reason.en].every(v=>typeof v==='string'&&v.length<500))throw Error();
-   return x;
-  });
-  const imported=data.imported??[],deleted=data.deleted??[];
-  for(const ids of [imported,deleted])if(!Array.isArray(ids)||ids.some(id=>typeof id!=='string'||id.length>256))throw Error();
-  let added=0;
-  if(M.change(s=>{
-   // Restore migration history even if the destination opened the album first.
-   s.items=s.items.filter(x=>!(x.imported&&(deleted.includes(x.id)||incoming.some(y=>y.id===x.id&&y.saved<x.saved))));
-   s.imported=[...new Set([...s.imported,...imported])];
-   const ids=new Set(s.items.map(x=>x.id));
-   s.deleted=[...new Set([...s.deleted,...deleted])].filter(id=>!ids.has(id));
-   for(const x of incoming)if(!ids.has(x.id)&&!deleted.includes(x.id)&&!(x.type==='premiere'&&s.deleted.includes(x.id))){
-    s.deleted=s.deleted.filter(id=>id!==x.id);
-    s.items.push(x);ids.add(x.id);added++;
-    if(x.type==='premiere'&&!s.imported.includes(x.work))s.imported.push(x.work);
-   }
-  })){render();notice(t(added+'枚を追加しました。既存の記録は保持しました。',added+' added. Existing tickets preserved.'))}
- }catch{notice(t('復元できません。形式と作品IDをご確認ください。','Invalid backup format or unknown title.'))}
+  if(!S.restore(JSON.parse(await f.text())))return S.error();
+  notice(t('バックアップを統合しました。','Backup merged.'));
+ }catch{notice(t('バックアップを読み込めません。','Invalid backup.'))}
 };
-$('#tabs').onclick=e=>{if(e.target.dataset.tab){tab=e.target.dataset.tab;render()}};
-$('#query').oninput=render;$('#seen').onchange=$('#sort').onchange=render;
-$('#album').onclick=e=>{if(e.target.dataset.id){detail(M.list().find(x=>x.id===e.target.dataset.id));track('ticket_detail/'+current.type)}};
+$('#refine').onclick=()=>{const el=$('#criteria');el.hidden=!el.hidden;$('#refine').setAttribute('aria-expanded',!el.hidden)};
+$('#tabs').onclick=e=>{const id=e.target.closest('[data-tab]')?.dataset.tab;if(id){tab=id;render();$('[data-tab="'+id+'"]').focus()}};
+$('#query').oninput=render;$('#criteria').onchange=render;
+$('#album').onclick=e=>{const d=e.target.closest('button')?.dataset;if(d){const x=M.list().find(x=>x.id===(d.id||d.edit));if(x){detail(x,d.edit);track('ticket_detail/'+x.type)}}};
 $('#language').onclick=()=>{
  document.documentElement.lang=t('en','ja');params.set('lang',lang());history.replaceState(null,'','?'+params);labels();render();
 };
-window.addEventListener('storage',()=>{drawer.close();render()});
+addEventListener('cinema-change',()=>{if(drawer.open)drawer.close();render()});
 labels();track('ticket_collection/'+lang());
-M.load(true).then(data=>{rows=data;render()}).catch(()=>notice(t('作品を読み込めませんでした。再読み込みしてください。','Could not load titles. Please reload.')));
+M.load(true).then(data=>{rows=data;render();if(!S.available())notice(t('端末の保存データを読み込めません。','Storage unavailable.'))}).catch(()=>notice(t('作品を読み込めませんでした。再読み込みしてください。','Could not load titles. Please reload.')));
 })();

@@ -45,8 +45,8 @@
 })();
 
 // Shared by the static review pages and the interactive collections.
-if (!window.HoramiPosters && !document.querySelector('script[src$="poster-cdn.js"]')) {
+if (!window.HoramiPosters && !document.querySelector('script[src*="poster-cdn.js"]')) {
   const posters = document.createElement('script');
-  posters.src = new URL('poster-cdn.js', document.currentScript.src).href;
+  posters.src = new URL('poster-cdn.js?v=cm20', document.currentScript.src).href;
   document.head.append(posters);
 }

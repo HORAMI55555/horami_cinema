@@ -59,7 +59,7 @@
     if (src===medium(item.url) && item.smallAvailable!==false) {
       img.src=small(item.url); return;
     }
-    if (src!==item.url && src!==small(item.url)) return;
+    if (src!==item.url && src!==small(item.url) && src!==medium(item.url)) return;
     failed.add(item.url);
     delete img.dataset.cdnId;
     if(img.classList.contains('poster-image')){
@@ -77,8 +77,8 @@
     img.referrerPolicy='no-referrer';
     img.loading='lazy';
     if(img.classList.contains('poster-image')){img.width=1000;img.height=1426;}
-    img.src=img.closest('.jewel-poster-frame') ? item.url :
-      img.closest('.rank,.weekly-film,.pick') && item.smallAvailable!==false ? small(item.url) : medium(item.url);
+    img.src=img.closest('.jewel-poster-frame,.film-hero') ? item.url :
+      img.closest('.rank,.weekly-film,.pick,.miniature') && item.smallAvailable!==false ? small(item.url) : medium(item.url);
   }
   async function init(){
     const translate=credit();

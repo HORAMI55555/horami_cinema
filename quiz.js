@@ -49,7 +49,9 @@ function choose(){
  let recent=[];
  try{recent=JSON.parse(sessionStorage.getItem('horami.quiz.recent')||'[]')}catch{}
  if(!Array.isArray(recent))recent=[];
- const pref=answers[4], pool=movies.filter(hard);
+ const pref=answers[4], pool=movies.filter(m=>hard(m)&&($('#include').checked||!CinemaStore.seen(m.id))&&
+   (answers[2]==='any'||subject(m))&&(!detailed||answers[3]==='any'||era(m))&&
+   (pref!=='story'||m.rating_category==='non_horror'));
  picks=pool.map(m=>{
   const value=pref==='story'&&m.rating_category==='horror'?-1:pref==='latest'?Number(m.year)||0:pref==='surprise'?Math.random():pref==='story'&&m.rating_category==='non_horror'?m.story:m.rating;
   return {m,value,fit:(subject(m)?2:0)+(era(m)?1:0),seen:Number(recent.includes(m.id)),tie:Math.random()};
@@ -91,11 +93,12 @@ function render(focus=false){
    <button id="back">←　${say('戻る','Back')}</button></div>`;
  }else{
   html=`<h2>${picks.length?'YOUR CRYSTAL MATCH':say('この条件に合う作品はありません','No exact matches')}</h2>`+
-  (picks.length<3?`<p>${say('作品形式と怖さの条件に合う候補は'+picks.length+'件です。',picks.length+' matches for your format and scare level.')}</p>`:'')+
-  `<div class="actions">${answers.length?'<button id="edit">'+say('条件を変更','Edit answers')+'</button>':''}<button id="reset">${say('再診断','Start over')}</button></div>
+  (picks.length<3?`<p>${say('条件に合う候補は'+picks.length+'件です。',picks.length+' exact matches.')}</p>`:'')+
+  `<div class="actions">${answers.length&&!picks.length?'<button id="edit">'+say('条件を変更','Edit answers')+'</button>':''}<button id="reset">${say('再診断','Start over')}</button></div>
   ${issued.length?`<section class="primary-pass">${M.details(issued[0])}</section>`:''}
   ${issued.length>1?`<h2>${say('もう少し、迷いたい夜に','More possibilities')}</h2><div class="alternates">${issued.slice(1).map(x=>M.details(x)).join('')}</div>`:''}`;
  }
+ $('.include').hidden=stage==='result'&&!!picks.length;
  panel.innerHTML=html;
  if(focus){const h=panel.querySelector('h2');h.tabIndex=-1;h.focus({preventScroll:true});if(h.getBoundingClientRect().top<100||h.getBoundingClientRect().top>innerHeight*.65)panel.scrollIntoView({block:'start'})}
 }
@@ -103,9 +106,9 @@ panel.addEventListener('click',e=>{
  const b=e.target.closest('button');if(!b)return;
  if(b.id==='reload')return location.reload();
  if(b.dataset.path){
-  detailed=b.dataset.path==='Deep';stage='ask';track('quiz_start');track('quiz_mode/'+(detailed?'deep':'quick'));
+  answers=[];detailed=b.dataset.path==='Deep';stage='ask';track('quiz_start');track('quiz_mode/'+(detailed?'deep':'quick'));
  }else if(b.dataset.answer){
-  answers[step]=b.dataset.answer;
+  answers.length=step;answers[step]=b.dataset.answer;
   if(step+1===(detailed?5:3)){
    stage='result';choose();track('quiz_complete');if(detailed)track('quiz_deep_complete');
   }else step++;
@@ -115,11 +118,12 @@ panel.addEventListener('click',e=>{
  else return;
  url();render(true);
 });
+$('#include').onchange=()=>{if(stage==='result'&&answers.length){choose();url();render(true)}};
 $('#language').onclick=()=>{en=!en;url();render()};
 render();
 M.load().then(rows=>{
  movies=rows;tags=M.discovery;
- const ids=(params.get('picks')||'').split(',');
+ const ids=[...new Set((params.get('picks')||'').split(',').map(CinemaStore.alias))];
  if(ids.length<=3&&new Set(ids).size===ids.length&&ids.every(id=>M.sources.review.has(id))){
   picks=ids.map(id=>M.sources.review.get(id));issued=picks.map((m,i)=>M.issue('destiny',m.id,{first:!i}));stage='result';
  }

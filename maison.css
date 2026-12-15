@@ -106,9 +106,6 @@ body.maison{padding:0;--pine:#144854;--aqua:#0d696f;--glaze:linear-gradient(123d
 .cinema .scene{z-index:-2;background:radial-gradient(ellipse at 70% 40%,#5c7293,#13182d 54%,#070e1b)}
 .cinema .scene>span{font:42cqw/1.4 Georgia;text-align:right;padding-right:12%;color:var(--metal);text-shadow:0 0 28px var(--metal)}
 .cinema .scene img{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover;object-position:50% var(--focus);border-radius:0}
-.cinema .scene>img:first-of-type{filter:blur(8px) saturate(1.25);transform:scale(2);opacity:.9}
-.cinema .scene>img+img{left:auto;right:9%;width:60%;mask-image:linear-gradient(90deg,transparent,#000 34%);background:transparent}
-.cinema .scene.wide>img+img{width:91%}
 .cinema .scene a{position:absolute;inset:0 10% 0 0;pointer-events:auto;display:block}
 .cinema .scene a img{object-fit:contain}
 .cinema .scene a small{position:absolute;right:5%;bottom:15%;color:white;background:#000a;padding:1px 5px;font:10px system-ui}

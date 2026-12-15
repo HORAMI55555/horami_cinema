@@ -50,7 +50,7 @@ async function renderMovieStory(movies,en,kind){
     c.fillStyle=ink(250,425);
     if(logo){const w=720,h=w*logo.height/logo.width;c.drawImage(logo,(1080-w)/2,110,w,h);}
     else text('HORAMI',540,285,102,800,'center');
-    text(kind==='quiz'?t('今夜の映画診断','Tonight’s movie quiz'):t('今夜の１本ガチャ','Tonight’s movie draw'),540,420,58,900,'center');
+    text(kind==='quiz'?t('今夜の映画診断','Tonight’s movie quiz'):t('シネマガチャ','Cinema Draw'),540,420,58,900,'center');
     c.strokeStyle='#508686';c.beginPath();c.moveTo(388,462);c.lineTo(692,462);c.stroke();
     const solo=movies.length===1;
     movies.forEach((m,i)=>{

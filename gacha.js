@@ -12,6 +12,22 @@ const capsule=(x,y,r,i)=>`<g transform="translate(${x} ${y}) rotate(${(i*41)%130
  <path d="M-25 0 Q0 7 25 0" stroke="url(#platinum)" fill="none" stroke-width="4"/>
  <ellipse rx="10" ry="4" cx="-9" cy="-13" fill="white" opacity=".69" transform="rotate(-26 -9 -13)"/>
  <path d="M-19 10 Q-3 34 19 10 L4 17Z" fill="#fff" opacity=".53"/></g>`;
+function miniatures(){
+ const count=Math.min(8,pool.length);
+ const samples=Array.from({length:count},(_,i)=>pool[Math.floor(i*pool.length/count)]);
+ $('.jewels').innerHTML=[[149,213,39],[215,224,45],[291,223,43],[232,138,45],[157,144,35],[305,151,37],[194,184,32],[267,184,32]].map(([x,y,r],i)=>{
+  const m=samples[i];
+  if(!m)return pool.length?'':capsule(x,y,18,i);
+  return `<g transform="translate(${x} ${y}) rotate(${[12,-7,14,-6,-17,18,-9,8][i]}) scale(${r/40})">
+   <circle r="39" fill="url(#gem${i%4})" stroke="url(#platinum)" stroke-width="2"/>
+   <rect x="-21" y="-30" width="42" height="60" rx="2" fill="#0c2331" stroke="#fff"/>
+   <foreignObject class="miniature" x="-20" y="-29" width="40" height="58"><img xmlns="http://www.w3.org/1999/xhtml" alt="" data-film="${m.id}" width="40" height="58" style="display:block;object-fit:contain" src="${M.esc(m.posterUrl)}"/></foreignObject>
+   <circle r="39" fill="url(#glass)" opacity=".55"/>
+   <path d="M-39 1Q0 16 39 1" fill="none" stroke="url(#platinum)" stroke-width="2"/>
+   <path d="M-33 -8 Q-27 -34 1 -34 Q-20 -30 -33 -8 M33 9Q25 31 5 33Q25 25 33 9" fill="white"/>
+   <ellipse rx="7" ry="3" cx="-19" cy="-23" fill="#fff" opacity=".8" transform="rotate(-32 -19 -23)"/></g>`;
+ }).join('');
+}
 function sculpture(){
  const colors=['var(--gem)','var(--opal)','#dfc6ef','#95b7cb'];
  $('#machine').innerHTML=`<svg viewBox="0 0 480 510" xmlns="http://www.w3.org/2000/svg">
@@ -27,8 +43,8 @@ function sculpture(){
  <ellipse cx="240" cy="466" rx="166" ry="17" fill="#164659" opacity=".25"/>
  <circle cx="240" cy="176" r="145" fill="url(#glass)" stroke="url(#platinum)" stroke-width="5"/>
  <g clip-path="url(#bowl)">
- <g class="jewels">${[265,227,188,150].map((y,i)=>repeat(7,j=>capsule(88+j*49+15*(i%2),y+Math.round(Math.sin(i*22+j*3)*10)+(i===3?Math.abs(j-3)*9:0),26+(j%3),i*7+j))).join('')}</g>
- <circle cx="240" cy="176" r="144" fill="url(#glass)"/>
+ <g class="jewels"></g>
+ <circle cx="240" cy="176" r="144" fill="url(#glass)" opacity=".53"/>
  <path d="M114 156 Q122 66 225 51 Q152 73 114 156 M341 77 Q396 165 355 222 Q381 143 341 77" fill="white" opacity=".88"/>
  <ellipse cx="168" cy="87" rx="36" ry="11" transform="rotate(-38 168 87)" fill="#ffffffb5"/>
  <path d="M107 200 Q121 274 228 287 Q125 252 107 200" fill="#fffeed" opacity=".76"/>
@@ -58,12 +74,13 @@ function paint(){
  const u=new URL(location.href);u.searchParams.set('lang',lang());u.searchParams.set('mode',horror?'horror':'all');
  if(horror&&select.value)u.searchParams.set('theme',select.value);else u.searchParams.delete('theme');
  history.replaceState(null,'',u);
- pool=rows.filter(m=>m.format==='film'&&Number.isFinite(m.rating)&&m.rating>=3.5&&(!horror||m.rating_category==='horror'&&(!select.value||M.discovery[m.id]?.tags?.includes(select.value))));
- $('#pool').textContent=failed?t('読み込みに失敗しました。再読み込みしてください。','Please reload to try again.'):t('おすすめ度 3.5以上　·　映画 '+pool.length+'本','Rated 3.5+　·　'+pool.length+' films');
- $('#draw').disabled=busy||!pool.length;$('#language').disabled=busy;
- $('#draw').textContent=busy?t('今夜の一本を選んでいます…','Choosing your film…'):t('今夜の一本を引く　✧','Draw my ticket　✧');
- $('#drawn').innerHTML=last?`<h2 tabindex="-1">TONIGHT’S TICKET</h2>${M.details(last)}<button id="again" class="solid">${t('もう一度引く','Draw again')}</button>`:'';
- if(last)$('#again').onclick=draw;
+ pool=rows.filter(m=>($('#include').checked||!CinemaStore.seen(m.id))&&m.format==='film'&&Number.isFinite(m.rating)&&m.rating>=3.5&&(!horror||m.rating_category==='horror'&&(!select.value||M.discovery[m.id]?.tags?.includes(select.value))));
+ miniatures();$('#include').disabled=busy;
+ $('#pool').textContent=failed?t('読み込みに失敗しました。再読み込みしてください。','Please reload to try again.'):!pool.length?t('候補がありません。条件を変更してください。','No matches. Adjust your filters.'):t('おすすめ度 3.5以上　·　映画 '+pool.length+'本','Rated 3.5+　·　'+pool.length+' films');
+ $('#draw').hidden=!!last;$('#draw').disabled=busy||!pool.length;$('#language').disabled=busy;
+ $('#draw').textContent=busy?t('今夜の一本を選んでいます…','Choosing your film…'):t('映画を引く','Draw a film');
+ $('#drawn').innerHTML=last?`<h2 tabindex="-1">TONIGHT’S TICKET</h2>${M.details(last)}<button id="again">${t('もう一度引く','Draw again')}</button>`:'';
+ if(last){$('#again').onclick=draw;$('#again').disabled=busy||!pool.length}
 }
 function draw(){
  if(busy||!pool.length)return;
@@ -77,6 +94,7 @@ function draw(){
  machine.scrollIntoView({block:'center'});machine.classList.add('rolling');
  setTimeout(()=>{
   machine.classList.remove('rolling');busy=false;
+  if(!$('#include').checked&&CinemaStore.seen(winner.id)){paint();return}
   recent=[...recent,winner.id].slice(-5);
   try{sessionStorage.setItem(historyKey,JSON.stringify(recent))}catch{}
   last=M.issue('tonight',winner.id);track('gacha-result/'+winner.id);track('ticket_issue/tonight');
@@ -87,6 +105,8 @@ document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{
  if(busy||horror===(b.dataset.mode==='horror'))return;
  horror=!horror;last=null;track('gacha-mode/'+b.dataset.mode);paint();
 });
+$('#include').onchange=()=>{last=null;paint()};
+addEventListener('cinema-change',()=>{if(!busy)paint()});
 select.onchange=()=>{last=null;track('gacha-theme/'+(select.value||'any'));paint()};
 $('#language').onclick=()=>{document.documentElement.lang=t('en','ja');paint()};
 $('#draw').onclick=draw;

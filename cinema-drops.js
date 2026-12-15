@@ -54,8 +54,8 @@
     link.dataset.track = 'gacha_card_click/' + lang;
     link.dataset.impression = 'gacha_card_impression/' + lang;
     link.innerHTML = '<img src="assets/cinema-gacha-card.webp" width="768" height="512" loading="lazy" alt="">' +
-      '<span class="drop-copy"><small>CINEMA GACHA</small><strong>' +
-      t('今夜の一本は、運命まかせ。','Let fate pick your next film.') +
+      '<span class="drop-copy"><small>' + t('シネマガチャ','CINEMA DRAW') + '</small><strong>' +
+      t('運命の一本と、出会う瞬間。','A little chance. A cinematic destiny.') +
       '</strong><span class="drop-arrow" aria-hidden="true">→</span></span>';
     anchor.after(link);
     if (impressions) impressions.observe(link);

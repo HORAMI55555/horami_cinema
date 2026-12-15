@@ -1,18 +1,15 @@
 // Shared by the static review pages and the interactive collections.
-if (!window.HoramiPosters && !document.querySelector('script[src$="poster-cdn.js"]')) {
+if (!window.HoramiPosters && !document.querySelector('script[src*="poster-cdn.js"]')) {
   const posters = document.createElement('script');
-  posters.src = new URL('poster-cdn.js', document.currentScript.src).href;
+  posters.src = new URL('poster-cdn.js?v=cm20', document.currentScript.src).href;
   document.head.append(posters);
 }
 
-(()=>{
-  const key='horami_cinema.watchlist.v1',en=document.documentElement.lang==='en';
-  const buttons=document.querySelectorAll('[data-save]');
-  function read(){const ids=JSON.parse(localStorage.getItem(key)||'[]');return new Set(Array.isArray(ids)?ids:[]);}
-  function paint(){try{const ids=read();for(const b of buttons){const saved=ids.has(b.dataset.save);b.hidden=false;b.setAttribute('aria-pressed',String(saved));b.textContent=saved?(en?'✓ Saved':'✓ 保存済み'):(en?'+ Watchlist':'＋ 観たいリスト');}}catch{for(const b of buttons)b.hidden=true;}}
-  for(const b of buttons)b.onclick=()=>{try{const ids=read(),id=b.dataset.save;if(ids.has(id))ids.delete(id);else ids.add(id);localStorage.setItem(key,JSON.stringify([...ids]));const place=b.closest(".review-page")?"page":"collection";window.track?.((ids.has(id)?"watchlist_save/":"watchlist_remove/")+place+"/"+id);paint();}catch{b.hidden=true;}};
-  addEventListener('pageshow',paint);addEventListener('storage',paint);paint();
-})();
+if(!window.CinemaStore&&!document.querySelector('script[src*="ticket-store.js"]')){
+ const shared=document.createElement('script');
+ shared.src=new URL('ticket-store.js?v=20',document.currentScript.src);
+ document.head.append(shared);
+}
 
 (() => {
   const nav=document.querySelector('.review-index,.trapped-edition nav');

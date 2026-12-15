@@ -1,0 +1,68 @@
+/* Crystal Maison • shared ticket entry */
+body .ticket-entry{display:inline-grid!important;place-items:center;flex:0 0 42px;width:42px;height:42px;padding:0!important;border:1px solid #ffffffed!important;border-radius:50%!important;background:linear-gradient(150deg,#ffffffef,#d1f5f4ad);color:#204f57;box-shadow:0 2px 6px #2b555b1f;vertical-align:middle}
+.ticket-entry svg{width:24px;height:24px}
+.ticket-entry:hover{background:white}
+@media(min-width:841px) and (max-width:1150px){
+ body>.site-header.cinema-nav{gap:7px!important}
+ body .cinema-nav #cinema-menu{gap:5px!important}
+ body .cinema-nav #cinema-menu .nav-pill{padding-inline:7px!important;font-size:13px!important}
+ body .cinema-nav .brand-name{font-size:17px!important;white-space:nowrap}
+}
+@media(max-width:480px){
+ body>.site-header.cinema-nav{gap:5px!important;padding-inline:10px!important}
+ body .cinema-nav :is(.ticket-entry,#language,#menu-trigger){min-width:40px!important;width:40px!important;height:40px!important;flex:0 0 40px;padding:0!important}
+}
+.ticket-rank{display:grid;grid-template-columns:minmax(0,1fr) 42px;align-items:center;gap:5px}
+.ticket-rank button{background:#ffffff95;color:#1b5355;border:1px solid #fff;width:42px;height:42px;border-radius:50%;display:grid;place-content:center;cursor:pointer}
+.ticket-rank button[aria-pressed=true]{background:#175859;color:white}
+.review-page .review-index,.trapped-edition nav{flex-wrap:wrap}
+body .film-hero{isolation:isolate;position:relative;overflow:hidden;display:grid;place-items:center;background:#061823;border:1px solid #fff9;border-radius:18px;box-shadow:inset 0 0 0 1px #ffffff54;margin:0 0 1.3rem;padding:15px}
+.film-hero:before,.film-hero:after{content:'';position:absolute;inset:-3%;z-index:-1;background:var(--still) center 36%/cover;filter:blur(4px);opacity:.83}
+.film-hero:after{background:linear-gradient(0deg,#010610ba,transparent 68%),linear-gradient(100deg,#0c172b66,transparent,#0c172b55);filter:none}
+body .film-hero img{display:block;width:auto!important;max-width:94%;height:clamp(195px,32vh,366px)!important;object-fit:contain!important;border:1px solid #f0f6ffbd;border-radius:5px;box-shadow:0 10px 25px #0008}
+body .modal .close{z-index:5;background:#f6fffeeb;color:#113940}
+.maison .include,.maison .draw-note,.maison .extras{font:13px/1.65 system-ui}
+.maison .draw-note{max-width:500px;margin:0 auto 12px;text-wrap:balance}
+.maison label.include:not([hidden]){display:flex;gap:6px;align-items:center;justify-content:center;min-height:40px;margin:auto;width:fit-content;cursor:pointer}
+.maison .include input[type=checkbox]{accent-color:#1d7277;inline-size:17px;block-size:17px;min-height:0;padding:0;margin:0;border-radius:4px;appearance:auto}
+.maison .extras{max-width:620px;margin:6px auto;border-top:1px solid #548e962e}
+.maison .extras summary{padding:10px;cursor:pointer}
+.m-tickets .mast{margin-bottom:18px}
+#cabinet #tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:min(100%,640px);margin:auto}
+#cabinet #tabs button{padding:12px 2px;color:#305662;background:#ffffff94;border-radius:19px;font:500 clamp(17px,3.9vw,26px) Georgia,serif;letter-spacing:.045em}
+#cabinet #tabs button[aria-pressed=true]{background:linear-gradient(125deg,#123640,#196664 70%,#2f6e78);color:white;border-color:#eaffff;box-shadow:inset 0 1px 5px #fffc,0 5px 16px #28636622}
+#tabs small,#tabs sup{display:block;margin-top:3px;font:12px/1.4 system-ui;letter-spacing:.02em}
+#tabs sup{display:inline}
+#verse{font-size:15px;margin:14px auto 20px}
+#cabinet .ledger-tools{display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:640px;margin:8px auto}
+#cabinet .ledger-tools input{flex:1;width:1px;min-width:0;margin:0}
+#cabinet #criteria[hidden]{display:none}
+#cabinet #criteria{max-width:640px;grid-template-columns:repeat(auto-fit,minmax(144px,1fr))}
+#cabinet #criteria select{min-width:0;padding-inline:10px}
+#cabinet #counted{font:italic 16px Georgia,serif;margin:0}
+#cabinet #add{border:0;background:none;box-shadow:none;font-size:13px;padding:4px}
+#album .row-controls{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:5px 5px 1px}
+#album .row-controls button{font-size:13px;padding:7px 14px;min-height:41px}
+.cinema .scene:after{background:linear-gradient(90deg,#030817cc,transparent 83%),linear-gradient(#030917b8,transparent 30%,transparent 52%,#030916cf)}
+.cinema .scene .ticket-photo{object-position:center var(--focus)}
+.maison .cinema .stamp{bottom:20%;right:15%}
+.maison .cinema .inscription h3{overflow-wrap:anywhere;text-wrap:balance}
+.maison #discard{color:#873239}
+#machine .miniature img{border-radius:1px;max-width:none}
+@media(max-width:540px){
+ body .film-hero img{height:clamp(164px,27svh,260px)!important}
+ .salon #album{grid-template-columns:minmax(0,1fr)}
+}
+.cinema .scene.portrait:before,.cinema .scene:has(a):before{content:'';position:absolute;inset:-8%;background:var(--wash) center 35%/cover;filter:blur(12px);opacity:.85}
+.cinema .scene.portrait>span,.cinema .scene:has(a)>span{display:none}
+.cinema .scene.portrait img{width:90%;object-position:93% center}
+.m-gacha .maison-sky{background:radial-gradient(ellipse at 50% 45%,var(--arch),transparent 57%),linear-gradient(180deg,var(--hall),var(--arch) 62%,var(--ground) 83%,var(--hall))}
+.m-gacha .maison-sky:before,.m-gacha .maison-sky:after{mask-image:linear-gradient(#000 58%,transparent)}
+.maison .include input[type=checkbox]{background:transparent;box-shadow:none}
+body #dialog .modal .eyebrow{display:block;font:500 13px/1.55 system-ui;letter-spacing:.11em;color:#375f69;margin:0}
+body #dialog .modal h2{margin:5px 0 16px;line-height:1.35}
+body #dialog .modal h2 a{text-decoration:none;color:#123f47}
+body #dialog .modal h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
+body #dialog .modal #watch-save{min-height:44px;line-height:1.3;letter-spacing:.05em}
+body #dialog .modal #watch-save[aria-pressed=false]{background:linear-gradient(120deg,#19444b,#126564);color:white}
+#draw[hidden],.maison .include[hidden]{display:none!important}

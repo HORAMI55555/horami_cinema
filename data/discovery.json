@@ -1497,7 +1497,8 @@
   },
   "ig-18594718972050636": {
     "tags": [
-      "scifi"
+      "scifi",
+      "action"
     ],
     "services": [
       {
@@ -7202,29 +7203,6 @@
       "crime",
       "action"
     ]
-  },
-  "ig-17884609732637681": {
-    "tags": [
-      "scifi",
-      "action"
-    ],
-    "services": [
-      {
-        "name": "U-NEXT",
-        "url": "https://www.video.unext.jp/title/SID0028643",
-        "checkedAt": "2026-12-14",
-        "sourceUrl": "https://www.video.unext.jp/title/SID0028643",
-        "accessJa": "見放題",
-        "accessEn": "Subscription",
-        "accessTypes": [
-          "subscription"
-        ],
-        "verificationMethod": "provider_page"
-      }
-    ],
-    "region": "JP",
-    "availabilityStatus": "verified",
-    "checkedAt": "2026-12-14"
   },
   "ig-17862365534007187": {
     "tags": [
