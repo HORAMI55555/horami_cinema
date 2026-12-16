@@ -279,7 +279,7 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  addEventListener('cinema-change',paintMarks);
  document.addEventListener('click',e=>{
   const b=e.target.closest('[data-mark]');
-  if(b)mark(b.dataset.mark,'review',b.closest('.review-page')?'page':'modal');
+  if(b){const menu=b.closest('.review-more');mark(b.dataset.mark,'review',b.closest('.review-page')?'page':'modal');if(menu){menu.open=false;menu.querySelector('summary').focus({preventScroll:true});}}
  });
  return {alias,hasHistory:id=>Object.values(reviewAliases).includes(id),collect,mark,notify,paintMarks,get,save,watch,remove,restore,link,label,error,all:()=>state.items,backup:()=>state,available:()=>ready,seen:id=>!!get(id)?.watched};
 })();
@@ -293,7 +293,7 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  link.className='ticket-entry';link.dataset.track='ticket_album/'+(location.pathname.split('/').pop().split('.')[0]||'home');link.innerHTML=icon;
  if(menu)menu.after(link);else if(!link.isConnected)nav?.append(link);
  if(nav&&!document.querySelector('link[href*="unified.css"]')){
-  const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('unified.css?v=cm30a',base);document.head.append(style);
+  const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('unified.css?v=cm30a1',base);document.head.append(style);
  }
  const first=document.querySelector('.review-page h2');
  if(first&&/^(あらすじ|Synopsis)$/.test(first.textContent)){
@@ -314,7 +314,8 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  document.addEventListener('load',e=>{if(e.target instanceof HTMLImageElement)illuminate(e.target)},true);
  document.addEventListener('error',e=>{
   const img=e.target;
-  if(!img.matches?.('.film-hero img,.cover .poster-image')||img.dataset.cdnId||img.src.startsWith('https://assets.fanart.tv/'))return;
+  if(!img.matches?.('.film-hero img,.cover .poster-image,.related-art img')||img.dataset.cdnId||img.src.startsWith('https://assets.fanart.tv/'))return;
+  if(img.closest('.related-art')){img.remove();return;}
   const title=document.createElement('strong');
   title.className='unavailable-art';title.textContent=img.alt;
   img.replaceWith(title);
@@ -322,14 +323,14 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  document.addEventListener('click',async e=>{
   const button=e.target.closest('[data-share-review]');
   if(!button)return;
-  const url=document.querySelector('.read-full')?.href||document.querySelector('link[rel=canonical]').href;
+  const url=document.querySelector('#dialog [data-review-link]')?.href||document.querySelector('.read-full')?.href||document.querySelector('link[rel=canonical]').href;
   try{
    await navigator.clipboard.writeText(url);
    S.notify(document.documentElement.lang==='en'?'Link copied':'URLをコピーしました');
   }catch{
-   const input=document.createElement('input');
+   const input=button.parentElement.querySelector('input[aria-label=URL]')||document.createElement('input');
    input.readOnly=true;input.value=url;input.setAttribute('aria-label','URL');
-   button.replaceWith(input);input.select();
+   button.after(input);input.select();
   }
  });
  document.querySelectorAll('.film-hero img').forEach(illuminate);
@@ -343,7 +344,7 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
   const related=document.querySelector('.review-page .related-films');
   if(related){
    for(const a of related.querySelectorAll('[data-similar]'))a.hidden=S.seen(a.dataset.similar);
-   related.hidden=!related.querySelector('a:not([hidden])');
+   related.hidden=![...related.querySelectorAll('[data-similar]')].some(card=>!card.hidden);
   }
   const en=document.documentElement.lang==='en';
   link.title=en?'My Cinema Tickets':'マイチケット';const count=S.all().length;
@@ -355,7 +356,8 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
   for(const b of buttons){
    const x=S.get(b.dataset.save);b.hidden=false;b.setAttribute('aria-pressed',!!x);b.title=S.label(x);
    if(b.closest('.ticket-rank')){b.innerHTML=x?'✓':icon;b.setAttribute('aria-label',b.title)}
-   else b.textContent=S.label(x);
+   else if(b.closest('.related-card')){b.setAttribute('aria-label',b.title+' · '+b.closest('.related-card').querySelector('.related-title').textContent);}
+   else {b.textContent=S.label(x);b.dataset.watched=String(!!x?.watched);}
   }
  }
  for(const b of buttons)b.onclick=()=>{

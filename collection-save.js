@@ -7,7 +7,7 @@ if (!window.HoramiPosters && !document.querySelector('script[src*="poster-cdn.js
 
 if(!window.CinemaStore&&!document.querySelector('script[src*="ticket-store.js"]')){
  const shared=document.createElement('script');
- shared.src=new URL('ticket-store.js?v=cm30a',document.currentScript.src);
+ shared.src=new URL('ticket-store.js?v=cm30a1',document.currentScript.src);
  document.head.append(shared);
 }
 

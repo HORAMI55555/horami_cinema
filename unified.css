@@ -29,8 +29,8 @@ body .modal .close{z-index:5;background:#f6fffeeb;color:#113940}
 .maison .extras summary{padding:10px;cursor:pointer}
 .m-tickets .mast{margin-bottom:18px}
 #cabinet #tabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:min(100%,640px);margin:auto}
-#cabinet #tabs button{padding:12px 2px;color:#305662;background:#ffffff94;border-radius:19px;font:500 clamp(17px,3.9vw,26px) Georgia,serif;letter-spacing:.045em}
-#cabinet #tabs button[aria-pressed=true]{background:linear-gradient(125deg,#123640,#196664 70%,#2f6e78);color:white;border-color:#eaffff;box-shadow:inset 0 1px 5px #fffc,0 5px 16px #28636622}
+#cabinet #tabs button{padding:12px 2px;color:var(--glass-ink);background:var(--glass-pearl);border-radius:19px;font:500 clamp(17px,3.9vw,26px) Georgia,serif;letter-spacing:.045em}
+#cabinet #tabs button[aria-pressed=true]{background:var(--glass-selected);color:#124b50;border-color:#77aeb1b3;box-shadow:var(--glass-primary-shadow)}
 #tabs small,#tabs sup{display:block;margin-top:3px;font:12px/1.4 system-ui;letter-spacing:.02em}
 #tabs sup{display:inline}
 #verse{font-size:15px;margin:14px auto 20px}
@@ -64,14 +64,12 @@ body #dialog .modal h2{margin:5px 0 16px;line-height:1.35}
 body #dialog .modal h2 a{text-decoration:none;color:#123f47}
 body #dialog .modal h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.18em}
 body #dialog .modal #watch-save{min-height:44px;line-height:1.3;letter-spacing:.05em}
-body #dialog .modal #watch-save[aria-pressed=false]{background:linear-gradient(120deg,#19444b,#126564);color:white}
 #draw[hidden],.maison .include[hidden]{display:none!important}
 
 /* Shared ticket actions, including standalone review pages. */
 body .save-pair{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:16px 0}
 body .save-pair button,body dialog.ticket-sheet button,body dialog.ticket-sheet a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:9px 16px;margin:0;font:inherit;font-size:14px;line-height:1.35;letter-spacing:.02em;border:1px solid #468e8d70;border-radius:30px;color:#1d4a50;background:linear-gradient(170deg,#ffffffee,#e0f5f5eb);cursor:pointer;text-decoration:none}
 body .save-pair button[hidden]{display:none!important}
-body .save-pair [data-save][aria-pressed=false],body dialog.ticket-sheet a{background:linear-gradient(130deg,#174856,#116c69);color:white}
 body dialog.ticket-sheet{position:fixed;inset:0;margin:auto;width:min(335px,90vw);height:fit-content;max-height:88vh;overflow:auto;box-sizing:border-box;border:1px solid white;border-radius:25px;background:linear-gradient(125deg,#fff,#e1fbf9 65%,#eceafb);color:#17434b;text-align:center;padding:26px;box-shadow:0 18px 56px #132d383b}
 body dialog.ticket-sheet::backdrop{background:#09293369;backdrop-filter:blur(4px)}
 body dialog.ticket-sheet h2{margin:0;font:500 1.55rem Georgia,serif;letter-spacing:.1em}
@@ -110,7 +108,7 @@ html:has(#fine-filters[open]){overflow:hidden}
 .panel-top strong{font:500 21px var(--journal-serif,serif)}
 #collection #cancel-filter{background:transparent;border:0;width:44px;height:44px;font:26px Georgia;color:var(--cm-ink)}
 .panel-actions{position:sticky;bottom:0;padding:12px 0 max(14px,env(safe-area-inset-bottom));background:#e8f9f8}
-#collection #apply-filter{border:0;background:#11545b;color:white;min-height:44px;border-radius:24px;padding:8px 19px;font:var(--cm-label)}
+#collection #apply-filter{min-height:44px;border-radius:24px;padding:8px 19px;font:var(--cm-label)}
 #active-filters{display:flex;flex-wrap:wrap;gap:5px}
 #active-filters button{font:13px system-ui;border:1px solid var(--cm-line);background:var(--cm-surface);padding:8px 12px;color:var(--cm-ink);border-radius:18px;min-height:40px}
 #cards .film-name{cursor:pointer}
@@ -142,9 +140,6 @@ body :is(.modal,.review-page) .modal-ratings :is(small,b){font-size:13px;color:v
 body .save-pair{margin:10px 0;gap:6px}
 body .save-pair a,body #dialog .read-full,body .save-pair [data-mark]:not([hidden]){display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:5px 8px;color:#18525a;font:var(--cm-label);text-decoration:underline;text-underline-offset:4px;background:none;border:none;box-shadow:none}
 body .save-pair a{padding:6px 14px;border-radius:30px;background:var(--cm-surface);border:1px solid var(--cm-line);text-decoration:none}
-.related-films{margin:20px 0;padding:16px;border-radius:var(--cm-radius);background:var(--cm-surface)}
-.related-films a{display:block;min-height:44px;padding:12px 0;border-bottom:1px solid var(--cm-line);font:var(--cm-label);color:var(--cm-ink);text-decoration:none}
-.related-films small{font:13px system-ui;color:#35656a}
 @media(min-width:960px){
  body .review-page{padding:30px;max-width:910px}
  body .review-page .film-hero{float:left;width:39%;margin:0 26px 18px 0}
@@ -199,3 +194,150 @@ body .review-page .review-tools{display:inline-flex}
 #dialog .past-review{background:var(--cm-surface);padding:10px;border-radius:12px}
 #dialog .past-review summary{min-height:44px;line-height:44px;cursor:pointer}
 #dialog .past-review small{overflow-wrap:anywhere}
+
+/* Phase A.1 — crystal controls. Shared optics, deliberately different emphasis. */
+:root {
+ --glass-pearl:linear-gradient(155deg,#ffffffdc 0%,#f7ffff56 42%,#d0e8eb5e 80%,#ffffffa3);
+ --glass-tiffany:linear-gradient(150deg,#ffffffdf 0%,#b7f6ee9c 32%,#72d7ca73 72%,#dbf4f0bf 100%);
+ --glass-selected:linear-gradient(155deg,#fff9,#b1f3e9ab 38%,#75c8cb75 90%);
+ --glass-silver:linear-gradient(150deg,#ffffffdc,#e4e8fa9c 55%,#d4e9eb99);
+ --glass-edge:#ffffffdf;
+ --glass-shadow:inset 0 1px 1px #fff,inset 0 -1px 2px #5d8b9833,0 2px 5px #345f6b1b;
+ --glass-primary-shadow:inset 0 1px 2px #fff,inset 0 -2px 3px #318c8940,0 3px 9px #236d6e26;
+ --glass-ink:#143e46;
+}
+/* No per-card blur: the translucent gradients and fine edges supply the finish. */
+body :is(.glass-icon,.glass-primary,.related-back),
+body > .cinema-nav :is(#language,#menu-trigger,.ticket-entry),
+body #collection :is(#filters-toggle,#search,#fine-filters select,#apply-filter,#active-filters button,#more),
+body .salon :is(button,select,input:not([type=checkbox]),.actions a,.album-link):not(:where(.paths button,#add)),
+body .prem :is(button,select,input):not(.open,.dots button,.days button:disabled),
+body :is(.features #directory-toggle,.ticket-rank button,.trapped-edition button[data-save],dialog.ticket-sheet button,dialog.ticket-sheet a),
+body .save-pair button {
+ background:var(--glass-pearl);
+ color:var(--glass-ink);
+ border:1px solid var(--glass-edge);
+ box-shadow:var(--glass-shadow);
+ transition:box-shadow .18s ease,background-color .18s ease;
+}
+body .glass-primary,body #collection #apply-filter,body #dialog .modal #watch-save,body .salon .solid,body .salon #draw,body dialog.ticket-sheet a,body .save-pair [data-save][aria-pressed=false] {
+ background:var(--glass-tiffany);color:#123f45;border:1px solid #fffffff0;box-shadow:var(--glass-primary-shadow);
+}
+body .salon button[aria-pressed=true],body .salon .solid[aria-pressed=true],body .prem button[aria-pressed=true]:not(.dots button),body .ticket-rank button[aria-pressed=true],body .related-save[aria-pressed=true],body .glass-primary[aria-pressed=true],
+body #dialog .modal #watch-save[aria-pressed=true] {
+ background:var(--glass-selected);color:#124b50;border-color:#77aeb1b3;box-shadow:var(--glass-primary-shadow);
+}
+body .salon .solid[data-watched=true],body :is(.glass-primary,#dialog .modal #watch-save)[data-watched=true] {background:var(--glass-silver);color:#344b64;border-color:#8a9bab7a}
+body .salon .solid[aria-pressed=true]::before,body :is(.glass-primary,#dialog .modal #watch-save)[aria-pressed=true]::before {content:'✓';margin-right:6px;font:600 14px system-ui}
+body :is(.glass-icon,.glass-primary,.related-back) {min-height:44px;border-radius:28px;font:500 14px/1.35 system-ui,sans-serif;cursor:pointer}
+body :is(.glass-icon,.glass-primary,.related-back):disabled {opacity:.58;cursor:default}
+body :is(.glass-icon,.glass-primary,.related-back):focus-visible {outline-offset:3px}
+body .prem .lanes button[aria-pressed=true]::after{color:#246f76;text-shadow:0 0 5px white}
+body .prem .days button:not(:disabled){border:1px solid var(--glass-edge);background:var(--glass-tiffany);color:var(--glass-ink)}
+body .salon .paths button{color:var(--glass-ink);border:1px solid var(--glass-edge);box-shadow:var(--glass-primary-shadow)}
+body #collection #categories .chosen{color:#12494c;border-bottom-color:#388582;background:linear-gradient(0deg,#c1f1ea91,transparent 75%);box-shadow:none}
+body #collection .bookmark svg{border:1px solid #ffffffce;background:var(--glass-pearl);border-radius:50%;box-shadow:var(--glass-shadow)}
+body #collection .bookmark[aria-pressed=true] svg{background:var(--glass-selected)}
+body #collection #search,body #collection #fine-filters select{border-color:#86b6b67a}
+body #collection #search{font-size:16px}
+body :is(.glass-icon,.related-save){display:inline-grid;place-items:center;width:44px;height:44px;padding:0;flex:0 0 44px}
+body :is(.related-save,.pin.mini) svg{pointer-events:none}
+body .related-save[aria-pressed=true] svg{fill:#2a797990;stroke:#124f55}
+body button[data-save]:disabled{cursor:default}
+body dialog.ticket-sheet button:last-child{background:transparent;box-shadow:none}
+@media(hover:hover){
+ body :is(.glass-icon,.glass-primary,.related-back,.salon button:not(:disabled),.prem button:not(:disabled,.open,.dots button)) :is(svg){transition:opacity .18s}
+ body :is(.glass-icon,.glass-primary,.related-back,.salon button:not(:disabled),.prem button:not(:disabled,.open,.dots button)):hover{box-shadow:inset 0 2px 4px #fff,0 3px 10px #38788031}
+}
+
+/* Movie detail: one visible primary action; supporting operations stay available. */
+body #dialog .modal{padding:clamp(20px,3vw,34px);scroll-padding-top:64px;max-width:760px}
+body #dialog .modal .modal-topbar{position:sticky;top:0;z-index:6;display:flex;align-items:center;justify-content:flex-end;gap:8px;min-height:44px;margin-bottom:-44px;pointer-events:none;padding:0 4px}
+body #dialog .modal .modal-topbar:has(.related-back){justify-content:space-between;margin-bottom:10px}
+body #dialog .modal .modal-topbar button{pointer-events:auto}
+body #dialog .modal .modal-topbar .close{position:static;float:none;margin:0;z-index:auto;width:44px;height:44px;font:24px/1 system-ui;background:var(--glass-pearl);color:var(--glass-ink);border:1px solid white;box-shadow:var(--glass-shadow);backdrop-filter:blur(7px)}
+body .related-back{padding:8px 13px}
+body .film-hero{background:#14272e;border-radius:16px;min-height:0;padding:12px;box-shadow:inset 0 0 0 1px #c9dbe13b;margin-bottom:14px}
+body .film-hero:before{inset:-12%;filter:blur(16px);opacity:.56;transform:scale(1.12)}
+body .film-hero:after{inset:0;background:linear-gradient(90deg,#09212b52,transparent 45%,#091a2258),linear-gradient(0deg,#0a192775,transparent 62%);opacity:.85}
+body .film-hero img{height:clamp(200px,32svh,320px)!important;max-width:92%;box-shadow:0 6px 19px #0006;border:1px solid #dde7eab0}
+body #dialog .modal h2{margin:4px 0 5px}
+body #dialog .modal .credit-score{display:block;margin:6px 0 3px;color:#405e64;font-size:12px}
+body :is(.modal,.review-page) .compact-ratings{display:flex!important;flex-wrap:nowrap;align-items:center;gap:16px!important;margin:4px 0 14px!important;max-width:100%}
+body :is(.modal,.review-page) .compact-ratings .compact-score{display:flex!important;flex:0 1 auto;align-items:center;grid-template-columns:none;gap:6px;background:none;border:0;border-radius:0;padding:0;min-height:32px;white-space:nowrap;color:#234e55}
+body :is(.modal,.review-page) .compact-score+.compact-score{border-left:1px solid #7f9ca66b;padding-left:16px}
+body :is(.modal,.review-page) .score-value{display:flex;align-items:center;gap:4px;font:500 15px/1.3 system-ui;letter-spacing:0}
+body :is(.modal,.review-page) .score-value strong{font:600 16px/1.3 system-ui;font-variant-numeric:tabular-nums}
+body :is(.modal,.review-page) .score-star{color:#247e7c;font-size:20px}
+body :is(.modal,.review-page) .score-value :is(img,svg){width:19px;height:19px;object-fit:contain}
+body :is(.modal,.review-page) .compact-score b{font:400 12px/1.3 system-ui;white-space:nowrap}
+.review-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 18px;max-width:100%;position:relative}
+body .review-actions .glass-primary{padding:10px 19px;min-height:44px;min-width:132px;letter-spacing:.025em}
+.review-more{position:relative;margin:0}
+.review-more summary{list-style:none}
+.review-more summary::-webkit-details-marker{display:none}
+body .review-more summary{font:700 21px/1 system-ui;letter-spacing:.08em}
+.review-menu{position:absolute;top:calc(100% + 7px);right:0;z-index:9;min-width:176px;width:max-content;max-width:calc(100vw - 40px);padding:6px;background:linear-gradient(135deg,#fafffff5,#deefeff5);border:1px solid white;border-radius:14px;box-shadow:0 5px 18px #21434e2b;backdrop-filter:blur(9px)}
+body .review-menu :is(button,a){display:flex;align-items:center;text-align:left;min-height:44px;width:100%;padding:7px 10px;color:var(--glass-ink);background:none;box-shadow:none;text-decoration:none;border:0;font:500 13px/1.4 system-ui;border-radius:8px}
+body .review-menu [hidden]{display:none!important}
+body .review-menu :is(button,a):hover{background:#c7eae7a3}
+.review-actions input{width:100%;min-width:0;font:13px system-ui}
+body #dialog .modal .modal-hook{margin:20px 0 14px;font-size:clamp(17px,2.3vw,21px);line-height:1.75}
+body #dialog .modal h3:not(.related-heading h3){margin:22px 0 8px;padding-top:16px}
+body #dialog .modal .review-text{margin-top:6px}
+body .review-page>.review-text{margin-bottom:22px}
+body #dialog .modal .fine a,body .review-page .fine a{text-underline-offset:3px}
+
+/* Poster cards are real existing images, never a fabricated recommendation. */
+body .related-films{background:none;border:0;border-top:1px solid #8eafba54;border-radius:0;margin:28px 0 22px;padding:22px 0 0;min-width:0;clear:both}
+body .related-films .related-heading{display:block;position:static;width:auto;height:auto;min-height:0;margin:0 0 15px;padding:0;border:0;background:none;color:var(--glass-ink);box-shadow:none;text-align:left}
+body .related-heading>span{display:block;font:500 10px/1.5 system-ui;letter-spacing:.2em;color:#49666b}
+body :is(.modal,.review-page) .related-heading :is(h2,h3){font:500 clamp(20px,3vw,26px)/1.45 var(--journal-serif,Georgia,serif);color:var(--glass-ink);letter-spacing:.02em;padding:0;border:0;margin:5px 0 0;clear:none}
+.related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;min-width:0}
+.related-card{position:relative;min-width:0}
+body .related-card[hidden]{display:none}
+body .related-card a{display:block;color:var(--glass-ink);padding:0;border:0;min-width:0;text-decoration:none}
+.related-art{position:relative;display:grid;place-items:center;aspect-ratio:2/3;isolation:isolate;overflow:hidden;border:1px solid white;border-radius:13px;background:#142c39;box-shadow:0 3px 8px #18383b18}
+.related-placeholder{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;color:#e7ffff;font:17px/1.5 var(--journal-serif,serif);background:radial-gradient(ellipse at 24% 10%,#497a85,transparent 75%),linear-gradient(140deg,#28435b,#0d2932)}
+.related-art img{position:relative;display:block;width:100%;height:100%;object-fit:contain;background:#142c39;z-index:1}
+.related-title{display:block;font:500 15px/1.45 var(--journal-serif,Georgia,serif);margin:9px 1px 4px;overflow-wrap:anywhere}
+.related-meta{display:block;font:400 11px/1.45 system-ui;color:#3c6269;overflow-wrap:anywhere}
+body .related-save{position:absolute;top:6px;right:6px;z-index:2;background:linear-gradient(155deg,#fffffff0,#ecf9f8b8);backdrop-filter:blur(4px);border:1px solid white;box-shadow:var(--glass-shadow)}
+body .related-save[aria-pressed=true]{background:linear-gradient(150deg,#f5fffcec,#9be4d9d9);color:#124b50}
+@media(hover:hover){.related-card a:hover .related-title{text-decoration:underline;text-underline-offset:3px}}
+/* Compact service rows; keep real status/date and original crystal logos. */
+body :is(.modal,.review-page,.salon) .vod-crystal-section{padding:16px 12px 10px;margin:20px 0 16px;border-radius:16px}
+body :is(.modal,.review-page,.salon) .vod-crystal-section .vod-heading{margin:0 0 6px;padding:0;border:0;font-size:17px}
+body :is(.modal,.review-page,.salon) .vod-crystal-section>.fine{margin:4px 0 8px;font:400 12px/1.5 system-ui;color:#38565e}
+body :is(.modal,.review-page,.salon) .vod-crystal-section .vod-links{gap:9px;padding:2px 0 6px;margin:4px 0 6px;align-items:start;justify-content:safe center}
+body :is(.modal,.review-page,.salon) .vod-crystal-link{grid-template-rows:auto auto auto;gap:3px;flex:0 0 84px;width:84px;min-width:84px}
+body :is(.modal,.review-page,.salon) .vod-crystal-link .vod-orb{width:65px;height:65px;min-width:65px}
+body :is(.modal,.review-page,.salon) .vod-provider-name{height:auto;min-height:0;font:500 11px/1.35 system-ui;overflow-wrap:anywhere}
+body :is(.modal,.review-page,.salon) .vod-access{height:auto;font:400 11px/1.35 system-ui;color:#38545b}
+body :is(.modal,.review-page,.salon) .vod-past summary{padding:6px;min-height:44px;line-height:1.6}
+body .vod-section .vod-search-row .vod-search{min-height:44px}
+@media(max-width:620px){
+ body #dialog .modal{padding:14px!important}
+ body .film-hero img{height:clamp(150px,24vh,225px)!important;height:clamp(150px,24svh,225px)!important}
+ body .film-hero{padding:9px;border-radius:14px}
+ body :is(.modal,.review-page) .compact-ratings{gap:9px!important}
+ body :is(.modal,.review-page) .compact-score+.compact-score{padding-left:9px}
+ body :is(.modal,.review-page) .compact-ratings .compact-score{gap:4px}
+ body :is(.modal,.review-page) .compact-score b{font-size:11px}
+ body :is(.modal,.review-page) .score-value strong{font-size:15px}
+ body .review-actions{gap:6px}
+ body .review-menu{left:auto;right:0;transform:none}
+ .related-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:44%;gap:10px;overflow:auto hidden;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scrollbar-width:thin;padding:4px 4px 12px}
+ .related-grid:has(>.related-card:nth-child(3):not([hidden])){grid-auto-columns:43%}
+ .related-card{scroll-snap-align:start}
+ .related-title{font-size:14px}
+ body :is(.modal,.review-page,.salon) .vod-crystal-link{flex-basis:72px;width:72px;min-width:72px}
+ body :is(.modal,.review-page,.salon) .vod-crystal-link .vod-orb{width:58px;height:58px;min-width:58px}
+}
+@media(max-width:355px){
+ body :is(.modal,.review-page) .compact-ratings .compact-score{flex-direction:column;align-items:flex-start;gap:2px;flex:1}
+ body .review-menu{left:auto;right:0;transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ body :is(.glass-icon,.glass-primary,.related-back,.related-grid,.related-card,.review-menu,.salon button,.prem button){animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}

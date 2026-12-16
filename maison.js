@@ -91,7 +91,7 @@ window.Maison=(()=>{
    <p class="scores">★ ${t('おすすめ度','Rating')} ${review.rating??'—'}　·　${review.rating_category==='horror'?t('ホラー度 ','Scare ')+(review.scare??'—'):t('ストーリー度 ','Story ')+(review.story??'—')}</p>
    <p class="hook">${esc(t(review.hook,review.hookEn))}</p>`:''}
    <div class="actions">
-   ${!album?`<button class="solid" data-do="save">${S.label(on)}</button>`:''}
+   ${!album?`<button class="solid" data-do="save" aria-pressed="${!!on}" data-watched="${!!on?.watched}">${S.label(on)}</button>`:''}
    ${review?`<a data-track="${tracking}/${review.id}" href="${dest}">${t('レビューを読む','Read review')} ↗</a>`:''}
    ${x.source==='news'||x.newsId?`<a data-track="ticket_premiere/${x.work}" href="coming-soon.html?lang=${lang()}&work=${encodeURIComponent(x.newsId||x.work)}">${t('新作情報','Release details')} ↗</a>`:''}
    </div>
@@ -103,7 +103,7 @@ window.Maison=(()=>{
  addEventListener('cinema-change',()=>{
   for(const b of document.querySelectorAll('[data-do="save"]')){
    const x=records.get(b.closest('[data-ticket]').dataset.ticket);
-   if(x)b.textContent=S.label(S.get(x.work,x.source));
+   if(x){const on=S.get(x.work,x.source);b.textContent=S.label(on);b.setAttribute("aria-pressed",String(!!on));b.dataset.watched=String(!!on?.watched);}
   }
  });
  function localize(){
