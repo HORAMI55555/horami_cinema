@@ -61,7 +61,6 @@ body > .cinema-nav :is(#language,a[lang]){display:inline-flex;min-width:44px;bor
 body > .cinema-nav #cinema-menu :is(.menu-quiz,.browse-link){display:flex!important}
 body > .cinema-nav #cinema-menu a[aria-current]{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:6px}
 body > .cinema-nav .ticket-entry{position:relative}
-.ticket-entry[data-count]:not([data-count=""])::after{content:attr(data-count);position:absolute;top:-3px;right:-4px;min-width:16px;padding:1px 3px;border-radius:15px;background:#11565d;color:white;font:600 10px/15px system-ui}
 @media(min-width:841px){
  body > .cinema-nav{gap:clamp(5px,1vw,15px)}
  body > .cinema-nav #cinema-menu{gap:clamp(2px,1vw,18px);align-items:center;padding:0}

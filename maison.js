@@ -82,22 +82,23 @@ window.Maison=(()=>{
   const on=S.get(x.work,x.source);
   const dest=review?'reviews/'+encodeURIComponent(review.id)+t('','-en')+'.html':'';
   const route=({tonight:'gacha-review',destiny:'quiz-review'})[x.type];
+  const oLine=String(info(x).line);
   const tracking=album||!route?'ticket_review':route;
   return `<div class="detail" data-ticket="${esc(x.id)}">
    ${ticket(x)}
    <p class="note">${disclaimer()}</p>
    ${x.source==='news'&&m?.releases.length>1?m.releases.map(r=>{const a=release({...x,region:r.region});return '<p>'+esc(a.text+' · '+a.line)+'</p>'}).join(''):''}
-   ${review?`<h3 class="film">${album?'':esc(t(review.jp,review.en))} <small>${album&&!showReleaseYear(x)?'':review.year+' · '} ${review.format==='film'?t('映画','Film'):t('シリーズ','Series')}</small></h3>
+   ${review?`<p class="film"><small>${[showReleaseYear(x)&&!oLine.includes(String(review.year))?review.year:'',!album&&x.reason&&!on?.watched?'':review.format==='film'?t('映画','Film'):t('シリーズ','Series')].filter(Boolean).join(' · ')}</small></p>
    <p class="scores">★ ${t('おすすめ度','Rating')} ${review.rating??'—'}　·　${review.rating_category==='horror'?t('ホラー度 ','Scare ')+(review.scare??'—'):t('ストーリー度 ','Story ')+(review.story??'—')}</p>
-   <p class="hook">${esc(t(review.hook,review.hookEn))}</p>`:''}
+   ${album||x.type==='tonight'?'<p class="hook">'+esc(t(review.hook,review.hookEn))+'</p>':''}`:''}
    <div class="actions">
    ${!album?`<button class="solid" data-do="save" aria-pressed="${!!on}" data-watched="${!!on?.watched}">${S.label(on)}</button>`:''}
-   ${review?`<a data-track="${tracking}/${review.id}" href="${dest}">${t('レビューを読む','Read review')} ↗</a>`:''}
+   ${review?`<a data-track="${tracking}/${review.id}" href="${dest}">${t('作品詳細を見る','Film details')} ↗</a>`:''}
    ${x.source==='news'||x.newsId?`<a data-track="ticket_premiere/${x.work}" href="coming-soon.html?lang=${lang()}&work=${encodeURIComponent(x.newsId||x.work)}">${t('新作情報','Release details')} ↗</a>`:''}
    </div>
    ${review?`<details class="extras"><summary>${t('どこで観られる？','Where to watch')}</summary>${HoramiVod.render(review,Maison.discovery[review.id])}</details>`:''}
    <details class="extras"><summary>${t('画像保存・シェア','Images & sharing')}</summary>
-   <div class="actions exports">${action('png',t('画像を保存','Save PNG'))}${action('story',t('ストーリーズ画像','Story PNG'))}${action('share',t('シェア','Share'))}</div></details>
+   <div class="actions exports">${action('png',t('画像を保存','Save PNG'))}${action('story',t('ストーリーズ画像','Story PNG'))}${action('share',t('シェア','Share'))}${!album&&x.first&&x.type==='destiny'?action('result',t('診断結果のリンクをコピー','Copy results link')):''}</div></details>
    </div>`;
  }
  addEventListener('cinema-change',()=>{
@@ -135,6 +136,14 @@ window.Maison=(()=>{
  document.addEventListener('click',async e=>{
   const b=e.target.closest('[data-do]');if(!b)return;
   const x=records.get(b.closest('[data-ticket]').dataset.ticket),a=b.dataset.do;
+  if(a==='result'){
+   const u=new URL('quiz.html',location.href);
+   const current=new URLSearchParams(location.search);
+   for(const k of ['lang','mode','picks'])if(current.has(k))u.searchParams.set(k,current.get(k));
+   try{await navigator.clipboard.writeText(u.href);S.notify(t('リンクをコピーしました','Results link copied'));track('quiz-share/link')}
+   catch{prompt(t('診断結果のリンク','Results link'),u.href)}
+   return;
+  }
   if(a==='save'){
    S.collect(x.work,x.type,x,x.source);
   }else{

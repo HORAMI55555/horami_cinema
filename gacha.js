@@ -75,6 +75,8 @@ function paint(){
  if(horror&&select.value)u.searchParams.set('theme',select.value);else u.searchParams.delete('theme');
  history.replaceState(null,'',u);
  pool=rows.filter(m=>($('#include').checked||!CinemaStore.seen(m.id))&&m.format==='film'&&Number.isFinite(m.rating)&&m.rating>=3.5&&(!horror||m.rating_category==='horror'&&(!select.value||M.discovery[m.id]?.tags?.includes(select.value))));
+ const options=[horror&&select.value?select.selectedOptions[0].textContent:'',$('#include').checked?t('鑑賞済みも含む','Rewatch on'):''].filter(Boolean);
+ $('.preferences summary').textContent=options.join(' · ')||t('詳細設定','Preferences');
  miniatures();$('#include').disabled=busy;
  $('#pool').textContent=failed?t('読み込みに失敗しました。再読み込みしてください。','Please reload to try again.'):!pool.length?t('候補がありません。条件を変更してください。','No matches. Adjust your filters.'):t('おすすめ度 3.5以上　·　映画 '+pool.length+'本','Rated 3.5+　·　'+pool.length+' films');
  $('#draw').hidden=!!last;$('#draw').disabled=busy||!pool.length;$('#language').disabled=busy;
@@ -84,7 +86,7 @@ function paint(){
 }
 function draw(){
  if(busy||!pool.length)return;
- last=null;busy=true;paint();
+ last=null;$('.preferences').open=false;busy=true;paint();
  let allowed=pool,skip=recent.slice(-5);
  while(skip.length){allowed=pool.filter(m=>!skip.includes(m.id));if(allowed.length)break;skip.shift()}
  if(!allowed.length)allowed=pool;

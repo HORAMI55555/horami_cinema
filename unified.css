@@ -195,16 +195,20 @@ body .review-page .review-tools{display:inline-flex}
 #dialog .past-review summary{min-height:44px;line-height:44px;cursor:pointer}
 #dialog .past-review small{overflow-wrap:anywhere}
 
-/* Phase A.1 — crystal controls. Shared optics, deliberately different emphasis. */
+/* Optical glass. Local highlights stay light even on the midnight background. */
 :root {
- --glass-pearl:linear-gradient(155deg,#ffffffdc 0%,#f7ffff56 42%,#d0e8eb5e 80%,#ffffffa3);
- --glass-tiffany:linear-gradient(150deg,#ffffffdf 0%,#b7f6ee9c 32%,#72d7ca73 72%,#dbf4f0bf 100%);
- --glass-selected:linear-gradient(155deg,#fff9,#b1f3e9ab 38%,#75c8cb75 90%);
- --glass-silver:linear-gradient(150deg,#ffffffdc,#e4e8fa9c 55%,#d4e9eb99);
- --glass-edge:#ffffffdf;
- --glass-shadow:inset 0 1px 1px #fff,inset 0 -1px 2px #5d8b9833,0 2px 5px #345f6b1b;
- --glass-primary-shadow:inset 0 1px 2px #fff,inset 0 -2px 3px #318c8940,0 3px 9px #236d6e26;
- --glass-ink:#143e46;
+ --lens:radial-gradient(ellipse 13px 7px at 94% 92%,#fff9,transparent),radial-gradient(ellipse 68% 44% at 32% -7%,#fff 0%,#fff9 35%,transparent 93%),
+   radial-gradient(ellipse 50% 36% at 82% 108%,#fff 0%,#e1faff91 46%,transparent 95%),
+   linear-gradient(118deg,#ffe8ff66,transparent 14% 83%,#cbebff55 93%,#fff8);
+ --glass-pearl:var(--lens),linear-gradient(166deg,#fff8,#efffff40 55%,#a6dce33d 88%,#ffffff87);
+ --glass-tiffany:var(--lens),radial-gradient(ellipse at 31% 108%,#72f4e3a1,transparent 65%),linear-gradient(157deg,#edffffae,#24caba88 65%,#c3d5ff6e);
+ --glass-selected:var(--lens),radial-gradient(ellipse at 50% 100%,#b3fff7de,transparent 77%),linear-gradient(145deg,#7dd8db8c,#87e2d478 72%,#d9cdf688);
+ --glass-silver:var(--lens),linear-gradient(145deg,#fbffffac,#a1b4cc52 67%,#eae6f78c);
+ --glass-edge:#ffffffdc;
+ --glass-shadow:inset 1px 1px 1px #fff,inset -1px -1px 1px #ffffffbc,inset 0 -3px 5px #377c8b29,inset 2px 1px 6px #fff8,0 1px 1px #38667338,2px 4px 8px #23586425;
+ --glass-primary-shadow:inset 1px 2px 2px #fff,inset -1px -1px 1px #fff,inset 0 -4px 6px #126d793b,inset 3px 0 6px #c7ffffcf,0 1px 1px #36777f47,3px 6px 10px #13556236,1px 2px 4px #91f9ec6e;
+ --glass-ink:#113c44;
+ --glass-surface:linear-gradient(134deg,#ffffffc9,#f0ffff92 48%,#eef6ffab),radial-gradient(ellipse at 100% 0,#ede3fe69,transparent 65%);
 }
 /* No per-card blur: the translucent gradients and fine edges supply the finish. */
 body :is(.glass-icon,.glass-primary,.related-back),
@@ -213,7 +217,7 @@ body #collection :is(#filters-toggle,#search,#fine-filters select,#apply-filter,
 body .salon :is(button,select,input:not([type=checkbox]),.actions a,.album-link):not(:where(.paths button,#add)),
 body .prem :is(button,select,input):not(.open,.dots button,.days button:disabled),
 body :is(.features #directory-toggle,.ticket-rank button,.trapped-edition button[data-save],dialog.ticket-sheet button,dialog.ticket-sheet a),
-body .save-pair button {
+body .features .rank-switch button,body :is(.jewel-action,.related-save,.vod-search-link,#copy-email),body .save-pair button {
  background:var(--glass-pearl);
  color:var(--glass-ink);
  border:1px solid var(--glass-edge);
@@ -235,7 +239,7 @@ body :is(.glass-icon,.glass-primary,.related-back):focus-visible {outline-offset
 body .prem .lanes button[aria-pressed=true]::after{color:#246f76;text-shadow:0 0 5px white}
 body .prem .days button:not(:disabled){border:1px solid var(--glass-edge);background:var(--glass-tiffany);color:var(--glass-ink)}
 body .salon .paths button{color:var(--glass-ink);border:1px solid var(--glass-edge);box-shadow:var(--glass-primary-shadow)}
-body #collection #categories .chosen{color:#12494c;border-bottom-color:#388582;background:linear-gradient(0deg,#c1f1ea91,transparent 75%);box-shadow:none}
+body #collection #categories .chosen{color:#12494c;border-bottom-color:#388582;background:linear-gradient(0deg,#81e6de61,transparent 80%);box-shadow:none}
 body #collection .bookmark svg{border:1px solid #ffffffce;background:var(--glass-pearl);border-radius:50%;box-shadow:var(--glass-shadow)}
 body #collection .bookmark[aria-pressed=true] svg{background:var(--glass-selected)}
 body #collection #search,body #collection #fine-filters select{border-color:#86b6b67a}
@@ -341,3 +345,109 @@ body .vod-section .vod-search-row .vod-search{min-height:44px}
 @media(prefers-reduced-motion:reduce){
  body :is(.glass-icon,.glass-primary,.related-back,.related-grid,.related-card,.review-menu,.salon button,.prem button){animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* Keep the high-frequency poster grid free of backdrop compositing. */
+body :is(.cinema-nav #menu-trigger,.cinema-nav #language,.cinema-nav .ticket-entry,.glass-primary,.glass-icon,#filters-toggle,#apply-filter,.salon .solid,.related-save,.prem .pin.mini){
+ -webkit-backdrop-filter:blur(7px) saturate(125%);backdrop-filter:blur(7px) saturate(125%);
+}
+body .cinema-nav:is(.site-header) :is(#menu-trigger,#language,.ticket-entry,a[lang]){
+ background:var(--glass-pearl)!important;box-shadow:var(--glass-shadow)!important;color:var(--glass-ink)!important;
+}
+body .cinema-nav #menu-trigger{border-radius:50%!important}
+body .cinema-nav .nav-pill:not(#language):hover,body .cinema-nav .ticket-entry[aria-current]{background:var(--glass-selected)!important}
+body .ticket-notice{font-size:13px;border:1px solid #fff9;box-shadow:var(--glass-shadow);padding-block:10px;background:linear-gradient(156deg,#1d525ad9,#0f3041f5);backdrop-filter:blur(9px)}
+body :is(.salon .detail,.features .feature-story,.rankings section,.prem #navigator,.prem #spot,.prem .month,.salon #album>section,.vod-crystal-section){
+ background:var(--glass-surface);border-color:#fffdfbce;box-shadow:inset 0 1px 1px white,0 5px 19px #2050600f;
+}
+body :is(.modal,.review-menu,#collection #fine-filters,dialog.ticket-sheet,.prem dialog){
+ background:var(--glass-surface),#f1fbfbec;box-shadow:inset 1px 1px 2px #fff,0 16px 46px #092e4138;
+}
+body :is(.bookmark svg,.related-save,.prem .pin.mini){background-color:#f0ffff96}
+body #collection .bookmark svg{background-color:#f0ffff91}
+body #collection .bookmark[data-watched=true]::after{background:var(--glass-silver),#eff6fc;color:var(--glass-ink)}
+body .salon .paths button{background:var(--glass-pearl)}
+body .salon .paths button:first-child{background:var(--glass-tiffany)}
+body .salon .answers button[aria-pressed=true]::before{content:'✓ ';font-weight:600}
+body .salon .preferences{font:13px/1.5 system-ui;margin:0 auto}
+.preferences summary,.policy summary{cursor:pointer;padding:12px 6px}
+body .salon .preferences[open]{width:100%}
+body .salon .preferences[open] summary{font-weight:600}
+body .salon .alternates{max-width:910px;gap:14px}
+body .salon .alternates .detail{padding:10px}
+body .salon .alternates .pass{max-width:370px}
+body .salon .detail .film{margin:8px auto 0;font:14px system-ui}
+body .salon .detail .actions{margin:10px auto}
+body .salon .detail .note{margin-bottom:4px}
+body .salon .detail .solid{font-weight:600}
+body .salon .extras summary{padding:11px 0;cursor:pointer}
+.m-gacha .counter .preferences{margin:0}
+.m-gacha .counter #pool{margin:0}
+.m-gacha .salon #machine{width:min(420px,75vw,40svh);margin:8px auto}
+.m-gacha .salon .editions{margin:10px auto 0}
+.m-gacha .miniature{background:var(--glass-selected)}
+.midnight .salon :is(.editions button,#draw,#again,#draw-theme){background-color:#e3ffffb8}
+body.midnight .salon .detail{background-color:#efffffbd}
+.midnight .salon .editions button[aria-pressed=true]{background:var(--glass-selected),#c4fffbcc}
+.midnight .salon .editions button:not([aria-pressed=true]){background:var(--glass-pearl),#effaff94}
+body .salon :is(#draw,.solid):disabled{background:var(--glass-silver),#eef4f6c9;box-shadow:none;cursor:default}
+#edits,#unconfirmed,.prem #navigator{scroll-margin-top:100px}
+body .policy{width:min(90%,680px);margin:20px auto;text-align:center;color:var(--glass-ink);font:13px/1.8 system-ui}
+.policy p{text-align:start}
+.policy a{color:inherit;display:inline-block;padding:11px}
+.prem .territory{display:inline-block;border-bottom:1px solid #527283a3;font-weight:600}
+.prem .territory[data-region=jp]{border-color:#168980;color:#06534f}
+.prem .info small,.prem .when small{font:500 11px/1.45 system-ui}
+.prem .pending-link{display:block;width:fit-content;margin:10px auto;padding:12px;font-size:13px;color:var(--glass-ink);text-underline-offset:4px}
+.prem #spot .copy p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.prem .tile .credit{margin:3px auto}
+body .prem #spot .open-title{padding:0;border:0;background:none;box-shadow:none;font:inherit;text-align:left;letter-spacing:inherit;color:inherit}
+@media(max-width:600px){
+ body:is(.m-quiz,.m-gacha) .salon{padding-top:14px}
+ .m-gacha .salon .counter{gap:2px 13px}
+ .m-gacha .salon .draw-note{font-size:12px;line-height:1.5;margin:5px auto}
+ .m-gacha .salon .mast h1{margin:5px auto}
+ .m-gacha .counter #draw{min-height:48px}
+ .m-quiz[data-stage=ask] .mast p{display:none}
+ .m-quiz .salon .alternates .detail{width:100%;max-width:335px}
+ .prem #spot .copy p{-webkit-line-clamp:2}
+ .prem #spot .jewel{grid-template-columns:38% minmax(0,1fr)}
+ .prem #spot .copy{display:contents}
+ .prem #spot .jewel{row-gap:3px;grid-template-rows:auto auto auto auto auto}
+ .prem #spot .cover{grid-area:1/1/5/2}
+ .prem #spot .copy>:not(.act){grid-column:2}
+ .prem #spot .copy .over{align-self:end}
+ .prem #spot .copy h2{margin:0}
+ .prem #spot .copy .info{align-self:start}
+ .prem #spot .copy .act{grid-column:1/-1;justify-content:center;gap:4px 12px;margin-top:6px}
+ .prem #spot .copy p{align-self:start;margin:0}
+}
+@media(hover:hover){
+ body :is(.glass-primary,.salon button:enabled,.rank-switch button,.jewel-action):hover{filter:brightness(1.04)}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+ body :is(.glass-icon,.related-save,.prem .pin.mini,.glass-primary){background-color:#eaffffed}
+}
+body>.site-header.cinema-nav{background:linear-gradient(112deg,#e1f9f8b8,#f9ffff88 54%,#e4f9ffc9),#edffff30;box-shadow:inset 0 -1px #fffd,0 2px 8px #21495614}
+body>.site-header.cinema-nav #cinema-menu.is-open{background:var(--glass-surface),#e3fafae3;border:1px solid #fff;box-shadow:var(--glass-shadow)}
+body .salon .alternates .pass .inscription p{overflow-wrap:anywhere}
+body .prem .act a,body .enquiry #copy-email{border-radius:24px;box-shadow:var(--glass-shadow);background:var(--glass-pearl);color:var(--glass-ink);padding:9px 13px}
+body .prem .act a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}
+body .prem #spot .act{flex-wrap:wrap}
+body .prem #spot .dots{position:static;justify-content:center;margin-top:4px}
+body .prem #spot{padding-bottom:10px}
+body .prem #spot .act{position:static}
+body .prem #spot .pin{min-height:44px}
+body .prem #spot .dots button{min-height:44px;width:44px}
+@media(max-width:720px){
+ body .prem #spot .act a{padding:3px;background:none;box-shadow:none}
+ body .prem #spot .copy p{font-size:12px}
+}
+
+body .salon .detail .note{color:#264a52}
+body .salon .detail .scores{color:#103f46}
+body .salon .alternates .inscription i{display:none}
+body .salon .alternates .detail .actions{gap:6px}
+body .salon .alternates .detail .actions>*{padding-inline:10px}
+body :is(.salon .preferences summary,.features .rank-switch button,#filters-toggle,#apply-filter){min-height:44px;box-sizing:border-box}
+body .prem .days button[aria-pressed=true]{background:var(--glass-selected);box-shadow:var(--glass-primary-shadow);text-decoration:underline}
+body .salon #reading .answers button{min-height:48px}

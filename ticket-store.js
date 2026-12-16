@@ -184,17 +184,18 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
    return tr(' · このブラウザのみ保存（端末間同期なし）',' · This browser only, no device sync');
   }catch{return ''}
  }
- function notify(message,undo,memories=false){
+ function notify(message,undo,destination=false){
   clearNote();
   toast=document.createElement('div');toast.className='ticket-notice';
   toast.setAttribute('role','status');
   const host=document.querySelector('dialog[open]')||document.querySelector('#dialog .modal')||document.body;
   host.append(toast);
   toast.textContent=message;
-  if(memories){
+  if(destination){
+   const next=destination==='next';
    const view=document.createElement('a');
-   view.href=new URL('tickets.html?lang='+tr('ja','en')+'#memories',root);
-   view.textContent=tr('MEMORIESで見る','View MEMORIES');
+   view.href=new URL('tickets.html?lang='+tr('ja','en')+(next?'':'#memories'),root);
+   view.textContent=next?tr('NEXTで見る','View NEXT'):tr('MEMORIESで見る','View MEMORIES');
    toast.append(view);
   }
   if(undo){
@@ -267,7 +268,7 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
   const prior=get(work,source);
   if(!save(work,route,meta,source)){error();return false}
   if(prior)manage(get(work,source));
-  else notify(tr('NEXT に保存しました','Saved to NEXT')+firstSave());
+  else notify(tr('NEXT に保存しました','Saved to NEXT')+firstSave(),null,'next');
   return true;
  }
  function paintMarks(){
@@ -347,9 +348,8 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
    related.hidden=![...related.querySelectorAll('[data-similar]')].some(card=>!card.hidden);
   }
   const en=document.documentElement.lang==='en';
-  link.title=en?'My Cinema Tickets':'マイチケット';const count=S.all().length;
-  link.dataset.count=count?String(count):'';
-  link.setAttribute('aria-label',link.title+' ('+count+')');
+  link.title=en?'My Cinema Tickets':'マイチケット';
+  link.setAttribute('aria-label',link.title);
   if(location.pathname.endsWith('/tickets.html'))link.setAttribute('aria-current','page');
   link.href=new URL('tickets.html?lang='+(en?'en':'ja'),base);
   nav?.querySelectorAll('a[href*="gacha.html"]').forEach(a=>a.textContent=en?'Cinema Draw':'シネマガチャ');

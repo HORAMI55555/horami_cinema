@@ -82,7 +82,7 @@ function renderDropHeading() {
   previousHeading = key;
   const theme = activeDrop, heading = $('#drop-heading');
   heading.hidden = false;
-  heading.innerHTML = `<img src="${esc(theme.image)}" width="${theme.imageWidth}" height="${theme.imageHeight}" alt=""><div><small>${esc(theme.label)}</small><h2>${esc(t(theme.titleJa,theme.titleEn))}</h2><p>${esc(t(theme.introJa,theme.introEn))}</p><span>${theme.ids.size}${t('作品',' titles')}</span> · <a href="index.html?lang=${lang}#collection">${t('全作品へ戻る','All films')}</a></div>`;
+  heading.innerHTML = `<img src="${esc(theme.image)}" width="${theme.imageWidth}" height="${theme.imageHeight}" alt=""><div><small>${esc(theme.label)}</small><h2>${esc(t(theme.titleJa,theme.titleEn))}</h2><p>${esc(t(theme.introJa,theme.introEn))}</p><span>${theme.ids.size}${t('作品',' titles')}</span> · <a href="index.html?lang=${lang}#collection">${t('全作品へ戻る','All films')}</a> · <a href="features.html?lang=${lang}#edits">${t('特集一覧','All edits')}</a></div>`;
   if (!viewedDrops.has(key)) {window.track?.('drop_view/'+key);viewedDrops.add(key);}
 }
 
@@ -192,6 +192,7 @@ function render(){
  const address=new URL(location.href); address.searchParams.set('lang',lang); history.replaceState(history.state,'',address);
  for(const a of document.querySelectorAll('[data-world-ja]')) a.href=a.dataset[lang==='ja'?'worldJa':'worldEn'];
  $('.home-pick').href='gacha.html?lang='+lang;
+ $('.policy a').href=t('contact.html','contact-en.html');
  $('#search').setAttribute('aria-label',t('作品名・俳優名・公開年で検索','Search titles, cast or year')); $('#sort').setAttribute('aria-label',t('並べ替え','Sort'));
 document.querySelectorAll("[data-ja]").forEach(e=>e.textContent=e.dataset[lang]);document.documentElement.lang=lang;document.querySelector('.trapped-link').href=lang==='en'?'trapped-films-en.html':'trapped-films.html';document.querySelector('.quiz-link').href='quiz.html?lang='+lang;document.querySelector('.news-link').href='coming-soon.html?lang='+lang;document.querySelector('.gacha-link').href='gacha.html?lang='+lang;$('#language').textContent=t('EN','JP');$('#headline').textContent=t('観終わっても、まだ考えちゃう。','A little fear. A lasting feeling.');$('#intro').textContent=t('ホラーが好きすぎる私の、本音レビュー。怖さも、余韻も。次に観たい一本をここで。','Horror obsessed. Always honest. Discover your next watch.');$('#collection-title').textContent=t('次に観るなら、どれ？','Find your next watch.');$('#total').textContent=movies.length+t('件の本音レビュー',' honest reviews');$('#search').placeholder=t('作品名・俳優名・公開年で検索','Search titles, cast or year');const sort=$('#sort').value||'browse';const opts=[['browse','ランダムに発見','Discover'],['date','投稿順','Journal order'],['rating','おすすめ度が高い順','Most recommended'],['year','公開年が新しい順','Newest release'],...(category==='horror'?[]:[
  ['story-high','ストーリー度が高い順','Story: high to low'],

@@ -40,7 +40,10 @@ function date(r){
  if(!r.date||r.status==='postponed')return t('日程未定','TBA');
  return en?new Intl.DateTimeFormat('en-GB',{year:'numeric',month:r.date.length>=7?'short':undefined,day:r.date.length===10?'numeric':undefined,timeZone:'UTC'}).format(new Date(r.date)):r.date.replaceAll('-','.');
 }
-const stamp=r=>esc(reg(r)+' · '+date(r)+' · '+mode(r));
+function stamp(r){
+ const state=r.status==='reported'?t('報道','Reported'):r.status==='postponed'?t('延期','Delayed'):past(r)?(r.status==='released'?t('公開済み','Released'):t('予定日経過','Date passed')):timed(r)?t('日程確定','Dated'):t('日程未定','TBA');
+ return '<span class="territory" data-region="'+(r.region==='JP'?'jp':'other')+'">'+esc(reg(r))+'</span> '+esc(date(r)+' · '+mode(r))+' <small>'+state+'</small>';
+}
 const pickers=['year','month','region','genre','kind','sort'];
 const value=id=>$('#'+id).value;
 const pad=n=>String(n).padStart(2,'0');
@@ -113,15 +116,19 @@ function cover(n){
  return (n.imageType==='trailer'?art(n):`<button class="open" data-open="${esc(n.id)}" aria-label="${label}">${art(n)}</button>`)+alt;
 }
 function illustrationLabel(n){
- return !n.imageUrl?`<small class="credit">${t('HORAMI オリジナル表紙','HORAMI original cover')}</small>`:'';
+ const labels={poster:t('公式ポスター','Official poster'),teaser:t('ティーザー','Teaser'),keyArt:t('キービジュアル','Key art'),legacy:t('掲載画像','Archive image'),editorial:t('編集部の表紙','Editorial cover')};
+ const label=n.imageUrl?labels[n.imageType]:t('HORAMI オリジナル表紙','HORAMI original cover');
+ return label?'<small class="credit">'+label+'</small>':'';
 }
 document.addEventListener('error',e=>{
  if(!e.target.matches?.('.art img'))return;
  const n=rows.find(w=>w.id===e.target.closest('[data-work]').dataset.work);
  const box=e.target.closest('.art');
+ const parent=box.closest('.cover,.tile');
+ parent?.querySelector('.credit')?.remove();
  box.classList.remove('frame');
  box.innerHTML=illustration(n);
- box.insertAdjacentHTML('afterend',illustrationLabel({...n,imageUrl:''}));
+ (box.closest('.open')||box).insertAdjacentHTML('afterend',illustrationLabel({...n,imageUrl:''}));
 },true);
 function bookmark(n,icon=false){
  const x=S.get(n.id,'news'),has=!!x,label=S.label(x);
@@ -135,11 +142,11 @@ function feature(n,r,full=false){
  const review=n.reviewId?`<a href="reviews/${encodeURIComponent(S.alias(n.reviewId))}${en?'-en':''}.html">${t('レビュー','Review')} ↗</a>`:'';
  return `<article data-work="${esc(n.id)}" class="jewel"><div class="cover">${full?art(n)+illustrationLabel(n):cover(n)}</div>
  <div class="copy"><div class="over">${full?t('作品情報','Release details'):'✧　Crystal Spotlight'}</div>
- <h2 ${full?'id="work-title"':''}>${esc(title(n))}</h2>
- ${(full?n.releases:[r]).map(e=>`<div class="info">${stamp(e)} <b>${countdown(e)}</b> ${full?link(e.sourceUrl,e.status==='reported'?t('報道','Report'):t('公式情報','Official site'),'source',n.id):''}</div>`).join('')}
+ <h2 ${full?'id="work-title"':''}>${full?esc(title(n)):`<button class="open open-title" data-open="${esc(n.id)}">${esc(title(n))} ↗</button>`}</h2>
+ ${(full?n.releases:[r]).map(e=>`<div class="info">${stamp(e)} <b>${countdown(e)}</b> ${full&&e.checkedAt?'<small>'+t('確認 ','Checked ')+esc(e.checkedAt)+'</small>':''} ${full?link(e.sourceUrl,e.status==='reported'?t('報道','Report'):t('公式情報','Official site'),'source',n.id):''}</div>`).join('')}
  <p>${esc(t(n.bodyJa,n.bodyEn))}</p>
  <div class="act">${bookmark(n)}${link(n.trailerUrl,t('予告編','Trailer'),'trailer',n.id)}${full?'':link(r.sourceUrl,r.status==='reported'?t('報道','Report'):t('公式情報','Official site'),'source',n.id)}${more}${review}</div>
- ${full?'<small>'+t('情報確認日 ','Checked ')+esc(n.updatedAt)+'</small>':''}</div></article>`;
+ ${full&&!n.releases.every(r=>r.checkedAt)?'<small>'+t('情報確認日 ','Checked ')+esc(n.updatedAt)+'</small>':''}</div></article>`;
 }
 function showSpot(items){
  const picks=items.slice().sort((a,b)=>Number(b.n.featured)-Number(a.n.featured)).slice(0,3);
@@ -150,7 +157,7 @@ function showSpot(items){
 }
 function grid(list){
  return '<div class="shelf">'+list.map(({n,events})=>`<article class="tile" data-work="${esc(n.id)}">${cover(n)}<button class="open caption" data-open="${esc(n.id)}">
- <strong>${esc(title(n))}</strong>${events.map(r=>`<span class="when">${stamp(r)}</span><span class="clock">${countdown(r)}</span>`).join('')}</button>${bookmark(n,true)}</article>`).join('')+'</div>';
+ <strong>${esc(title(n))}</strong>${events.map(r=>`<span class="when">${stamp(r)}</span>${timed(r)&&!past(r)?'<span class="clock">'+countdown(r)+'</span>':''}`).join('')}</button>${bookmark(n,true)}</article>`).join('')+'</div>';
 }
 function cal(list){
  const [y,m]=cursor.split('-').map(Number);
@@ -198,9 +205,9 @@ function render(){
  $('#extra').textContent=t('詳細','Filters')+(genre||kind||value('sort')==='desc'?' •':'')+($('#fine').hidden?' ＋':' −');
  const count=calendar?new Set([...active,...pending].map(x=>x.n.id)).size:filtered.length;
  $('#total').textContent=t(count+'作品',count+(count===1?' title':' titles'));
- $('#listing').innerHTML=(calendar?cal(filtered):'')+section(calendar?selected||cursor:'Release Gallery',active)+
+ $('#listing').innerHTML=(pending.length?'<a class="pending-link" href="#unconfirmed">'+t('続報待ち','Pending dates')+' · '+pending.length+' ↓</a>':'')+(calendar?cal(filtered):'')+section(calendar?selected||cursor:'Release Gallery',active)+
  (!filtered.length||calendar&&!active.length&&!pending.length?'<p class="no-match">'+t('該当する公開予定はありません。','No matching releases.')+'</p>':'')+
- section(t('続報待ち · 全期間','To be confirmed · All dates'),pending)+
+ (pending.length?'<div id="unconfirmed"></div>':'')+section(t('続報待ち · 全期間','To be confirmed · All dates'),pending)+
  (calendar?'':section('Just Released',recent)+(older.length?'<details '+(q||year||month?'open':'')+'><summary>'+t('公開済みアーカイブ','Release archive')+' ('+older.length+')</summary>'+grid(older)+'</details>':''));
 }
 function refresh(){
@@ -223,6 +230,7 @@ $('#language').onclick=()=>{
  en=!en;
  const url=new URL(location.href);url.searchParams.set('lang',en?'en':'ja');
  history.replaceState(history.state,'',url);refresh();
+ if($('#details').open)redrawSaved();
 };
 $('#query').oninput=()=>{selected='';render()};
 for(const id of pickers)$('#'+id).onchange=()=>{
@@ -247,7 +255,7 @@ $('#prem').addEventListener('click',e=>{
   opener=b;
   dialogItem=rows.find(n=>n.id===d.open);
   $('#detail-body').innerHTML=feature(dialogItem,null,true);
-  $('#details').showModal();$('#details').scrollTop=0;track('open',d.open);return;
+  setWork(d.open);$('#details').showModal();$('#details').scrollTop=0;track('open',d.open);return;
  }
  if(d.dot!==undefined){spot=+d.dot;render();focusAgain('[data-dot="'+spot+'"]');track('spot',spot+1);return}
  if(d.step){
@@ -273,7 +281,13 @@ $('#prem').addEventListener('click',e=>{
  if(d.step)focusAgain('[data-step="'+d.step+'"]');
  if(d.day)focusAgain('[data-day="'+d.day+'"]');
 });
+function setWork(id){
+ const u=new URL(location.href);
+ if(id)u.searchParams.set('work',id);else u.searchParams.delete('work');
+ history.replaceState(history.state,'',u);
+}
 $('#details').addEventListener('close',()=>{
+ setWork(null);
  if(!opener||opener.isConnected)return;
  const selector='[data-open="'+CSS.escape(dialogItem.id)+'"]';
  const target=$('#listing '+selector)||$('#spot '+selector)||$('.ticket-entry');

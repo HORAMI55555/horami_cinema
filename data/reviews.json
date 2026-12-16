@@ -9504,7 +9504,7 @@
   {
     "id": "ig-17884129271282533",
     "jp": "悪魔のいけにえ",
-    "en": "悪魔のいけにえ",
+    "en": "The Texas Chain Saw Massacre",
     "year": 1974,
     "format": "film",
     "genre": "horror",
@@ -10174,7 +10174,7 @@
   {
     "id": "ig-17859551996327939",
     "jp": "世界一キライなあなたに",
-    "en": "世界一キライなあなたに",
+    "en": "Me Before You",
     "year": 2016,
     "format": "film",
     "genre": "other",
@@ -10272,7 +10272,7 @@
   {
     "id": "ig-17849748608307471",
     "jp": "クェダム",
-    "en": "クェダム",
+    "en": "Goedam",
     "year": 2020,
     "format": "series",
     "genre": "horror",
@@ -10369,7 +10369,7 @@
   {
     "id": "ig-17848861964319372",
     "jp": "呪われの橋",
-    "en": "呪われの橋",
+    "en": "The Bridge Curse",
     "year": 2020,
     "format": "film",
     "genre": "horror",
@@ -10402,7 +10402,7 @@
   {
     "id": "ig-18046125172249740",
     "jp": "スレンダーマン",
-    "en": "スレンダーマン",
+    "en": "Slender Man",
     "year": 2018,
     "format": "film",
     "genre": "horror",
@@ -10434,7 +10434,7 @@
   {
     "id": "ig-18140665447077599",
     "jp": "死霊館 エンフィールド事件",
-    "en": "死霊館 エンフィールド事件",
+    "en": "The Conjuring 2",
     "year": 2016,
     "format": "film",
     "genre": "horror",
@@ -10461,7 +10461,10 @@
       "https://www.theguardian.com/film/2016/jun/16/the-conjuring-2-enfield-horror-sequel"
     ],
     "story": null,
-    "rating_category": "horror"
+    "rating_category": "horror",
+    "searchAliases": [
+      "死霊館 エンフィールド事件"
+    ]
   },
   {
     "id": "ig-17883303247667853",
@@ -10531,7 +10534,7 @@
   {
     "id": "ig-17872714129838823",
     "jp": "ドクムシ",
-    "en": "ドクムシ",
+    "en": "Dokumushi",
     "year": 2016,
     "format": "film",
     "genre": "horror",
@@ -10563,7 +10566,7 @@
   {
     "id": "ig-17898827935517773",
     "jp": "クロユリ団地",
-    "en": "クロユリ団地",
+    "en": "The Complex",
     "year": 2013,
     "format": "film",
     "genre": "horror",
@@ -10628,7 +10631,7 @@
   {
     "id": "ig-17849325728205372",
     "jp": "テケテケ",
-    "en": "テケテケ",
+    "en": "Teke Teke",
     "year": 2009,
     "format": "film",
     "genre": "horror",
@@ -10661,7 +10664,7 @@
   {
     "id": "ig-17908918738469678",
     "jp": "僕の初恋をキミに捧ぐ",
-    "en": "僕の初恋をキミに捧ぐ",
+    "en": "I Give My First Love to You",
     "year": 2009,
     "format": "film",
     "genre": "other",
@@ -10693,7 +10696,7 @@
   {
     "id": "ig-18156978868011821",
     "jp": "ライフ・イズ・ビューティフル",
-    "en": "ライフ・イズ・ビューティフル",
+    "en": "Life Is Beautiful",
     "year": 1997,
     "format": "film",
     "genre": "other",
@@ -10726,7 +10729,7 @@
   {
     "id": "ig-17879655745709992",
     "jp": "恋空",
-    "en": "恋空",
+    "en": "Sky of Love",
     "year": 2007,
     "format": "film",
     "genre": "other",
@@ -10791,7 +10794,7 @@
   {
     "id": "ig-18112500295093976",
     "jp": "イエスマン",
-    "en": "イエスマン",
+    "en": "Yes Man",
     "year": 2008,
     "format": "film",
     "genre": "other",
@@ -10824,7 +10827,7 @@
   {
     "id": "ig-17892687469567669",
     "jp": "何がジェーンに起こったか？",
-    "en": "何がジェーンに起こったか？",
+    "en": "What Ever Happened to Baby Jane?",
     "year": 1962,
     "format": "film",
     "genre": "horror",
@@ -10857,7 +10860,7 @@
   {
     "id": "ig-17845216862292766",
     "jp": "アンフレンデッド",
-    "en": "アンフレンデッド",
+    "en": "Unfriended",
     "year": 2014,
     "format": "film",
     "genre": "horror",
@@ -10923,7 +10926,7 @@
   {
     "id": "ig-17846261312273615",
     "jp": "ドント・ブリーズ",
-    "en": "ドント・ブリーズ",
+    "en": "Don't Breathe",
     "year": 2016,
     "format": "film",
     "genre": "horror",
@@ -10950,12 +10953,15 @@
       "https://www.imdb.com/title/tt4160708/fullcredits/cast"
     ],
     "story": null,
-    "rating_category": "horror"
+    "rating_category": "horror",
+    "searchAliases": [
+      "ドント・ブリーズ"
+    ]
   },
   {
     "id": "ig-17870307892868139",
     "jp": "レオン",
-    "en": "レオン",
+    "en": "Léon: The Professional",
     "year": 1994,
     "format": "film",
     "genre": "other",
@@ -11053,7 +11059,7 @@
   {
     "id": "ig-18037761880264848",
     "jp": "ゴーストバスターズ",
-    "en": "ゴーストバスターズ",
+    "en": "Ghostbusters",
     "year": 1984,
     "format": "film",
     "genre": "horror",
@@ -11085,7 +11091,7 @@
   {
     "id": "ig-18073590301211981",
     "jp": "ヴィレッジ",
-    "en": "ヴィレッジ",
+    "en": "The Village",
     "year": 2004,
     "format": "film",
     "genre": "horror",
@@ -11118,7 +11124,7 @@
   {
     "id": "ig-17865483697943889",
     "jp": "イット･フォローズ",
-    "en": "イット･フォローズ",
+    "en": "It Follows",
     "year": 2014,
     "format": "film",
     "genre": "horror",
@@ -11145,7 +11151,10 @@
       "https://fest.afi.com/2014/midnight-2014/it-follows/"
     ],
     "story": null,
-    "rating_category": "horror"
+    "rating_category": "horror",
+    "searchAliases": [
+      "イット･フォローズ"
+    ]
   },
   {
     "id": "ig-17878849066733747",
@@ -11340,7 +11349,7 @@
   {
     "id": "ig-17894368486544828",
     "jp": "サスペリア",
-    "en": "サスペリア",
+    "en": "Suspiria",
     "year": 1977,
     "format": "film",
     "genre": "horror",
@@ -11373,7 +11382,7 @@
   {
     "id": "ig-17965890991315288",
     "jp": "クワイエットプレイス",
-    "en": "クワイエットプレイス",
+    "en": "A Quiet Place",
     "year": 2018,
     "format": "film",
     "genre": "horror",
@@ -11624,7 +11633,7 @@
   {
     "id": "ig-17872138231821273",
     "jp": "アメリカンホラーストーリー〜精神科病棟〜",
-    "en": "アメリカンホラーストーリー〜精神科病棟〜",
+    "en": "American Horror Story: Asylum",
     "year": 2012,
     "format": "series",
     "genre": "horror",
@@ -11819,7 +11828,7 @@
   {
     "id": "ig-18110203003151873",
     "jp": "リアル鬼ごっこ",
-    "en": "リアル鬼ごっこ",
+    "en": "Tag",
     "year": 2015,
     "format": "film",
     "genre": "horror",

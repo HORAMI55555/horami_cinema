@@ -62,11 +62,12 @@ function choose(){
 }
 function reason(m,english){
  const f=(a,b)=>english?b:a;
- const parts=[m.format==='film'?f('映画','Film'):f('シリーズ','Series'),m.rating_category==='horror'?f('ホラー度 ','Scare ')+m.scare:f('非ホラー','Beyond horror')];
+ const parts=[m.format==='film'?f('映画','Film'):f('シリーズ','Series'),m.rating_category==='horror'?f('ホラー','Horror'):f('非ホラー','Beyond horror')];
+ if(['soft','mid','high'].includes(answers[1]))parts[1]=(detailed?deepQuestions:questions)[1][2].find(o=>o[0]===answers[1])[english?2:1];
  if(subject(m))parts.push((detailed?deepQuestions:questions)[2][2].find(o=>o[0]===answers[2])[english?2:1]);
  if(era(m)||answers[4]==='latest')parts.push(m.year);
- if(answers[4]==='story'&&m.rating_category==='non_horror')parts.push(f('ストーリー ','Story ')+m.story);
- else if(!answers[4]||answers[4]==='rating')parts.push(f('おすすめ ','Rating ')+m.rating);
+ if(answers[4]==='story'&&m.rating_category==='non_horror')parts.push(f('物語の評価を優先','Story first'));
+ else if(answers[4]==='rating')parts.push(f('おすすめ度を優先','Rating first'));
  return parts.join(' · ');
 }
 function url(){
@@ -94,11 +95,12 @@ function render(focus=false){
  }else{
   html=`<h2>${picks.length?'YOUR CRYSTAL MATCH':say('この条件に合う作品はありません','No exact matches')}</h2>`+
   (picks.length<3?`<p>${say('条件に合う候補は'+picks.length+'件です。',picks.length+' exact matches.')}</p>`:'')+
-  `<div class="actions">${answers.length&&!picks.length?'<button id="edit">'+say('条件を変更','Edit answers')+'</button>':''}<button id="reset">${say('再診断','Start over')}</button></div>
-  ${issued.length?`<section class="primary-pass">${M.details(issued[0])}</section>`:''}
+  `${issued.length?`<section class="primary-pass">${M.details(issued[0])}</section>`:''}
+  <div class="actions">${answers.length&&!picks.length?'<button id="edit">'+say('条件を変更','Edit answers')+'</button>':''}<button id="reset">${say('再診断','Start over')}</button></div>
   ${issued.length>1?`<h2>${say('もう少し、迷いたい夜に','More possibilities')}</h2><div class="alternates">${issued.slice(1).map(x=>M.details(x)).join('')}</div>`:''}`;
  }
- $('.include').hidden=stage==='result'&&!!picks.length;
+ $('.preferences').hidden=stage==='ask'||stage==='result'&&!!picks.length;
+ $('.preferences summary').textContent=$('#include').checked?say('鑑賞済みも含む','Rewatch on'):say('詳細設定','Preferences');
  panel.innerHTML=html;
  if(focus){const h=panel.querySelector('h2');h.tabIndex=-1;h.focus({preventScroll:true});if(h.getBoundingClientRect().top<100||h.getBoundingClientRect().top>innerHeight*.65)panel.scrollIntoView({block:'start'})}
 }
@@ -108,7 +110,8 @@ panel.addEventListener('click',e=>{
  if(b.dataset.path){
   answers=[];detailed=b.dataset.path==='Deep';stage='ask';track('quiz_start');track('quiz_mode/'+(detailed?'deep':'quick'));
  }else if(b.dataset.answer){
-  answers.length=step;answers[step]=b.dataset.answer;
+  if(answers[step]!==b.dataset.answer) answers.length=step;
+  answers[step]=b.dataset.answer;
   if(step+1===(detailed?5:3)){
    stage='result';choose();track('quiz_complete');if(detailed)track('quiz_deep_complete');
   }else step++;
@@ -118,7 +121,7 @@ panel.addEventListener('click',e=>{
  else return;
  url();render(true);
 });
-$('#include').onchange=()=>{if(stage==='result'&&answers.length){choose();url();render(true)}};
+$('#include').onchange=()=>{if(stage==='result'&&answers.length){choose();url()}render()};
 addEventListener('cinema-change',()=>{if(stage==='result'&&loaded)render()});
 $('#language').onclick=()=>{en=!en;url();render()};
 render();

@@ -1,5 +1,11 @@
 let lang = new URLSearchParams(location.search).get('lang') === 'en' ? 'en' : 'ja';
 let catalogThemes = [];
+const lists=document.querySelectorAll('[data-list]');
+for(const tab of lists)tab.onclick=()=>{
+ for(const item of lists)item.setAttribute('aria-pressed',String(item===tab));
+ document.querySelector('#story-ranks').hidden=tab.dataset.list!=='story';
+ document.querySelector('#horror').hidden=tab.dataset.list==='story';
+};
 const directoryToggle = document.querySelector('#directory-toggle');
 const narrowDirectory = matchMedia('(max-width: 600px)');
 function updateDirectory() {
@@ -15,7 +21,9 @@ function updateDirectory() {
     Object.assign(img,{src:theme.image, width:theme.imageWidth, height:theme.imageHeight, alt:'', loading:'lazy'});
     const caption = document.createElement('span');
     caption.textContent = lang === 'en' ? theme.titleEn : theme.titleJa;
-    a.append(img,caption);
+    const number=document.createElement('small');
+    number.textContent='Nº '+String(theme.number).padStart(2,'0');
+    a.append(img,number,caption);
     return a;
   });
   directory.querySelector('nav').replaceChildren(...links);
@@ -23,6 +31,7 @@ function updateDirectory() {
     (lang==='en'?'View all edits':'すべての特集を見る')+' ('+catalogThemes.length+')';
   directory.hidden = !links.length;
 }
+if(location.hash==='#edits')directoryToggle.setAttribute('aria-expanded','true');
 directoryToggle.onclick = () => {
   directoryToggle.setAttribute('aria-expanded',String(directoryToggle.getAttribute('aria-expanded') !== 'true'));
   updateDirectory();
@@ -33,6 +42,7 @@ DropCatalog.ready.then(config => {
   const rank = DropCatalog.seasonPriority(config);
   catalogThemes = [...config.themes].sort((a,b)=>rank(b)-rank(a));
   updateDirectory();
+  if(location.hash==='#edits')document.querySelector('#edits').scrollIntoView();
 });
 function translate() {
   document.documentElement.lang=lang;
