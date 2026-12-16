@@ -176,13 +176,27 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  const root=new URL('.',document.currentScript.src);
  let toast,timer;
  function clearNote(){clearTimeout(timer);toast?.remove()}
- function notify(message,undo){
+ function firstSave(){
+  try{
+   const key='horami_cinema.deviceHint.v1';
+   if(localStorage.getItem(key))return '';
+   localStorage.setItem(key,'1');
+   return tr(' · このブラウザのみ保存（端末間同期なし）',' · This browser only, no device sync');
+  }catch{return ''}
+ }
+ function notify(message,undo,memories=false){
   clearNote();
   toast=document.createElement('div');toast.className='ticket-notice';
   toast.setAttribute('role','status');
   const host=document.querySelector('dialog[open]')||document.querySelector('#dialog .modal')||document.body;
   host.append(toast);
   toast.textContent=message;
+  if(memories){
+   const view=document.createElement('a');
+   view.href=new URL('tickets.html?lang='+tr('ja','en')+'#memories',root);
+   view.textContent=tr('MEMORIESで見る','View MEMORIES');
+   toast.append(view);
+  }
   if(undo){
    const button=document.createElement('button');
    button.type='button';button.textContent=tr('取り消す','Undo');
@@ -204,14 +218,14 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
   if(!(prev?watch(prev,date):save(work,route,{watched:date},source)))return error();
   if(!prev){window.track?.('ticket_issue/memory');window.track?.('ticket_watched/add')}
   const saved=get(work,source);
-  notify(tr('MEMORIES に記録しました','Added to MEMORIES'),()=>{
+  notify(tr('鑑賞済みにしました','Marked watched')+(!prev?firstSave():''),()=>{
    refresh();
    const current=get(work,source);
    if(JSON.stringify(current)!==JSON.stringify(saved))return notify(tr('記録が変更されています','Record already changed'));
    if(!(prev?watch(current,null):remove(current)))return error();
    if(onUndo)onUndo();
    notify(tr('取り消しました','Undone'));
-  });
+  },true);
  }
  function manage(x){
   if(!x)return;
@@ -253,7 +267,7 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
   const prior=get(work,source);
   if(!save(work,route,meta,source)){error();return false}
   if(prior)manage(get(work,source));
-  else notify(tr('NEXT に保存しました','Saved to NEXT'));
+  else notify(tr('NEXT に保存しました','Saved to NEXT')+firstSave());
   return true;
  }
  function paintMarks(){
@@ -267,7 +281,7 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
   const b=e.target.closest('[data-mark]');
   if(b)mark(b.dataset.mark,'review',b.closest('.review-page')?'page':'modal');
  });
- return {alias,collect,mark,notify,paintMarks,get,save,watch,remove,restore,link,label,error,all:()=>state.items,backup:()=>state,available:()=>ready,seen:id=>!!get(id)?.watched};
+ return {alias,hasHistory:id=>Object.values(reviewAliases).includes(id),collect,mark,notify,paintMarks,get,save,watch,remove,restore,link,label,error,all:()=>state.items,backup:()=>state,available:()=>ready,seen:id=>!!get(id)?.watched};
 })();
 
 // Static articles load this module relative to collection-save.js.
@@ -279,7 +293,7 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  link.className='ticket-entry';link.dataset.track='ticket_album/'+(location.pathname.split('/').pop().split('.')[0]||'home');link.innerHTML=icon;
  if(menu)menu.after(link);else if(!link.isConnected)nav?.append(link);
  if(nav&&!document.querySelector('link[href*="unified.css"]')){
-  const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('unified.css?v=cm21',base);document.head.append(style);
+  const style=document.createElement('link');style.rel='stylesheet';style.href=new URL('unified.css?v=cm30a',base);document.head.append(style);
  }
  const first=document.querySelector('.review-page h2');
  if(first&&/^(あらすじ|Synopsis)$/.test(first.textContent)){
@@ -298,6 +312,26 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
   if(img.parentElement?.classList.contains('film-hero'))img.parentElement.style.setProperty('--still','url('+JSON.stringify(img.currentSrc||img.src)+')');
  }
  document.addEventListener('load',e=>{if(e.target instanceof HTMLImageElement)illuminate(e.target)},true);
+ document.addEventListener('error',e=>{
+  const img=e.target;
+  if(!img.matches?.('.film-hero img,.cover .poster-image')||img.dataset.cdnId||img.src.startsWith('https://assets.fanart.tv/'))return;
+  const title=document.createElement('strong');
+  title.className='unavailable-art';title.textContent=img.alt;
+  img.replaceWith(title);
+ },true);
+ document.addEventListener('click',async e=>{
+  const button=e.target.closest('[data-share-review]');
+  if(!button)return;
+  const url=document.querySelector('.read-full')?.href||document.querySelector('link[rel=canonical]').href;
+  try{
+   await navigator.clipboard.writeText(url);
+   S.notify(document.documentElement.lang==='en'?'Link copied':'URLをコピーしました');
+  }catch{
+   const input=document.createElement('input');
+   input.readOnly=true;input.value=url;input.setAttribute('aria-label','URL');
+   button.replaceWith(input);input.select();
+  }
+ });
  document.querySelectorAll('.film-hero img').forEach(illuminate);
  document.querySelectorAll('a.rank[data-review]').forEach(a=>{
   const row=document.createElement('div'),b=document.createElement('button');
@@ -306,8 +340,16 @@ if(!window.CinemaStore)window.CinemaStore=(()=>{
  const buttons=document.querySelectorAll('.ticket-rank [data-save],.review-page [data-save],.trapped-edition [data-save]');
  function paint(){
   S.paintMarks();
+  const related=document.querySelector('.review-page .related-films');
+  if(related){
+   for(const a of related.querySelectorAll('[data-similar]'))a.hidden=S.seen(a.dataset.similar);
+   related.hidden=!related.querySelector('a:not([hidden])');
+  }
   const en=document.documentElement.lang==='en';
-  link.title=en?'My Cinema Tickets':'マイチケット';link.setAttribute('aria-label',link.title);
+  link.title=en?'My Cinema Tickets':'マイチケット';const count=S.all().length;
+  link.dataset.count=count?String(count):'';
+  link.setAttribute('aria-label',link.title+' ('+count+')');
+  if(location.pathname.endsWith('/tickets.html'))link.setAttribute('aria-current','page');
   link.href=new URL('tickets.html?lang='+(en?'en':'ja'),base);
   nav?.querySelectorAll('a[href*="gacha.html"]').forEach(a=>a.textContent=en?'Cinema Draw':'シネマガチャ');
   for(const b of buttons){

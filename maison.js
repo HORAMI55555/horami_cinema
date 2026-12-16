@@ -33,7 +33,7 @@ window.Maison=(()=>{
   return {passed:d!==null&&d<0,date:valid?r.date:'',text,line};
  }
  function serial(x){
-  let h=17;for(const ch of x.id+x.issued)h=(Math.imul(h,31)+ch.charCodeAt(0))>>>0;
+  let h=17;for(const ch of (x.source==='news'&&movie(x)?.reviewId?'review:'+S.alias(movie(x).reviewId):x.source+':'+S.alias(x.work)))h=(Math.imul(h,31)+ch.charCodeAt(0))>>>0;
   return 'HC '+h.toString(16).toUpperCase().padStart(8,'0');
  }
  // Optional per-work art direction. Never infer permission from inline display.
@@ -69,14 +69,14 @@ window.Maison=(()=>{
   <div class="face">
   <div class="inscription"><div class="kicker">${o.kicker}</div><h3>${esc(o.title)}</h3>
   <p>${esc(o.line)}</p><i>${o.sign}</i></div></div>
-  <div class="issue">${t('発行','ISSUED')}　${o.date} <b>${x.type==='tonight'?'CRYSTAL ATELIER':x.type==='destiny'?'THE CRYSTAL ORACLE':'CRYSTAL MAISON'}</b></div>
+  ${o.watched?'<em class="stamp">WATCHED</em>':''}<div class="issue">${t('発行','ISSUED')}　${o.date} <b>${x.type==='tonight'?'CRYSTAL ATELIER':x.type==='destiny'?'THE CRYSTAL ORACLE':'CRYSTAL MAISON'}</b></div>
   </div>
   <div class="stub"><span>✦</span><strong>${o.type}</strong><div></div></div>
-  ${o.watched?'<em class="stamp">WATCHED</em>':''}
   </article>`;
  }
  const disclaimer=()=>t('記念用チケットです。入場・予約・割引にはご利用いただけません。','Souvenir only. No admission, reservation or discount. No cash value.');
  const action=(what,label)=>`<button data-do="${what}">${label}</button>`;
+ function showReleaseYear(x){return !!(S.get(x.work,x.source)?.watched||x.reason||release(x).text)}
  function details(x,album=false){
   const m=movie(x),review=x.source==='news'?sources.review.get(S.alias(m?.reviewId)):m;
   const on=S.get(x.work,x.source);
@@ -87,7 +87,7 @@ window.Maison=(()=>{
    ${ticket(x)}
    <p class="note">${disclaimer()}</p>
    ${x.source==='news'&&m?.releases.length>1?m.releases.map(r=>{const a=release({...x,region:r.region});return '<p>'+esc(a.text+' · '+a.line)+'</p>'}).join(''):''}
-   ${review?`<h3 class="film">${esc(t(review.jp,review.en))} <small>${review.year} · ${review.format==='film'?t('映画','Film'):t('シリーズ','Series')}</small></h3>
+   ${review?`<h3 class="film">${album?'':esc(t(review.jp,review.en))} <small>${album&&!showReleaseYear(x)?'':review.year+' · '} ${review.format==='film'?t('映画','Film'):t('シリーズ','Series')}</small></h3>
    <p class="scores">★ ${t('おすすめ度','Rating')} ${review.rating??'—'}　·　${review.rating_category==='horror'?t('ホラー度 ','Scare ')+(review.scare??'—'):t('ストーリー度 ','Story ')+(review.story??'—')}</p>
    <p class="hook">${esc(t(review.hook,review.hookEn))}</p>`:''}
    <div class="actions">
@@ -126,7 +126,7 @@ window.Maison=(()=>{
   const scene=img.closest('.scene');
   if(!scene)return;
   scene.style.setProperty('--wash','url('+JSON.stringify(img.currentSrc)+')');
-  scene.classList.toggle('portrait',!!img.dataset.cdnId);
+  scene.classList.toggle('portrait',!scene.classList.contains('wide'));
  },true);
  document.addEventListener('error',e=>{
   const img=e.target;

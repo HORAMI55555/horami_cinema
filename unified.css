@@ -89,3 +89,113 @@ body .ticket-notice button{padding:0 12px;min-height:44px;flex:none;margin:-8px 
  .review-page .review-index a{padding:8px 4px}
  body .save-pair button{padding-inline:12px;font-size:13px}
 }
+
+/* Crystal Maison 3 · core controls */
+:root{--cm-ink:#163f46;--cm-surface:#f6fffeed;--cm-line:#46757959;--cm-gap:12px;--cm-radius:18px;--cm-tap:44px;--cm-label:500 14px/1.45 system-ui,sans-serif}
+body :is(a,button,input,select,summary,[tabindex]):focus-visible{outline:3px solid #006667!important;outline-offset:2px;box-shadow:0 0 0 5px white!important}
+#collection .tools-row{gap:4px}
+#collection .quick-picks{gap:clamp(5px,2vw,20px)}
+#collection .quick-picks a,#collection #tonight-sort{font:var(--cm-label);color:var(--cm-ink);padding-inline:5px;letter-spacing:0;gap:4px;min-height:44px}
+#collection #tonight-sort{font-size:13px;text-decoration:underline;text-underline-offset:4px}
+#collection #tonight-sort[aria-pressed=true]{font-weight:700}
+#collection #total{font:12px/1.6 system-ui;color:#325458}
+#collection #search{font-size:16px}
+#collection #fine-filters{box-sizing:border-box;inset:0;margin:auto;width:min(580px,96vw);max-width:none;max-height:90vh;max-height:90dvh;padding:14px 20px 0;border-radius:22px;border:1px solid white;background:linear-gradient(135deg,#faffff,#e1f7f6);color:var(--cm-ink);box-shadow:0 14px 60px #03212836;overscroll-behavior:contain}
+#fine-filters::backdrop{background:#062a344d;backdrop-filter:blur(4px)}
+html:has(#fine-filters[open]){overflow:hidden}
+#collection #fine-filters :is(.discovery-controls,.watch-options){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--cm-gap);margin:10px 0}
+#collection #fine-filters :is(label,select){min-width:0;color:var(--cm-ink)}
+#collection #fine-filters select{background:#fffd;padding-inline:8px;font-size:14px}
+.panel-top,.panel-actions{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.panel-top strong{font:500 21px var(--journal-serif,serif)}
+#collection #cancel-filter{background:transparent;border:0;width:44px;height:44px;font:26px Georgia;color:var(--cm-ink)}
+.panel-actions{position:sticky;bottom:0;padding:12px 0 max(14px,env(safe-area-inset-bottom));background:#e8f9f8}
+#collection #apply-filter{border:0;background:#11545b;color:white;min-height:44px;border-radius:24px;padding:8px 19px;font:var(--cm-label)}
+#active-filters{display:flex;flex-wrap:wrap;gap:5px}
+#active-filters button{font:13px system-ui;border:1px solid var(--cm-line);background:var(--cm-surface);padding:8px 12px;color:var(--cm-ink);border-radius:18px;min-height:40px}
+#cards .film-name{cursor:pointer}
+#cards .film-meta,#cards .film-scores{color:#21464d;font-size:max(12px,.86rem)}
+#cards .bookmark[data-watched=true]::after{content:'✓';position:absolute;display:grid;place-items:center;width:27px;height:27px;font:700 16px system-ui;color:#fff;background:#134952;border-radius:50%}
+#cards .cover{background-color:#deefef}
+#cards .cover img{color:#143e46}
+@media(max-width:620px){
+ #collection #fine-filters{width:100%;margin:auto 0 0;border-radius:22px 22px 0 0;padding-inline:16px}
+ #collection #fine-filters select{font-size:16px}
+ #collection .quick-picks a,#collection #tonight-sort{font-size:12px;padding-inline:1px}
+}
+@media(max-width:355px){
+ #collection .quick-picks svg{display:none}
+ #collection #fine-filters :is(.discovery-controls,.watch-options){grid-template-columns:1fr}
+}
+body #dialog .overlay{z-index:1000}
+body #dialog .modal{overscroll-behavior:contain;max-height:90dvh;scroll-padding-top:60px}
+body #dialog .modal button.close{position:sticky;top:0;float:right;width:44px;height:44px;margin:4px 4px -48px 0;padding:0;line-height:1;box-shadow:0 2px 10px #07192833}
+body .film-hero{clear:both;margin-bottom:14px;padding:10px;min-height:185px}
+body .film-hero:before{opacity:.65;filter:blur(3px)}
+body .film-hero img{min-width:80px}
+body .review-page{margin:18px auto;box-sizing:border-box;color:var(--cm-ink)}
+body .review-page h1,body #dialog .modal h2{font-size:clamp(23px,3vw,36px);line-height:1.3;margin:6px 0;overflow-wrap:anywhere}
+body .review-page .byline,.credit-score{font:13px/1.6 system-ui;color:#34585c;margin:4px 0 8px}
+body :is(.modal,.review-page) .review-text{font-size:16px;line-height:1.95;overflow-wrap:anywhere;max-width:44em;color:#193b42}
+body :is(.modal,.review-page) .modal-ratings{margin:8px 0}
+body :is(.modal,.review-page) .modal-ratings :is(small,b){font-size:13px;color:var(--cm-ink)}
+body .save-pair{margin:10px 0;gap:6px}
+body .save-pair a,body #dialog .read-full,body .save-pair [data-mark]:not([hidden]){display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:5px 8px;color:#18525a;font:var(--cm-label);text-decoration:underline;text-underline-offset:4px;background:none;border:none;box-shadow:none}
+body .save-pair a{padding:6px 14px;border-radius:30px;background:var(--cm-surface);border:1px solid var(--cm-line);text-decoration:none}
+.related-films{margin:20px 0;padding:16px;border-radius:var(--cm-radius);background:var(--cm-surface)}
+.related-films a{display:block;min-height:44px;padding:12px 0;border-bottom:1px solid var(--cm-line);font:var(--cm-label);color:var(--cm-ink);text-decoration:none}
+.related-films small{font:13px system-ui;color:#35656a}
+@media(min-width:960px){
+ body .review-page{padding:30px;max-width:910px}
+ body .review-page .film-hero{float:left;width:39%;margin:0 26px 18px 0}
+ body .review-page .film-hero img{height:330px!important}
+ body .review-page h2{clear:both;padding-top:8px}
+}
+@media(max-width:620px){
+ body .review-page{margin:10px auto;padding:15px;border-radius:20px}
+ body .film-hero img{height:clamp(155px,23svh,218px)!important}
+ body .save-pair :is(a,button){font-size:13px;padding-inline:10px}
+ body #dialog .modal{padding:14px!important}
+}
+body .salon #album:has(>section:only-of-type){grid-template-columns:minmax(0,595px);justify-content:center}
+body .salon #album .unused{grid-column:1/-1;justify-self:center;width:min(100%,595px)}
+body .cinema .scene.portrait img.ticket-photo{width:37%;height:75%;inset:13% 13% auto auto;object-fit:contain!important;object-position:center;filter:drop-shadow(0 4px 6px #0006)}
+body .cinema .scene.portrait:after{background:linear-gradient(90deg,#030918d9,#030b1b87 49%,transparent 53%),linear-gradient(#010918cd,transparent 14%,transparent 87%,#030916e8)}
+body .cinema:has(.portrait) .inscription{width:56%;overflow-wrap:anywhere}
+body .cinema:has(.portrait) .inscription h3{font-size:clamp(16px,4.7cqw,32px)}
+body .cinema:has(.portrait) .inscription p{font-size:max(12px,2.65cqw)}
+body .cinema:has(.portrait) .foil:after{display:none}
+body .cinema:has(.portrait) .pass-inner{padding:3cqw 4cqw;gap:3cqw}
+body.maison .cinema:has(.portrait) .stamp{position:static;display:inline-block;align-self:start;transform:rotate(-6deg);font-size:max(10px,2.45cqw)}
+body .ticket-notice{flex-wrap:wrap;gap:4px 10px}
+body .ticket-notice a{display:inline-flex;align-items:center;min-height:44px;font:inherit;color:white;text-decoration:underline}
+body .ticket-notice button{margin:0;padding:0 6px}
+@media(prefers-reduced-motion:reduce){
+ body :is(.cinema-nav,.home-journal .collection,.modal,.review-page,.salon) *,body .cinema{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+body .cinema .scene.portrait{aspect-ratio:auto;display:block;box-shadow:none}
+body .cinema .scene.portrait img.ticket-photo{background:transparent}
+#collection #fine-filters label:has(#sort){grid-row:3;grid-column:1/-1}
+@media(max-width:355px){#collection #fine-filters label:has(#sort){grid-row:auto}}
+
+body .cinema .scene.wide>img{object-fit:contain}
+body .cinema .scene.wide:before{content:'';position:absolute;inset:-8%;background:var(--wash) center/cover;filter:blur(14px)}
+#dialog .review-tools,.review-page .review-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.review-tools button,.review-tools a{display:inline-flex;align-items:center;min-height:44px;color:#1b5359;background:none;box-shadow:none;border:0;padding:0 4px;text-decoration:underline;text-underline-offset:4px;cursor:pointer;font:var(--cm-label)}
+.review-tools input{min-width:0;max-width:100%;font:14px system-ui}
+body .film-hero img{aspect-ratio:auto 2/3}
+body .film-hero .unavailable-art{color:white;text-align:center;font-size:20px}
+body .related-films [hidden],body .related-films[hidden]{display:none}
+body :is(.modal,.review-page) .modal-ratings{padding:0!important;margin-block:10px!important;gap:6px!important}
+body .cinema-nav #cinema-menu a:focus-visible{outline-offset:-3px}
+@media(max-width:840px) and (min-width:360px){
+ body .site-header.cinema-nav :is(.ticket-entry,#language,#menu-trigger){min-width:44px!important;min-height:44px!important;flex-basis:44px}
+}
+.review-tools .share-disclosure{display:inline-block;margin:0;font:var(--cm-label);color:var(--cm-ink)}
+.share-disclosure summary{min-height:44px;line-height:44px;cursor:pointer}
+.share-disclosure[open]{display:flex;align-items:center;flex-wrap:wrap}
+body .review-page .save-pair{display:inline-flex;margin-right:12px}
+body .review-page .review-tools{display:inline-flex}
+#dialog .past-review{background:var(--cm-surface);padding:10px;border-radius:12px}
+#dialog .past-review summary{min-height:44px;line-height:44px;cursor:pointer}
+#dialog .past-review small{overflow-wrap:anywhere}

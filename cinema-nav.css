@@ -48,3 +48,40 @@ body > .site-header.cinema-nav {box-sizing:border-box;top:0;width:auto;max-width
   html:has(.cinema-nav){--desktop-nav-height:clamp(67px,5.6vw,78px);scroll-padding-top:calc(var(--desktop-nav-height) + 12px + env(safe-area-inset-top,0px))}
   body > .site-header.cinema-nav{min-height:calc(var(--desktop-nav-height) + env(safe-area-inset-top,0px))!important}
 }
+
+/* Shared primary navigation, including generated reviews. */
+body > .cinema-nav .brand {display:flex;align-items:center;gap:8px;white-space:nowrap;text-decoration:none;color:#15474c}
+body > .cinema-nav .brand-icon img{display:block;width:25px;height:28px}
+body > .cinema-nav .brand-name{letter-spacing:.09em;font-family:var(--journal-serif,Georgia,serif)}
+body > .cinema-nav .brand-name b{font-weight:500}
+body > .cinema-nav #cinema-menu .nav-pill,body > .cinema-nav :is(#language,#menu-trigger,a[lang]){
+ align-items:center;justify-content:center;min-height:44px;text-decoration:none;color:#173f48;font:500 14px/1.4 system-ui,sans-serif;white-space:nowrap
+}
+body > .cinema-nav :is(#language,a[lang]){display:inline-flex;min-width:44px;border-radius:50px;background:#ffffff96;border:1px solid white}
+body > .cinema-nav #cinema-menu :is(.menu-quiz,.browse-link){display:flex!important}
+body > .cinema-nav #cinema-menu a[aria-current]{text-decoration:underline;text-decoration-thickness:1.5px;text-underline-offset:6px}
+body > .cinema-nav .ticket-entry{position:relative}
+.ticket-entry[data-count]:not([data-count=""])::after{content:attr(data-count);position:absolute;top:-3px;right:-4px;min-width:16px;padding:1px 3px;border-radius:15px;background:#11565d;color:white;font:600 10px/15px system-ui}
+@media(min-width:841px){
+ body > .cinema-nav{gap:clamp(5px,1vw,15px)}
+ body > .cinema-nav #cinema-menu{gap:clamp(2px,1vw,18px);align-items:center;padding:0}
+ body > .cinema-nav #cinema-menu .nav-pill{display:inline-flex;background:none!important;box-shadow:none!important;border:0!important;padding:0 5px!important}
+ body > .cinema-nav #cinema-menu .instagram-link{display:none!important}
+ body > .cinema-nav #cinema-menu a:hover{color:#00675e;text-decoration:underline;text-underline-offset:6px}
+}
+@media(min-width:841px) and (max-width:1080px){
+ body > .cinema-nav #cinema-menu .contact-link{display:none!important}
+ body > .cinema-nav #cinema-menu{gap:2px!important}
+ body > .cinema-nav #cinema-menu .nav-pill{font-size:12px!important;padding:0 4px!important}
+}
+@media(max-width:840px){
+ body > .cinema-nav #cinema-menu.is-open .nav-pill{min-height:44px!important;justify-content:flex-start}
+ body > .cinema-nav #cinema-menu .instagram-link svg{width:18px;height:18px}
+ body > .cinema-nav .brand-name{font-size:clamp(12px,3.7vw,19px)!important}
+ body > .cinema-nav .brand-icon img{width:20px}
+ body > .cinema-nav a[lang]{padding:0!important}
+}
+@media(max-width:360px){
+ body > .cinema-nav .brand{gap:3px!important}
+ body > .cinema-nav .brand-name{letter-spacing:.02em!important;font-size:11px!important}
+}

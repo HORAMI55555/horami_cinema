@@ -7,12 +7,12 @@ if (!window.HoramiPosters && !document.querySelector('script[src*="poster-cdn.js
 
 if(!window.CinemaStore&&!document.querySelector('script[src*="ticket-store.js"]')){
  const shared=document.createElement('script');
- shared.src=new URL('ticket-store.js?v=cm21',document.currentScript.src);
+ shared.src=new URL('ticket-store.js?v=cm30a',document.currentScript.src);
  document.head.append(shared);
 }
 
 (() => {
-  const nav=document.querySelector('.review-index,.trapped-edition nav');
+  const nav=document.querySelector('.review-index,.trapped-edition main nav');
   if(!nav)return;
   const prefix=nav.matches('.review-index')?'../':'';
   const en=document.documentElement.lang==='en';
